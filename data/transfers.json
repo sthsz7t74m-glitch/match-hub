@@ -1,9 +1,24 @@
 {
-  "updatedAt": "2026-11-28T08:05:37.459Z",
+  "updatedAt": "2026-11-28T17:39:19.509Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cwj0579d8jvpo?at_medium=RSS&at_campaign=rss",
+      "status": "talks",
+      "player": "Swansea close in on Alexandersson as next boss",
+      "titleJa": "移籍情報：Swansea close in on Alexandersson as next boss",
+      "from": "",
+      "to": "",
+      "summaryJa": "Swansea close in on Alexandersson as next boss移る可能性について、交渉段階の報道です。",
+      "originalTitle": "Swansea close in on Alexandersson as next boss",
+      "summary": "Swansea City are close to agreeing a deal to appoint Freyr Alexandersson as their new head coach.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwj0579d8jvpo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T13:56:02.000Z"
+    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cqvg23jg6x78o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
@@ -32,7 +47,7 @@
       "parsed": false,
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6d91j5geepqo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-27T15:08:41.000Z"
+      "date": "2026-11-28T10:28:36.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/videos/cw5y1e747375o?at_medium=RSS&at_campaign=rss",
@@ -48,36 +63,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/videos/cw5y1e747375o?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-28T07:29:50.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cmly5j49ypzqo?at_medium=RSS&at_campaign=rss",
-      "status": "agreed",
-      "player": "What happens now for Bayern Munich and Musiala?",
-      "titleJa": "移籍情報：What happens now for Bayern Munich and Musiala?",
-      "from": "",
-      "to": "",
-      "summaryJa": "What happens now for Bayern Munich and Musiala?移る可能性について、合意段階の報道です。",
-      "originalTitle": "What happens now for Bayern Munich and Musiala?",
-      "summary": "Bayern Munich's Jamal Musiala might never return to his previous level and will deal with a medical condition for the rest of his life. What happens next?",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmly5j49ypzqo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-27T15:03:12.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cmq5v84vw818o?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Bournemouth 'allowed to dream' as fans book Europa League final hotels",
-      "titleJa": "移籍情報：Bournemouth 'allowed to dream' as fans book Europa League final hotels",
-      "from": "",
-      "to": "",
-      "summaryJa": "Bournemouth 'allowed to dream' as fans book Europa League final hotels移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Bournemouth 'allowed to dream' as fans book Europa League final hotels",
-      "summary": "Bournemouth are dreaming of winning the Europa League after joining a select band of teams who have won their first five European games.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmq5v84vw818o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-26T22:27:52.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cq20x16zxxzeo?at_medium=RSS&at_campaign=rss",
@@ -125,6 +110,21 @@
       "date": "2026-11-19T17:54:30.000Z"
     },
     {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cq143gn0gd80o?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Sheffield United scout Hearts' McPake - gossip",
+      "titleJa": "移籍情報：Sheffield United scout Hearts' McPake - gossip",
+      "from": "",
+      "to": "",
+      "summaryJa": "Sheffield United scout Hearts' McPake - gossip移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Sheffield United scout Hearts' McPake - gossip",
+      "summary": "Hearts winger linked with Sheffield United as former St Johnstone chairman reveals 49ers approach.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq143gn0gd80o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T08:36:34.000Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/sport/football/articles/c3x29q4nwe1ko?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
       "player": "Ipswich Women sign Ademiluyi for record fee",
@@ -138,21 +138,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/c3x29q4nwe1ko?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-27T12:10:39.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sounds/play/p0pq0m9k?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "BBC Women's Football Weekly",
-      "titleJa": "移籍情報：BBC Women's Football Weekly",
-      "from": "",
-      "to": "",
-      "summaryJa": "BBC Women's Football Weekly移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "BBC Women's Football Weekly",
-      "summary": "Three Lionesses join Ellen, Ben & Em ahead of their 2027 World Cup play-off final.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pq0m9k?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-26T11:18:00.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cz7z09v9pp1o?at_medium=RSS&at_campaign=rss",
