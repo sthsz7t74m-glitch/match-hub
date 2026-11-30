@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T00:29:29.449Z",
+  "updatedAt": "2026-11-30T14:00:00.666Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
@@ -50,6 +50,21 @@
       "date": "2026-11-29T21:20:47.000Z"
     },
     {
+      "id": "https://www.bbc.co.uk/sounds/play/p0pqk4wf?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Football Daily",
+      "titleJa": "移籍情報：Football Daily",
+      "from": "",
+      "to": "",
+      "summaryJa": "Football Daily移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Football Daily",
+      "summary": "Dale Johnson, Adam Crafton & Lars Sivertsen join Rick & Lloyd after Arsenal v Man City.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pqk4wf?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-30T01:06:00.000Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/sport/football/videos/c65y13nqyx1jo?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
       "player": "Crystal Palace need to strengthen in January - Frank",
@@ -95,19 +110,19 @@
       "date": "2026-11-19T17:54:30.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c3x29q4nwe1ko?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmvg2jne58qpo?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
-      "player": "Ipswich Women sign Ademiluyi for record fee",
-      "titleJa": "移籍情報：Ipswich Women sign Ademiluyi for record fee",
+      "player": "Hassan removes Celtic mentions from social media - gossip",
+      "titleJa": "移籍情報：Hassan removes Celtic mentions from social media - gossip",
       "from": "",
       "to": "",
-      "summaryJa": "Ipswich Women sign Ademiluyi for record fee移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Ipswich Women sign Ademiluyi for record fee",
-      "summary": "Ipswich Town Women confirm the permanent signing of England youth international Princess Ademiluyi for a club record fee.",
+      "summaryJa": "Hassan removes Celtic mentions from social media - gossip移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Hassan removes Celtic mentions from social media - gossip",
+      "summary": "Celtic winger removes Celtic mentions from social media as veteran former Dundee United player finds new club.",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3x29q4nwe1ko?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-27T12:10:39.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2jne58qpo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-30T07:33:05.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cz7z09v9pp1o?at_medium=RSS&at_campaign=rss",
