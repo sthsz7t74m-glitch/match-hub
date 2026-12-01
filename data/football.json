@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T15:47:07.545Z",
+  "updatedAt": "2026-12-01T06:13:39.751Z",
   "season": "2026",
   "dataSource": "football-data.org",
   "dataMode": "current-free-plan",
@@ -33950,7 +33950,7 @@
     {
       "id": 558516,
       "date": "2026-11-30T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Serie A",
       "competitionJa": "セリエA",
@@ -33972,19 +33972,19 @@
         "logo": "https://crests.football-data.org/102.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         }
       },
       "events": []
@@ -33992,7 +33992,7 @@
     {
       "id": 558510,
       "date": "2026-11-30T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Serie A",
       "competitionJa": "セリエA",
@@ -34014,19 +34014,19 @@
         "logo": "https://crests.football-data.org/98.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       },
       "events": []
@@ -34034,7 +34034,7 @@
     {
       "id": 564763,
       "date": "2026-11-30T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Primera Division",
       "competitionJa": "ラ・リーガ",
@@ -34056,19 +34056,19 @@
         "logo": "https://crests.football-data.org/82.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "events": []
@@ -87344,6 +87344,24 @@
         {
           "rank": 11,
           "team": {
+            "id": 80,
+            "name": "RCD Espanyol de Barcelona",
+            "shortName": "エスパニョール",
+            "logo": "https://crests.football-data.org/80.png"
+          },
+          "played": 14,
+          "win": 4,
+          "draw": 4,
+          "lose": 6,
+          "goalsFor": 14,
+          "goalsAgainst": 14,
+          "goalsDiff": 0,
+          "points": 16,
+          "form": ""
+        },
+        {
+          "rank": 12,
+          "team": {
             "id": 79,
             "name": "CA Osasuna",
             "shortName": "オサスナ",
@@ -87357,24 +87375,6 @@
           "goalsAgainst": 24,
           "goalsDiff": -10,
           "points": 16,
-          "form": ""
-        },
-        {
-          "rank": 12,
-          "team": {
-            "id": 80,
-            "name": "RCD Espanyol de Barcelona",
-            "shortName": "エスパニョール",
-            "logo": "https://crests.football-data.org/80.png"
-          },
-          "played": 13,
-          "win": 4,
-          "draw": 3,
-          "lose": 6,
-          "goalsFor": 14,
-          "goalsAgainst": 14,
-          "goalsDiff": 0,
-          "points": 15,
           "form": ""
         },
         {
@@ -87452,6 +87452,24 @@
         {
           "rank": 17,
           "team": {
+            "id": 82,
+            "name": "Getafe CF",
+            "shortName": "ヘタフェ",
+            "logo": "https://crests.football-data.org/82.png"
+          },
+          "played": 14,
+          "win": 3,
+          "draw": 4,
+          "lose": 7,
+          "goalsFor": 8,
+          "goalsAgainst": 21,
+          "goalsDiff": -13,
+          "points": 13,
+          "form": ""
+        },
+        {
+          "rank": 18,
+          "team": {
             "id": 88,
             "name": "Levante UD",
             "shortName": "レバンテ",
@@ -87464,24 +87482,6 @@
           "goalsFor": 18,
           "goalsAgainst": 25,
           "goalsDiff": -7,
-          "points": 12,
-          "form": ""
-        },
-        {
-          "rank": 18,
-          "team": {
-            "id": 82,
-            "name": "Getafe CF",
-            "shortName": "ヘタフェ",
-            "logo": "https://crests.football-data.org/82.png"
-          },
-          "played": 13,
-          "win": 3,
-          "draw": 3,
-          "lose": 7,
-          "goalsFor": 8,
-          "goalsAgainst": 21,
-          "goalsDiff": -13,
           "points": 12,
           "form": ""
         },
@@ -87587,6 +87587,24 @@
         {
           "rank": 4,
           "team": {
+            "id": 98,
+            "name": "AC Milan",
+            "shortName": "ACミラン",
+            "logo": "https://crests.football-data.org/98.png"
+          },
+          "played": 13,
+          "win": 9,
+          "draw": 3,
+          "lose": 1,
+          "goalsFor": 29,
+          "goalsAgainst": 14,
+          "goalsDiff": 15,
+          "points": 30,
+          "form": ""
+        },
+        {
+          "rank": 5,
+          "team": {
             "id": 7397,
             "name": "Como 1907",
             "shortName": "コモ",
@@ -87600,24 +87618,6 @@
           "goalsAgainst": 10,
           "goalsDiff": 13,
           "points": 29,
-          "form": ""
-        },
-        {
-          "rank": 5,
-          "team": {
-            "id": 98,
-            "name": "AC Milan",
-            "shortName": "ACミラン",
-            "logo": "https://crests.football-data.org/98.png"
-          },
-          "played": 12,
-          "win": 8,
-          "draw": 3,
-          "lose": 1,
-          "goalsFor": 28,
-          "goalsAgainst": 14,
-          "goalsDiff": 14,
-          "points": 27,
           "form": ""
         },
         {
@@ -87695,6 +87695,24 @@
         {
           "rank": 10,
           "team": {
+            "id": 102,
+            "name": "Atalanta BC",
+            "shortName": "アタランタ",
+            "logo": "https://crests.football-data.org/102.png"
+          },
+          "played": 13,
+          "win": 5,
+          "draw": 3,
+          "lose": 5,
+          "goalsFor": 23,
+          "goalsAgainst": 25,
+          "goalsDiff": -2,
+          "points": 18,
+          "form": ""
+        },
+        {
+          "rank": 11,
+          "team": {
             "id": 107,
             "name": "Genoa CFC",
             "shortName": "ジェノア",
@@ -87711,39 +87729,21 @@
           "form": ""
         },
         {
-          "rank": 11,
+          "rank": 12,
           "team": {
             "id": 104,
             "name": "Cagliari Calcio",
             "shortName": "カリアリ",
             "logo": "https://crests.football-data.org/104.png"
           },
-          "played": 12,
+          "played": 13,
           "win": 5,
           "draw": 1,
-          "lose": 6,
+          "lose": 7,
           "goalsFor": 10,
-          "goalsAgainst": 17,
-          "goalsDiff": -7,
+          "goalsAgainst": 18,
+          "goalsDiff": -8,
           "points": 16,
-          "form": ""
-        },
-        {
-          "rank": 12,
-          "team": {
-            "id": 102,
-            "name": "Atalanta BC",
-            "shortName": "アタランタ",
-            "logo": "https://crests.football-data.org/102.png"
-          },
-          "played": 12,
-          "win": 4,
-          "draw": 3,
-          "lose": 5,
-          "goalsFor": 21,
-          "goalsAgainst": 24,
-          "goalsDiff": -3,
-          "points": 15,
           "form": ""
         },
         {
@@ -87790,13 +87790,13 @@
             "shortName": "レッチェ",
             "logo": "https://crests.football-data.org/5890.png"
           },
-          "played": 12,
+          "played": 13,
           "win": 3,
           "draw": 1,
-          "lose": 8,
-          "goalsFor": 12,
-          "goalsAgainst": 25,
-          "goalsDiff": -13,
+          "lose": 9,
+          "goalsFor": 13,
+          "goalsAgainst": 27,
+          "goalsDiff": -14,
           "points": 10,
           "form": ""
         },
@@ -88454,7 +88454,7 @@
             "id": 535,
             "name": "Le Mans FC",
             "shortName": "Le Mans FC",
-            "logo": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
+            "logo": "https://crests.football-data.org/535.png"
           },
           "played": 12,
           "win": 3,
