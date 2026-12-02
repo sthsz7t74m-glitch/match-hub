@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:13:39.751Z",
+  "updatedAt": "2026-12-02T02:44:39.497Z",
   "season": "2026",
   "dataSource": "football-data.org",
   "dataMode": "current-free-plan",
@@ -34076,7 +34076,7 @@
     {
       "id": 560668,
       "date": "2026-12-01T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Premier League",
       "competitionJa": "プレミアリーグ",
@@ -34098,19 +34098,19 @@
         "logo": "https://crests.football-data.org/349.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       },
       "events": []
@@ -87029,6 +87029,24 @@
         {
           "rank": 14,
           "team": {
+            "id": 1076,
+            "name": "Coventry City FC",
+            "shortName": "Coventry City FC",
+            "logo": "https://crests.football-data.org/1076.png"
+          },
+          "played": 13,
+          "win": 5,
+          "draw": 0,
+          "lose": 8,
+          "goalsFor": 15,
+          "goalsAgainst": 24,
+          "goalsDiff": -9,
+          "points": 15,
+          "form": ""
+        },
+        {
+          "rank": 15,
+          "team": {
             "id": 351,
             "name": "Nottingham Forest FC",
             "shortName": "ノッティンガム・フォレスト",
@@ -87045,38 +87063,20 @@
           "form": ""
         },
         {
-          "rank": 15,
+          "rank": 16,
           "team": {
             "id": 349,
             "name": "Ipswich Town FC",
             "shortName": "Ipswich Town FC",
             "logo": "https://crests.football-data.org/349.png"
           },
-          "played": 12,
+          "played": 13,
           "win": 3,
           "draw": 3,
-          "lose": 6,
+          "lose": 7,
           "goalsFor": 17,
-          "goalsAgainst": 24,
-          "goalsDiff": -7,
-          "points": 12,
-          "form": ""
-        },
-        {
-          "rank": 16,
-          "team": {
-            "id": 1076,
-            "name": "Coventry City FC",
-            "shortName": "Coventry City FC",
-            "logo": "https://crests.football-data.org/1076.png"
-          },
-          "played": 12,
-          "win": 4,
-          "draw": 0,
-          "lose": 8,
-          "goalsFor": 13,
-          "goalsAgainst": 24,
-          "goalsDiff": -11,
+          "goalsAgainst": 26,
+          "goalsDiff": -9,
           "points": 12,
           "form": ""
         },
