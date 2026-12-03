@@ -1,18 +1,8 @@
 {
-  "updatedAt": "2026-12-01T19:51:47.834Z",
+  "updatedAt": "2026-12-03T01:01:06.066Z",
   "source": "ESPN multi-competition annual adapter",
   "competitionCount": 15,
   "competitions": [
-    {
-      "code": "fifa.world",
-      "name": "FIFAワールドカップ",
-      "count": 104
-    },
-    {
-      "code": "fifa.worldq.uefa",
-      "name": "W杯欧州予選",
-      "count": 204
-    },
     {
       "code": "fifa.worldq.conmebol",
       "name": "W杯南米予選",
@@ -24,9 +14,24 @@
       "count": 100
     },
     {
+      "code": "fifa.worldq.uefa",
+      "name": "W杯欧州予選",
+      "count": 204
+    },
+    {
+      "code": "fifa.world",
+      "name": "FIFAワールドカップ",
+      "count": 104
+    },
+    {
       "code": "uefa.euro",
       "name": "UEFA欧州選手権",
       "count": 51
+    },
+    {
+      "code": "fifa.worldq.afc",
+      "name": "W杯アジア予選",
+      "count": 170
     },
     {
       "code": "fifa.worldq.ofc",
@@ -39,14 +44,9 @@
       "count": 219
     },
     {
-      "code": "fifa.worldq.afc",
-      "name": "W杯アジア予選",
-      "count": 170
-    },
-    {
-      "code": "uefa.nations",
-      "name": "UEFAネーションズリーグ",
-      "count": 370
+      "code": "afc.asian.cup",
+      "name": "AFCアジアカップ",
+      "count": 91
     },
     {
       "code": "concacaf.gold",
@@ -54,9 +54,9 @@
       "count": 31
     },
     {
-      "code": "afc.asian.cup",
-      "name": "AFCアジアカップ",
-      "count": 91
+      "code": "uefa.nations",
+      "name": "UEFAネーションズリーグ",
+      "count": 370
     },
     {
       "code": "conmebol.america",
@@ -64,14 +64,14 @@
       "count": 32
     },
     {
-      "code": "fifa.friendly",
-      "name": "国際親善試合",
-      "count": 1006
-    },
-    {
       "code": "caf.nations",
       "name": "アフリカネーションズカップ",
       "count": 104
+    },
+    {
+      "code": "fifa.friendly",
+      "name": "国際親善試合",
+      "count": 1006
     },
     {
       "code": "fifa.olympics",
@@ -82,12 +82,12 @@
   "skippedCompetitions": [
     {
       "code": "conmebol.copa_america",
-      "year": 2027,
+      "year": 2025,
       "reason": "HTTP 400"
     },
     {
       "code": "conmebol.copa_america",
-      "year": 2024,
+      "year": 2027,
       "reason": "HTTP 400"
     },
     {
@@ -97,7 +97,7 @@
     },
     {
       "code": "conmebol.copa_america",
-      "year": 2025,
+      "year": 2024,
       "reason": "HTTP 400"
     }
   ],
@@ -51800,6 +51800,26 @@
       "homeScore": 0,
       "awayScore": 0,
       "venue": "King Fahd Stadium",
+      "source": "ESPN",
+      "decision": null,
+      "decisionLabel": "",
+      "penalties": null
+    },
+    {
+      "id": "fifa.friendly-401937785",
+      "kickoff": "2027-01-31T20:00Z",
+      "status": "scheduled",
+      "competition": "国際親善試合",
+      "competitionCode": "fifa.friendly",
+      "stage": "2027-international-friendly",
+      "round": "",
+      "home": "mexico",
+      "away": "guatemala",
+      "homeName": "Mexico",
+      "awayName": "Guatemala",
+      "homeScore": 0,
+      "awayScore": 0,
+      "venue": "Q2 Stadium",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
