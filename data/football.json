@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T02:44:39.497Z",
+  "updatedAt": "2026-12-03T01:08:57.688Z",
   "season": "2026",
   "dataSource": "football-data.org",
   "dataMode": "current-free-plan",
@@ -34118,7 +34118,7 @@
     {
       "id": 564855,
       "date": "2026-12-02T18:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Primera Division",
       "competitionJa": "ラ・リーガ",
@@ -34140,19 +34140,19 @@
         "logo": "https://crests.football-data.org/86.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 4
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 4
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "events": []
@@ -34496,7 +34496,7 @@
     {
       "id": 564857,
       "date": "2026-12-02T20:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Primera Division",
       "competitionJa": "ラ・リーガ",
@@ -34518,19 +34518,19 @@
         "logo": "https://crests.football-data.org/78.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       },
       "events": []
@@ -86800,14 +86800,14 @@
             "shortName": "アーセナル",
             "logo": "https://crests.football-data.org/57.png"
           },
-          "played": 12,
+          "played": 13,
           "win": 9,
-          "draw": 2,
+          "draw": 3,
           "lose": 1,
-          "goalsFor": 19,
-          "goalsAgainst": 9,
+          "goalsFor": 20,
+          "goalsAgainst": 10,
           "goalsDiff": 10,
-          "points": 29,
+          "points": 30,
           "form": ""
         },
         {
@@ -86818,50 +86818,50 @@
             "shortName": "マンチェスター・シティ",
             "logo": "https://crests.football-data.org/65.png"
           },
-          "played": 12,
-          "win": 7,
+          "played": 13,
+          "win": 8,
           "draw": 2,
           "lose": 3,
-          "goalsFor": 24,
+          "goalsFor": 26,
           "goalsAgainst": 16,
-          "goalsDiff": 8,
-          "points": 23,
+          "goalsDiff": 10,
+          "points": 26,
           "form": ""
         },
         {
           "rank": 3,
-          "team": {
-            "id": 397,
-            "name": "Brighton & Hove Albion FC",
-            "shortName": "ブライトン",
-            "logo": "https://crests.football-data.org/397.png"
-          },
-          "played": 12,
-          "win": 7,
-          "draw": 1,
-          "lose": 4,
-          "goalsFor": 26,
-          "goalsAgainst": 10,
-          "goalsDiff": 16,
-          "points": 22,
-          "form": ""
-        },
-        {
-          "rank": 4,
           "team": {
             "id": 64,
             "name": "Liverpool FC",
             "shortName": "リヴァプール",
             "logo": "https://crests.football-data.org/64.png"
           },
-          "played": 12,
-          "win": 6,
+          "played": 13,
+          "win": 7,
           "draw": 4,
           "lose": 2,
-          "goalsFor": 19,
-          "goalsAgainst": 11,
-          "goalsDiff": 8,
-          "points": 22,
+          "goalsFor": 21,
+          "goalsAgainst": 12,
+          "goalsDiff": 9,
+          "points": 25,
+          "form": ""
+        },
+        {
+          "rank": 4,
+          "team": {
+            "id": 397,
+            "name": "Brighton & Hove Albion FC",
+            "shortName": "ブライトン",
+            "logo": "https://crests.football-data.org/397.png"
+          },
+          "played": 13,
+          "win": 7,
+          "draw": 2,
+          "lose": 4,
+          "goalsFor": 26,
+          "goalsAgainst": 10,
+          "goalsDiff": 16,
+          "points": 23,
           "form": ""
         },
         {
@@ -86872,14 +86872,14 @@
             "shortName": "ボーンマス",
             "logo": "https://crests.football-data.org/bournemouth.png"
           },
-          "played": 12,
+          "played": 13,
           "win": 6,
-          "draw": 3,
+          "draw": 4,
           "lose": 3,
           "goalsFor": 20,
           "goalsAgainst": 15,
           "goalsDiff": 5,
-          "points": 21,
+          "points": 22,
           "form": ""
         },
         {
@@ -86890,14 +86890,14 @@
             "shortName": "ブレントフォード",
             "logo": "https://crests.football-data.org/402.png"
           },
-          "played": 12,
+          "played": 13,
           "win": 5,
-          "draw": 5,
+          "draw": 6,
           "lose": 2,
-          "goalsFor": 24,
-          "goalsAgainst": 11,
+          "goalsFor": 25,
+          "goalsAgainst": 12,
           "goalsDiff": 13,
-          "points": 20,
+          "points": 21,
           "form": ""
         },
         {
@@ -86908,18 +86908,72 @@
             "shortName": "リーズ・ユナイテッド",
             "logo": "https://crests.football-data.org/341.png"
           },
-          "played": 12,
+          "played": 13,
           "win": 5,
           "draw": 5,
-          "lose": 2,
+          "lose": 3,
           "goalsFor": 17,
-          "goalsAgainst": 9,
-          "goalsDiff": 8,
+          "goalsAgainst": 11,
+          "goalsDiff": 6,
           "points": 20,
           "form": ""
         },
         {
           "rank": 8,
+          "team": {
+            "id": 61,
+            "name": "Chelsea FC",
+            "shortName": "チェルシー",
+            "logo": "https://crests.football-data.org/61.png"
+          },
+          "played": 13,
+          "win": 6,
+          "draw": 1,
+          "lose": 6,
+          "goalsFor": 24,
+          "goalsAgainst": 24,
+          "goalsDiff": 0,
+          "points": 19,
+          "form": ""
+        },
+        {
+          "rank": 9,
+          "team": {
+            "id": 67,
+            "name": "Newcastle United FC",
+            "shortName": "ニューカッスル・ユナイテッド",
+            "logo": "https://crests.football-data.org/67.png"
+          },
+          "played": 13,
+          "win": 5,
+          "draw": 4,
+          "lose": 4,
+          "goalsFor": 18,
+          "goalsAgainst": 19,
+          "goalsDiff": -1,
+          "points": 19,
+          "form": ""
+        },
+        {
+          "rank": 10,
+          "team": {
+            "id": 322,
+            "name": "Hull City AFC",
+            "shortName": "Hull City AFC",
+            "logo": "https://crests.football-data.org/322.png"
+          },
+          "played": 13,
+          "win": 4,
+          "draw": 6,
+          "lose": 3,
+          "goalsFor": 17,
+          "goalsAgainst": 14,
+          "goalsDiff": 3,
+          "points": 18,
+          "form": ""
+        },
+        {
+          "rank": 11,
           "team": {
             "id": 73,
             "name": "Tottenham Hotspur FC",
@@ -86937,93 +86991,39 @@
           "form": ""
         },
         {
-          "rank": 9,
-          "team": {
-            "id": 322,
-            "name": "Hull City AFC",
-            "shortName": "Hull City AFC",
-            "logo": "https://crests.football-data.org/322.png"
-          },
-          "played": 12,
-          "win": 4,
-          "draw": 5,
-          "lose": 3,
-          "goalsFor": 16,
-          "goalsAgainst": 13,
-          "goalsDiff": 3,
-          "points": 17,
-          "form": ""
-        },
-        {
-          "rank": 10,
-          "team": {
-            "id": 62,
-            "name": "Everton FC",
-            "shortName": "エヴァートン",
-            "logo": "https://crests.football-data.org/62.png"
-          },
-          "played": 12,
-          "win": 4,
-          "draw": 5,
-          "lose": 3,
-          "goalsFor": 13,
-          "goalsAgainst": 15,
-          "goalsDiff": -2,
-          "points": 17,
-          "form": ""
-        },
-        {
-          "rank": 11,
-          "team": {
-            "id": 61,
-            "name": "Chelsea FC",
-            "shortName": "チェルシー",
-            "logo": "https://crests.football-data.org/61.png"
-          },
-          "played": 12,
-          "win": 5,
-          "draw": 1,
-          "lose": 6,
-          "goalsFor": 22,
-          "goalsAgainst": 23,
-          "goalsDiff": -1,
-          "points": 16,
-          "form": ""
-        },
-        {
           "rank": 12,
-          "team": {
-            "id": 67,
-            "name": "Newcastle United FC",
-            "shortName": "ニューカッスル・ユナイテッド",
-            "logo": "https://crests.football-data.org/67.png"
-          },
-          "played": 12,
-          "win": 4,
-          "draw": 4,
-          "lose": 4,
-          "goalsFor": 16,
-          "goalsAgainst": 18,
-          "goalsDiff": -2,
-          "points": 16,
-          "form": ""
-        },
-        {
-          "rank": 13,
           "team": {
             "id": 58,
             "name": "Aston Villa FC",
             "shortName": "アストン・ヴィラ",
             "logo": "https://crests.football-data.org/58.png"
           },
-          "played": 12,
-          "win": 3,
+          "played": 13,
+          "win": 4,
           "draw": 6,
           "lose": 3,
-          "goalsFor": 16,
-          "goalsAgainst": 19,
+          "goalsFor": 18,
+          "goalsAgainst": 20,
+          "goalsDiff": -2,
+          "points": 18,
+          "form": ""
+        },
+        {
+          "rank": 13,
+          "team": {
+            "id": 62,
+            "name": "Everton FC",
+            "shortName": "エヴァートン",
+            "logo": "https://crests.football-data.org/62.png"
+          },
+          "played": 13,
+          "win": 4,
+          "draw": 5,
+          "lose": 4,
+          "goalsFor": 14,
+          "goalsAgainst": 17,
           "goalsDiff": -3,
-          "points": 15,
+          "points": 17,
           "form": ""
         },
         {
@@ -87052,14 +87052,14 @@
             "shortName": "ノッティンガム・フォレスト",
             "logo": "https://crests.football-data.org/351.png"
           },
-          "played": 12,
+          "played": 13,
           "win": 3,
-          "draw": 3,
+          "draw": 4,
           "lose": 6,
-          "goalsFor": 12,
-          "goalsAgainst": 17,
+          "goalsFor": 13,
+          "goalsAgainst": 18,
           "goalsDiff": -5,
-          "points": 12,
+          "points": 13,
           "form": ""
         },
         {
@@ -87106,13 +87106,13 @@
             "shortName": "サンダーランド",
             "logo": "https://crests.football-data.org/71.png"
           },
-          "played": 12,
+          "played": 13,
           "win": 2,
           "draw": 3,
-          "lose": 7,
-          "goalsFor": 8,
-          "goalsAgainst": 19,
-          "goalsDiff": -11,
+          "lose": 8,
+          "goalsFor": 9,
+          "goalsAgainst": 21,
+          "goalsDiff": -12,
           "points": 9,
           "form": ""
         },
@@ -87124,13 +87124,13 @@
             "shortName": "マンチェスター・ユナイテッド",
             "logo": "https://crests.football-data.org/66.png"
           },
-          "played": 12,
+          "played": 13,
           "win": 1,
           "draw": 5,
-          "lose": 6,
-          "goalsFor": 14,
-          "goalsAgainst": 27,
-          "goalsDiff": -13,
+          "lose": 7,
+          "goalsFor": 15,
+          "goalsAgainst": 29,
+          "goalsDiff": -14,
           "points": 8,
           "form": ""
         },
@@ -87142,13 +87142,13 @@
             "shortName": "クリスタル・パレス",
             "logo": "https://crests.football-data.org/354.png"
           },
-          "played": 12,
+          "played": 13,
           "win": 2,
           "draw": 1,
-          "lose": 9,
-          "goalsFor": 14,
-          "goalsAgainst": 30,
-          "goalsDiff": -16,
+          "lose": 10,
+          "goalsFor": 15,
+          "goalsAgainst": 32,
+          "goalsDiff": -17,
           "points": 7,
           "form": ""
         }
@@ -87169,50 +87169,50 @@
             "shortName": "バルセロナ",
             "logo": "https://crests.football-data.org/81.png"
           },
-          "played": 14,
-          "win": 13,
+          "played": 15,
+          "win": 14,
           "draw": 0,
           "lose": 1,
-          "goalsFor": 56,
-          "goalsAgainst": 16,
-          "goalsDiff": 40,
-          "points": 39,
+          "goalsFor": 58,
+          "goalsAgainst": 17,
+          "goalsDiff": 41,
+          "points": 42,
           "form": ""
         },
         {
           "rank": 2,
-          "team": {
-            "id": 78,
-            "name": "Club Atlético de Madrid",
-            "shortName": "アトレティコ・マドリード",
-            "logo": "https://crests.football-data.org/78.png"
-          },
-          "played": 14,
-          "win": 11,
-          "draw": 1,
-          "lose": 2,
-          "goalsFor": 29,
-          "goalsAgainst": 12,
-          "goalsDiff": 17,
-          "points": 34,
-          "form": ""
-        },
-        {
-          "rank": 3,
           "team": {
             "id": 86,
             "name": "Real Madrid CF",
             "shortName": "レアル・マドリード",
             "logo": "https://crests.football-data.org/86.png"
           },
-          "played": 14,
-          "win": 11,
+          "played": 15,
+          "win": 12,
           "draw": 0,
           "lose": 3,
-          "goalsFor": 34,
+          "goalsFor": 38,
           "goalsAgainst": 13,
-          "goalsDiff": 21,
-          "points": 33,
+          "goalsDiff": 25,
+          "points": 36,
+          "form": ""
+        },
+        {
+          "rank": 3,
+          "team": {
+            "id": 78,
+            "name": "Club Atlético de Madrid",
+            "shortName": "アトレティコ・マドリード",
+            "logo": "https://crests.football-data.org/78.png"
+          },
+          "played": 15,
+          "win": 11,
+          "draw": 1,
+          "lose": 3,
+          "goalsFor": 30,
+          "goalsAgainst": 14,
+          "goalsDiff": 16,
+          "points": 34,
           "form": ""
         },
         {
@@ -87259,13 +87259,13 @@
             "shortName": "レアル・ソシエダ",
             "logo": "https://crests.football-data.org/92.png"
           },
-          "played": 14,
+          "played": 15,
           "win": 7,
           "draw": 1,
-          "lose": 6,
+          "lose": 7,
           "goalsFor": 25,
-          "goalsAgainst": 27,
-          "goalsDiff": -2,
+          "goalsAgainst": 31,
+          "goalsDiff": -6,
           "points": 22,
           "form": ""
         },
