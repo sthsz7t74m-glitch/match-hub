@@ -1,9 +1,54 @@
 {
-  "updatedAt": "2026-12-04T15:05:19.240Z",
+  "updatedAt": "2026-12-04T22:36:48.554Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "'No plans' to loan out teenager Dowman - Arteta",
+      "titleJa": "移籍情報：'No plans' to loan out teenager Dowman - Arteta",
+      "from": "",
+      "to": "",
+      "summaryJa": "'No plans' to loan out teenager Dowman - Arteta移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "'No plans' to loan out teenager Dowman - Arteta",
+      "summary": "Arsenal manager Mikel Arteta says \"there are no plans to do that\" when asked if the Premier League champions were looking to loan out teenage midfielder Max Dowman in the January transfer window.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T16:00:12.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Bristol Rovers appoint Evatt as boss",
+      "titleJa": "移籍情報：Bristol Rovers appoint Evatt as boss",
+      "from": "",
+      "to": "",
+      "summaryJa": "Bristol Rovers appoint Evatt as boss移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Bristol Rovers appoint Evatt as boss",
+      "summary": "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T20:48:21.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "O'Neill wants January signings to boost 'physically lightweight' Celtic",
+      "titleJa": "移籍情報：O'Neill wants January signings to boost 'physically lightweight' Celtic",
+      "from": "",
+      "to": "",
+      "summaryJa": "O'Neill wants January signings to boost 'physically lightweight' Celtic移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "O'Neill wants January signings to boost 'physically lightweight' Celtic",
+      "summary": "Manager Martin O'Neill admits Celtic are \"little bit lightweight physically\" and that he hopes to make signings to address that in January.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T15:37:59.000Z"
+    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cx5y125y0rr7o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
@@ -78,21 +123,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-02T12:03:09.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cm702j22zwp3o?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Man City's guilty verdict and the growing concerns of their players",
-      "titleJa": "移籍情報：Man City's guilty verdict and the growing concerns of their players",
-      "from": "",
-      "to": "",
-      "summaryJa": "Man City's guilty verdict and the growing concerns of their players移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Man City's guilty verdict and the growing concerns of their players",
-      "summary": "BBC Sport speaks to a number of sources connected to the Manchester City squad in an attempt to build a picture of what players are feeling about the club's guilty verdict.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm702j22zwp3o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T09:20:30.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
