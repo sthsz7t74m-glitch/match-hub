@@ -1,22 +1,12 @@
 {
-  "updatedAt": "2026-12-03T01:01:06.066Z",
+  "updatedAt": "2026-12-04T03:32:43.347Z",
   "source": "ESPN multi-competition annual adapter",
   "competitionCount": 15,
   "competitions": [
     {
-      "code": "fifa.worldq.conmebol",
-      "name": "W杯南米予選",
-      "count": 60
-    },
-    {
       "code": "fifa.worldq.concacaf",
       "name": "W杯北中米予選",
       "count": 100
-    },
-    {
-      "code": "fifa.worldq.uefa",
-      "name": "W杯欧州予選",
-      "count": 204
     },
     {
       "code": "fifa.world",
@@ -24,14 +14,24 @@
       "count": 104
     },
     {
+      "code": "fifa.worldq.uefa",
+      "name": "W杯欧州予選",
+      "count": 204
+    },
+    {
+      "code": "fifa.worldq.conmebol",
+      "name": "W杯南米予選",
+      "count": 60
+    },
+    {
       "code": "uefa.euro",
       "name": "UEFA欧州選手権",
       "count": 51
     },
     {
-      "code": "fifa.worldq.afc",
-      "name": "W杯アジア予選",
-      "count": 170
+      "code": "fifa.worldq.caf",
+      "name": "W杯アフリカ予選",
+      "count": 219
     },
     {
       "code": "fifa.worldq.ofc",
@@ -39,9 +39,9 @@
       "count": 18
     },
     {
-      "code": "fifa.worldq.caf",
-      "name": "W杯アフリカ予選",
-      "count": 219
+      "code": "fifa.worldq.afc",
+      "name": "W杯アジア予選",
+      "count": 170
     },
     {
       "code": "afc.asian.cup",
@@ -64,14 +64,14 @@
       "count": 32
     },
     {
-      "code": "caf.nations",
-      "name": "アフリカネーションズカップ",
-      "count": 104
-    },
-    {
       "code": "fifa.friendly",
       "name": "国際親善試合",
       "count": 1006
+    },
+    {
+      "code": "caf.nations",
+      "name": "アフリカネーションズカップ",
+      "count": 104
     },
     {
       "code": "fifa.olympics",
@@ -82,7 +82,7 @@
   "skippedCompetitions": [
     {
       "code": "conmebol.copa_america",
-      "year": 2025,
+      "year": 2026,
       "reason": "HTTP 400"
     },
     {
@@ -92,7 +92,7 @@
     },
     {
       "code": "conmebol.copa_america",
-      "year": 2026,
+      "year": 2025,
       "reason": "HTTP 400"
     },
     {
