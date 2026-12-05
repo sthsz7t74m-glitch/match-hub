@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T21:42:51.472Z",
+  "updatedAt": "2026-12-05T03:10:38.570Z",
   "season": "2026",
   "dataSource": "football-data.org",
   "dataMode": "current-free-plan",
@@ -34622,7 +34622,7 @@
     {
       "id": 558502,
       "date": "2026-12-04T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Serie A",
       "competitionJa": "セリエA",
@@ -34664,7 +34664,7 @@
     {
       "id": 559609,
       "date": "2026-12-04T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Ligue 1",
       "competitionJa": "リーグ・アン",
@@ -34706,7 +34706,7 @@
     {
       "id": 564770,
       "date": "2026-12-04T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Primera Division",
       "competitionJa": "ラ・リーガ",
@@ -34728,19 +34728,19 @@
         "logo": "https://crests.football-data.org/80.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         }
       },
       "events": []
@@ -40878,48 +40878,6 @@
       "events": []
     },
     {
-      "id": 564789,
-      "date": "2026-12-20T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Primera Division",
-      "competitionJa": "ラ・リーガ",
-      "leagueId": 140,
-      "leagueCode": "PD",
-      "stage": "REGULAR_SEASON",
-      "round": "第17節",
-      "venue": "",
-      "home": {
-        "id": 82,
-        "name": "Getafe CF",
-        "shortName": "ヘタフェ",
-        "logo": "https://crests.football-data.org/82.png"
-      },
-      "away": {
-        "id": 88,
-        "name": "Levante UD",
-        "shortName": "レバンテ",
-        "logo": "https://crests.football-data.org/88.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
       "id": 558484,
       "date": "2026-12-20T11:30:00Z",
       "status": "TIMED",
@@ -41404,6 +41362,48 @@
         "name": "Udinese Calcio",
         "shortName": "ウディネーゼ",
         "logo": "https://crests.football-data.org/115.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 564789,
+      "date": "2026-12-20T17:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Primera Division",
+      "competitionJa": "ラ・リーガ",
+      "leagueId": 140,
+      "leagueCode": "PD",
+      "stage": "REGULAR_SEASON",
+      "round": "第17節",
+      "venue": "",
+      "home": {
+        "id": 82,
+        "name": "Getafe CF",
+        "shortName": "ヘタフェ",
+        "logo": "https://crests.football-data.org/82.png"
+      },
+      "away": {
+        "id": 88,
+        "name": "Levante UD",
+        "shortName": "レバンテ",
+        "logo": "https://crests.football-data.org/88.png"
       },
       "goals": {
         "home": null,
@@ -87281,8 +87281,8 @@
           "win": 5,
           "draw": 5,
           "lose": 5,
-          "goalsFor": 21,
-          "goalsAgainst": 20,
+          "goalsFor": 22,
+          "goalsAgainst": 21,
           "goalsDiff": 1,
           "points": 20,
           "form": ""
@@ -87353,8 +87353,8 @@
           "win": 4,
           "draw": 5,
           "lose": 6,
-          "goalsFor": 15,
-          "goalsAgainst": 15,
+          "goalsFor": 16,
+          "goalsAgainst": 16,
           "goalsDiff": 0,
           "points": 17,
           "form": ""
@@ -88454,7 +88454,7 @@
             "id": 535,
             "name": "Le Mans FC",
             "shortName": "Le Mans FC",
-            "logo": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
+            "logo": "https://crests.football-data.org/535.png"
           },
           "played": 12,
           "win": 3,
