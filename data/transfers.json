@@ -1,9 +1,24 @@
 {
-  "updatedAt": "2026-12-04T22:36:48.554Z",
+  "updatedAt": "2026-12-05T08:03:44.503Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "European giants eye Donnarumma - Saturday's gossip",
+      "titleJa": "移籍情報：European giants eye Donnarumma - Saturday's gossip",
+      "from": "",
+      "to": "",
+      "summaryJa": "European giants eye Donnarumma - Saturday's gossip移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "European giants eye Donnarumma - Saturday's gossip",
+      "summary": "Manchester City look to retain Gianluigi Donnarumma amid European interest, Liverpool weigh up whether to sign Ronald Araujo permanently and Napoli eye Aston Villa's Tammy Abraham.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T22:51:24.000Z"
+    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
@@ -18,36 +33,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-04T16:00:12.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Bristol Rovers appoint Evatt as boss",
-      "titleJa": "移籍情報：Bristol Rovers appoint Evatt as boss",
-      "from": "",
-      "to": "",
-      "summaryJa": "Bristol Rovers appoint Evatt as boss移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Bristol Rovers appoint Evatt as boss",
-      "summary": "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T20:48:21.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "O'Neill wants January signings to boost 'physically lightweight' Celtic",
-      "titleJa": "移籍情報：O'Neill wants January signings to boost 'physically lightweight' Celtic",
-      "from": "",
-      "to": "",
-      "summaryJa": "O'Neill wants January signings to boost 'physically lightweight' Celtic移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "O'Neill wants January signings to boost 'physically lightweight' Celtic",
-      "summary": "Manager Martin O'Neill admits Celtic are \"little bit lightweight physically\" and that he hopes to make signings to address that in January.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T15:37:59.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cx5y125y0rr7o?at_medium=RSS&at_campaign=rss",
@@ -65,19 +50,34 @@
       "date": "2026-12-04T00:04:54.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cwj3kvxxp4k7o?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
-      "player": "Endrick asks to leave Real Madrid  - Friday's gossip",
-      "titleJa": "移籍情報：Endrick asks to leave Real Madrid  - Friday's gossip",
+      "player": "O'Neill wants January signings to boost 'physically lightweight' Celtic",
+      "titleJa": "移籍情報：O'Neill wants January signings to boost 'physically lightweight' Celtic",
       "from": "",
       "to": "",
-      "summaryJa": "Endrick asks to leave Real Madrid  - Friday's gossip移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Endrick asks to leave Real Madrid  - Friday's gossip",
-      "summary": "Endrick asks to leave Real Madrid amid interest from AC Milan, Manchester United expect at least three departures in January and Chelsea are set to offer Alex Scott a long-term contract.",
+      "summaryJa": "O'Neill wants January signings to boost 'physically lightweight' Celtic移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "O'Neill wants January signings to boost 'physically lightweight' Celtic",
+      "summary": "Manager Martin O'Neill admits Celtic are \"little bit lightweight physically\" and that he hopes to make signings to address that in January.",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwj3kvxxp4k7o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-03T21:46:13.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T15:37:59.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Bristol Rovers appoint Evatt as boss",
+      "titleJa": "移籍情報：Bristol Rovers appoint Evatt as boss",
+      "from": "",
+      "to": "",
+      "summaryJa": "Bristol Rovers appoint Evatt as boss移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Bristol Rovers appoint Evatt as boss",
+      "summary": "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T20:48:21.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cw5y12v0mzdro?at_medium=RSS&at_campaign=rss",
@@ -93,21 +93,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cw5y12v0mzdro?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-04T08:09:51.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/videos/cr8685w9685wo?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Thomas-Asante double earns Coventry win over Ipswich",
-      "titleJa": "移籍情報：Thomas-Asante double earns Coventry win over Ipswich",
-      "from": "",
-      "to": "",
-      "summaryJa": "Thomas-Asante double earns Coventry win over Ipswich移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Thomas-Asante double earns Coventry win over Ipswich",
-      "summary": "Brandon Thomas-Asante's double secures a vital win for Coventry City over Ipswich Town in the Premier League. The Sky Blues move up to 14th place and six points clear of the relegation zone after the 2-0 victory.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr8685w9685wo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T22:54:12.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo?at_medium=RSS&at_campaign=rss",
