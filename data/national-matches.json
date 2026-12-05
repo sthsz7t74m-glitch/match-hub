@@ -1,13 +1,8 @@
 {
-  "updatedAt": "2026-12-04T03:32:43.347Z",
+  "updatedAt": "2026-12-05T11:07:24.376Z",
   "source": "ESPN multi-competition annual adapter",
   "competitionCount": 15,
   "competitions": [
-    {
-      "code": "fifa.worldq.concacaf",
-      "name": "W杯北中米予選",
-      "count": 100
-    },
     {
       "code": "fifa.world",
       "name": "FIFAワールドカップ",
@@ -24,14 +19,19 @@
       "count": 60
     },
     {
-      "code": "uefa.euro",
-      "name": "UEFA欧州選手権",
-      "count": 51
+      "code": "fifa.worldq.concacaf",
+      "name": "W杯北中米予選",
+      "count": 100
     },
     {
       "code": "fifa.worldq.caf",
       "name": "W杯アフリカ予選",
       "count": 219
+    },
+    {
+      "code": "uefa.euro",
+      "name": "UEFA欧州選手権",
+      "count": 51
     },
     {
       "code": "fifa.worldq.ofc",
@@ -42,11 +42,6 @@
       "code": "fifa.worldq.afc",
       "name": "W杯アジア予選",
       "count": 170
-    },
-    {
-      "code": "afc.asian.cup",
-      "name": "AFCアジアカップ",
-      "count": 91
     },
     {
       "code": "concacaf.gold",
@@ -64,9 +59,9 @@
       "count": 32
     },
     {
-      "code": "fifa.friendly",
-      "name": "国際親善試合",
-      "count": 1006
+      "code": "afc.asian.cup",
+      "name": "AFCアジアカップ",
+      "count": 91
     },
     {
       "code": "caf.nations",
@@ -77,17 +72,22 @@
       "code": "fifa.olympics",
       "name": "オリンピック男子サッカー",
       "count": 32
+    },
+    {
+      "code": "fifa.friendly",
+      "name": "国際親善試合",
+      "count": 1006
     }
   ],
   "skippedCompetitions": [
     {
       "code": "conmebol.copa_america",
-      "year": 2026,
+      "year": 2027,
       "reason": "HTTP 400"
     },
     {
       "code": "conmebol.copa_america",
-      "year": 2027,
+      "year": 2026,
       "reason": "HTTP 400"
     },
     {
