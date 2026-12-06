@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:56:48.764Z",
+  "updatedAt": "2026-12-06T10:29:44.033Z",
   "season": "2026",
   "dataSource": "football-data.org",
   "dataMode": "current-free-plan",
@@ -34748,7 +34748,7 @@
     {
       "id": 560676,
       "date": "2026-12-05T12:30:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "elapsed": null,
       "competition": "Premier League",
       "competitionJa": "プレミアリーグ",
@@ -34770,19 +34770,19 @@
         "logo": "https://crests.football-data.org/64.png"
       },
       "goals": {
-        "home": 3,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "score": {
-        "winner": "HOME_TEAM",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 3,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         }
       },
       "events": []
@@ -34832,7 +34832,7 @@
     {
       "id": 558507,
       "date": "2026-12-05T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Serie A",
       "competitionJa": "セリエA",
@@ -34854,19 +34854,19 @@
         "logo": "https://crests.football-data.org/7397.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       },
       "events": []
@@ -35082,9 +35082,51 @@
       "events": []
     },
     {
+      "id": 560673,
+      "date": "2026-12-05T15:00:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Premier League",
+      "competitionJa": "プレミアリーグ",
+      "leagueId": 39,
+      "leagueCode": "PL",
+      "stage": "REGULAR_SEASON",
+      "round": "第14節",
+      "venue": "",
+      "home": {
+        "id": 66,
+        "name": "Manchester United FC",
+        "shortName": "マンチェスター・ユナイテッド",
+        "logo": "https://crests.football-data.org/66.png"
+      },
+      "away": {
+        "id": 1076,
+        "name": "Coventry City FC",
+        "shortName": "Coventry City FC",
+        "logo": "https://crests.football-data.org/1076.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
       "id": 560674,
       "date": "2026-12-05T15:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "elapsed": null,
       "competition": "Premier League",
       "competitionJa": "プレミアリーグ",
@@ -35106,19 +35148,19 @@
         "logo": "https://crests.football-data.org/349.png"
       },
       "goals": {
-        "home": 2,
-        "away": 1
+        "home": null,
+        "away": null
       },
       "score": {
-        "winner": "HOME_TEAM",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 2,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         }
       },
       "events": []
@@ -35126,7 +35168,7 @@
     {
       "id": 560678,
       "date": "2026-12-05T15:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "elapsed": null,
       "competition": "Premier League",
       "competitionJa": "プレミアリーグ",
@@ -35148,19 +35190,19 @@
         "logo": "https://crests.football-data.org/322.png"
       },
       "goals": {
-        "home": 0,
-        "away": 2
+        "home": null,
+        "away": null
       },
       "score": {
-        "winner": "AWAY_TEAM",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 0,
-          "away": 2
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 0,
-          "away": 1
+          "home": null,
+          "away": null
         }
       },
       "events": []
@@ -35168,7 +35210,7 @@
     {
       "id": 560679,
       "date": "2026-12-05T15:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "elapsed": null,
       "competition": "Premier League",
       "competitionJa": "プレミアリーグ",
@@ -35190,19 +35232,19 @@
         "logo": "https://crests.football-data.org/354.png"
       },
       "goals": {
-        "home": 3,
-        "away": 3
+        "home": null,
+        "away": null
       },
       "score": {
-        "winner": "DRAW",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 3,
-          "away": 3
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 0,
-          "away": 3
+          "home": null,
+          "away": null
         }
       },
       "events": []
@@ -35292,51 +35334,9 @@
       "events": []
     },
     {
-      "id": 560673,
-      "date": "2026-12-05T16:35:00Z",
-      "status": "FINISHED",
-      "elapsed": null,
-      "competition": "Premier League",
-      "competitionJa": "プレミアリーグ",
-      "leagueId": 39,
-      "leagueCode": "PL",
-      "stage": "REGULAR_SEASON",
-      "round": "第14節",
-      "venue": "",
-      "home": {
-        "id": 66,
-        "name": "Manchester United FC",
-        "shortName": "マンチェスター・ユナイテッド",
-        "logo": "https://crests.football-data.org/66.png"
-      },
-      "away": {
-        "id": 1076,
-        "name": "Coventry City FC",
-        "shortName": "Coventry City FC",
-        "logo": "https://crests.football-data.org/1076.png"
-      },
-      "goals": {
-        "home": 3,
-        "away": 1
-      },
-      "score": {
-        "winner": "HOME_TEAM",
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": 3,
-          "away": 1
-        },
-        "halfTime": {
-          "home": 3,
-          "away": 0
-        }
-      },
-      "events": []
-    },
-    {
       "id": 558501,
       "date": "2026-12-05T17:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Serie A",
       "competitionJa": "セリエA",
@@ -35358,19 +35358,19 @@
         "logo": "https://crests.football-data.org/108.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 4
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 4
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 1
         }
       },
       "events": []
@@ -35378,7 +35378,7 @@
     {
       "id": 560680,
       "date": "2026-12-05T17:30:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "elapsed": null,
       "competition": "Premier League",
       "competitionJa": "プレミアリーグ",
@@ -35400,19 +35400,19 @@
         "logo": "https://crests.football-data.org/397.png"
       },
       "goals": {
-        "home": 0,
-        "away": 0
+        "home": null,
+        "away": null
       },
       "score": {
-        "winner": "DRAW",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 0,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 0,
-          "away": 0
+          "home": null,
+          "away": null
         }
       },
       "events": []
@@ -35504,7 +35504,7 @@
     {
       "id": 558508,
       "date": "2026-12-05T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Serie A",
       "competitionJa": "セリエA",
@@ -35526,19 +35526,19 @@
         "logo": "https://crests.football-data.org/5890.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       },
       "events": []
@@ -35714,7 +35714,7 @@
     {
       "id": 560677,
       "date": "2026-12-05T20:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "elapsed": null,
       "competition": "Premier League",
       "competitionJa": "プレミアリーグ",
@@ -35736,19 +35736,19 @@
         "logo": "https://crests.football-data.org/65.png"
       },
       "goals": {
-        "home": 1,
-        "away": 1
+        "home": null,
+        "away": null
       },
       "score": {
-        "winner": "DRAW",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 1,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 0,
-          "away": 1
+          "home": null,
+          "away": null
         }
       },
       "events": []
