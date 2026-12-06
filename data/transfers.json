@@ -1,38 +1,23 @@
 {
-  "updatedAt": "2026-12-05T18:11:45.962Z",
+  "updatedAt": "2026-12-06T00:16:47.080Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
   "items": [
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
-      "player": "European giants eye Donnarumma - Saturday's gossip",
-      "titleJa": "移籍情報：European giants eye Donnarumma - Saturday's gossip",
+      "player": "Why latest Scotland heartache feels different for 'numb' Cuthbert",
+      "titleJa": "移籍情報：Why latest Scotland heartache feels different for 'numb' Cuthbert",
       "from": "",
       "to": "",
-      "summaryJa": "European giants eye Donnarumma - Saturday's gossip移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "European giants eye Donnarumma - Saturday's gossip",
-      "summary": "Manchester City look to retain Gianluigi Donnarumma amid European interest, Liverpool weigh up whether to sign Ronald Araujo permanently and Napoli eye Aston Villa's Tammy Abraham.",
+      "summaryJa": "Why latest Scotland heartache feels different for 'numb' Cuthbert移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Why latest Scotland heartache feels different for 'numb' Cuthbert",
+      "summary": "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden.",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T22:51:24.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Burn extends Newcastle deal until summer of 2028",
-      "titleJa": "移籍情報：Burn extends Newcastle deal until summer of 2028",
-      "from": "",
-      "to": "",
-      "summaryJa": "Burn extends Newcastle deal until summer of 2028移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Burn extends Newcastle deal until summer of 2028",
-      "summary": "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-05T11:41:23.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T20:45:30.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro?at_medium=RSS&at_campaign=rss",
@@ -48,21 +33,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-05T06:30:58.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "American dream: The growing MLS influence in the Championship",
-      "titleJa": "移籍情報：American dream: The growing MLS influence in the Championship",
-      "from": "",
-      "to": "",
-      "summaryJa": "American dream: The growing MLS influence in the Championship移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "American dream: The growing MLS influence in the Championship",
-      "summary": "Major League Soccer is increasingly becoming a happy hunting ground for Championship clubs in the transfer market.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-02T12:03:09.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
