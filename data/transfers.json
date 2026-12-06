@@ -1,23 +1,38 @@
 {
-  "updatedAt": "2026-12-06T07:51:00.312Z",
+  "updatedAt": "2026-12-06T17:59:59.682Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
   "items": [
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
-      "player": "Why latest Scotland heartache feels different for 'numb' Cuthbert",
-      "titleJa": "移籍情報：Why latest Scotland heartache feels different for 'numb' Cuthbert",
+      "player": "Wales feel the pain at someone else's party",
+      "titleJa": "移籍情報：Wales feel the pain at someone else's party",
       "from": "",
       "to": "",
-      "summaryJa": "Why latest Scotland heartache feels different for 'numb' Cuthbert移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Why latest Scotland heartache feels different for 'numb' Cuthbert",
-      "summary": "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden.",
+      "summaryJa": "Wales feel the pain at someone else's party移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Wales feel the pain at someone else's party",
+      "summary": "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway.",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-05T20:45:30.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T08:22:02.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cqj9m7zvpk2mo?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Plymouth Parkway - a Middle East takeover without the millions",
+      "titleJa": "移籍情報：Plymouth Parkway - a Middle East takeover without the millions",
+      "from": "",
+      "to": "",
+      "summaryJa": "Plymouth Parkway - a Middle East takeover without the millions移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Plymouth Parkway - a Middle East takeover without the millions",
+      "summary": "Plymouth Parkway's Kuwaiti owner Muizz Mirza tells BBC Sport why he feels his model for the club will bring success.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqj9m7zvpk2mo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T08:35:58.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro?at_medium=RSS&at_campaign=rss",
@@ -48,6 +63,21 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-05T13:44:24.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Why latest Scotland heartache feels different for 'numb' Cuthbert",
+      "titleJa": "移籍情報：Why latest Scotland heartache feels different for 'numb' Cuthbert",
+      "from": "",
+      "to": "",
+      "summaryJa": "Why latest Scotland heartache feels different for 'numb' Cuthbert移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Why latest Scotland heartache feels different for 'numb' Cuthbert",
+      "summary": "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T20:45:30.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cz7z09v9pp1o?at_medium=RSS&at_campaign=rss",
