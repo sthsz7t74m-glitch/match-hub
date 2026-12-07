@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:56:53.169Z",
+  "updatedAt": "2026-12-07T23:53:09.931Z",
   "season": "2026",
   "dataSource": "football-data.org",
   "dataMode": "current-free-plan",
@@ -36470,7 +36470,7 @@
     {
       "id": 558506,
       "date": "2026-12-07T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Serie A",
       "competitionJa": "セリエA",
@@ -36492,19 +36492,19 @@
         "logo": "https://crests.football-data.org/471.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       },
       "events": []
@@ -36512,7 +36512,7 @@
     {
       "id": 558503,
       "date": "2026-12-07T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Serie A",
       "competitionJa": "セリエA",
@@ -36534,19 +36534,19 @@
         "logo": "https://crests.football-data.org/104.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 1
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         }
       },
       "events": []
@@ -87241,14 +87241,14 @@
             "shortName": "セビージャ",
             "logo": "https://crests.football-data.org/559.png"
           },
-          "played": 14,
-          "win": 6,
+          "played": 15,
+          "win": 7,
           "draw": 4,
           "lose": 4,
-          "goalsFor": 22,
-          "goalsAgainst": 22,
-          "goalsDiff": 0,
-          "points": 22,
+          "goalsFor": 28,
+          "goalsAgainst": 23,
+          "goalsDiff": 5,
+          "points": 25,
           "form": ""
         },
         {
@@ -87511,13 +87511,13 @@
             "shortName": "Málaga CF",
             "logo": "https://crests.football-data.org/84.png"
           },
-          "played": 14,
+          "played": 15,
           "win": 0,
           "draw": 5,
-          "lose": 9,
-          "goalsFor": 12,
-          "goalsAgainst": 28,
-          "goalsDiff": -16,
+          "lose": 10,
+          "goalsFor": 13,
+          "goalsAgainst": 34,
+          "goalsDiff": -21,
           "points": 5,
           "form": ""
         }
@@ -87736,13 +87736,13 @@
             "shortName": "カリアリ",
             "logo": "https://crests.football-data.org/104.png"
           },
-          "played": 13,
+          "played": 14,
           "win": 5,
           "draw": 1,
-          "lose": 7,
-          "goalsFor": 10,
-          "goalsAgainst": 18,
-          "goalsDiff": -8,
+          "lose": 8,
+          "goalsFor": 11,
+          "goalsAgainst": 21,
+          "goalsDiff": -10,
           "points": 16,
           "form": ""
         },
@@ -87808,36 +87808,54 @@
             "shortName": "フィオレンティーナ",
             "logo": "https://crests.football-data.org/99.png"
           },
-          "played": 13,
-          "win": 2,
+          "played": 14,
+          "win": 3,
           "draw": 3,
           "lose": 8,
-          "goalsFor": 17,
-          "goalsAgainst": 29,
-          "goalsDiff": -12,
-          "points": 9,
+          "goalsFor": 20,
+          "goalsAgainst": 30,
+          "goalsDiff": -10,
+          "points": 12,
           "form": ""
         },
         {
           "rank": 17,
+          "team": {
+            "id": 454,
+            "name": "Venezia FC",
+            "shortName": "Venezia FC",
+            "logo": "https://crests.football-data.org/454.png"
+          },
+          "played": 14,
+          "win": 3,
+          "draw": 1,
+          "lose": 10,
+          "goalsFor": 10,
+          "goalsAgainst": 26,
+          "goalsDiff": -16,
+          "points": 10,
+          "form": ""
+        },
+        {
+          "rank": 18,
           "team": {
             "id": 471,
             "name": "US Sassuolo Calcio",
             "shortName": "サッスオーロ",
             "logo": "https://crests.football-data.org/471.png"
           },
-          "played": 13,
+          "played": 14,
           "win": 2,
           "draw": 3,
-          "lose": 8,
-          "goalsFor": 16,
-          "goalsAgainst": 31,
-          "goalsDiff": -15,
+          "lose": 9,
+          "goalsFor": 17,
+          "goalsAgainst": 33,
+          "goalsDiff": -16,
           "points": 9,
           "form": ""
         },
         {
-          "rank": 18,
+          "rank": 19,
           "team": {
             "id": 115,
             "name": "Udinese Calcio",
@@ -87855,7 +87873,7 @@
           "form": ""
         },
         {
-          "rank": 19,
+          "rank": 20,
           "team": {
             "id": 112,
             "name": "Parma Calcio 1913",
@@ -87870,24 +87888,6 @@
           "goalsAgainst": 26,
           "goalsDiff": -16,
           "points": 8,
-          "form": ""
-        },
-        {
-          "rank": 20,
-          "team": {
-            "id": 454,
-            "name": "Venezia FC",
-            "shortName": "Venezia FC",
-            "logo": "https://crests.football-data.org/454.png"
-          },
-          "played": 13,
-          "win": 2,
-          "draw": 1,
-          "lose": 10,
-          "goalsFor": 8,
-          "goalsAgainst": 25,
-          "goalsDiff": -17,
-          "points": 7,
           "form": ""
         }
       ]
