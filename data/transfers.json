@@ -1,9 +1,24 @@
 {
-  "updatedAt": "2026-12-07T00:24:20.310Z",
+  "updatedAt": "2026-12-07T13:51:07.307Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss",
+      "status": "official",
+      "player": "Norwich boss Clement to take medical leave from club",
+      "titleJa": "移籍情報：Norwich boss Clement to take medical leave from club",
+      "from": "",
+      "to": "",
+      "summaryJa": "Norwich boss Clement to take medical leave from club移る可能性について、正式発表段階の報道です。",
+      "originalTitle": "Norwich boss Clement to take medical leave from club",
+      "summary": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-07T10:19:06.000Z"
+    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
@@ -50,21 +65,6 @@
       "date": "2026-12-06T23:34:00.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cwm2m91612y0o?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Lincoln name ex-Swansea boss Sheehan as head coach",
-      "titleJa": "移籍情報：Lincoln name ex-Swansea boss Sheehan as head coach",
-      "from": "",
-      "to": "",
-      "summaryJa": "Lincoln name ex-Swansea boss Sheehan as head coach移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Lincoln name ex-Swansea boss Sheehan as head coach",
-      "summary": "Lincoln City name ex-Swansea City boss Alan Sheehan as their head coach on a contract until the end of the 2029-30 season.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwm2m91612y0o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-06T21:16:34.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
       "player": "'I drove 4,000 miles to every club that signed me in football game'",
@@ -95,19 +95,19 @@
       "date": "2026-12-05T13:44:24.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sport/football/articles/cq62pl79r08do?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
-      "player": "Why latest Scotland heartache feels different for 'numb' Cuthbert",
-      "titleJa": "移籍情報：Why latest Scotland heartache feels different for 'numb' Cuthbert",
+      "player": "'Barron future at Middlebrough in further doubt' - gossip",
+      "titleJa": "移籍情報：'Barron future at Middlebrough in further doubt' - gossip",
       "from": "",
       "to": "",
-      "summaryJa": "Why latest Scotland heartache feels different for 'numb' Cuthbert移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Why latest Scotland heartache feels different for 'numb' Cuthbert",
-      "summary": "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden.",
+      "summaryJa": "'Barron future at Middlebrough in further doubt' - gossip移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "'Barron future at Middlebrough in further doubt' - gossip",
+      "summary": "Connor Barron's future on loan to Middlesbrough from Rangers is cast in further doubt as Celtic place £25m price on Camilo Duran's head.",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-05T20:45:30.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq62pl79r08do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-07T07:41:34.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
