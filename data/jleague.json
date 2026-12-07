@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T10:40:32.928Z",
+  "updatedAt": "2026-12-07T11:52:10.439Z",
   "dataSource": "ESPN (J1) + J.LEAGUE official site (J2/J3)",
   "sourceDetails": {
     "j1": "ESPN scoreboard / standings",
@@ -47,13 +47,12 @@
       "j2": 20,
       "j3": 20
     },
-    "officialLogos": 39,
+    "officialLogos": 40,
     "officialVenues": 39
   },
   "errors": [
     "j1 scoreboard: https://site.api.espn.com/apis/site/v2/sports/soccer/jpn.1/scoreboard?dates=20260101-20261231&limit=1000: HTTP 400: {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "fc-osaka profile(osaka): The operation was aborted due to timeout",
-    "fc-osaka profile(fc-osaka): The operation was aborted due to timeout"
+    "fc-osaka profile(osaka): The operation was aborted due to timeout"
   ],
   "teams": [
     {
@@ -571,7 +570,7 @@
       "area": "石川",
       "officialSlug": "kanazawa",
       "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-      "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+      "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
     },
     {
       "id": "gifu",
@@ -602,7 +601,8 @@
       "name": "FC大阪",
       "shortName": "FC大阪",
       "area": "大阪",
-      "officialSlug": "osaka"
+      "officialSlug": "fc-osaka",
+      "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
     },
     {
       "id": "nara",
@@ -646,7 +646,7 @@
       "area": "香川",
       "officialSlug": "sanuki",
       "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-      "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+      "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
     },
     {
       "id": "ehime",
@@ -1221,7 +1221,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
         "home": null,
@@ -1456,7 +1457,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "score": {
         "home": null,
@@ -1597,7 +1598,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "score": {
         "home": null,
@@ -1832,7 +1833,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "score": {
         "home": null,
@@ -2197,7 +2198,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "away": {
         "id": "fukushima",
@@ -2383,7 +2384,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
         "id": "nagano",
@@ -2617,7 +2619,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
         "id": "ryukyu",
@@ -3474,7 +3477,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "score": {
         "home": null,
@@ -3521,7 +3524,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "score": {
         "home": null,
@@ -3745,7 +3748,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "away": {
         "id": "kagoshima",
@@ -4356,7 +4359,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "away": {
         "id": "ehime",
@@ -4412,7 +4415,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
         "home": null,
@@ -4551,7 +4555,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
         "home": null,
@@ -4598,7 +4603,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "score": {
         "home": null,
@@ -4634,7 +4639,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "away": {
         "id": "shiga",
@@ -6149,7 +6154,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "score": {
         "home": null,
@@ -6290,7 +6295,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "score": {
         "home": null,
@@ -6324,7 +6329,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
         "id": "ehime",
@@ -6416,7 +6422,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
         "id": "fukushima",
@@ -6615,7 +6622,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "score": {
         "home": null,
@@ -7074,7 +7081,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "away": {
         "id": "yamaguchi",
@@ -7309,7 +7316,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "away": {
         "id": "tottori",
@@ -8061,7 +8068,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "away": {
         "id": "gifu",
@@ -8117,7 +8124,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
         "home": null,
@@ -8726,7 +8734,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
         "home": null,
@@ -8820,7 +8829,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "score": {
         "home": null,
@@ -8997,7 +9006,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "away": {
         "id": "tochigi-sc",
@@ -9185,7 +9194,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
         "id": "kanazawa",
@@ -9196,7 +9206,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "score": {
         "home": null,
@@ -9243,7 +9253,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "score": {
         "home": null,
@@ -10557,7 +10567,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
         "home": null,
@@ -10640,7 +10651,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "away": {
         "id": "nara",
@@ -10969,7 +10980,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "away": {
         "id": "kumamoto",
@@ -11766,7 +11777,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
         "id": "nara",
@@ -11813,7 +11825,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "away": {
         "id": "kanazawa",
@@ -11824,7 +11836,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "score": {
         "home": null,
@@ -12106,7 +12118,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "score": {
         "home": null,
@@ -12187,7 +12199,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
         "id": "kagoshima",
@@ -12715,7 +12728,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "score": {
         "home": null,
@@ -13456,7 +13469,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "away": {
         "id": "gunma",
@@ -13512,7 +13525,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
         "home": null,
@@ -13548,7 +13562,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "away": {
         "id": "nara",
@@ -13875,7 +13889,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
         "id": "kumamoto",
@@ -14392,7 +14407,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "away": {
         "id": "nagano",
@@ -14580,7 +14595,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "away": {
         "id": "matsumoto",
@@ -15153,7 +15168,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
         "home": null,
@@ -15294,7 +15310,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "score": {
         "home": null,
@@ -15623,7 +15639,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "score": {
         "home": null,
@@ -16505,7 +16521,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "away": {
         "id": "kumamoto",
@@ -16552,7 +16568,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "away": {
         "id": "yamaguchi",
@@ -16655,7 +16671,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
         "home": null,
@@ -17208,7 +17225,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "away": {
         "id": "kagoshima",
@@ -17582,7 +17599,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
         "id": "sanuki",
@@ -17593,7 +17611,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "score": {
         "home": null,
@@ -17687,7 +17705,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "score": {
         "home": null,
@@ -18379,7 +18397,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
         "id": "tochigi-sc",
@@ -18520,7 +18539,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "away": {
         "id": "tottori",
@@ -18717,7 +18736,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
         "home": null,
@@ -19270,7 +19290,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "away": {
         "id": "gifu",
@@ -19375,7 +19395,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "score": {
         "home": null,
@@ -20033,7 +20053,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "score": {
         "home": null,
@@ -20172,7 +20192,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
         "home": null,
@@ -20302,7 +20323,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "away": {
         "id": "fukushima",
@@ -20442,7 +20463,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
         "id": "sagamihara",
@@ -21202,7 +21224,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
         "id": "kitakyushu",
@@ -21262,7 +21285,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "score": {
         "home": null,
@@ -21458,7 +21481,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "score": {
         "home": null,
@@ -21552,7 +21575,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "score": {
         "home": null,
@@ -21729,7 +21752,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "away": {
         "id": "ehime",
@@ -22842,7 +22865,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "score": {
         "home": null,
@@ -23071,7 +23094,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "away": {
         "id": "fc-osaka",
@@ -23080,7 +23103,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
         "home": null,
@@ -23837,7 +23861,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "away": {
         "id": "sanuki",
@@ -23848,7 +23872,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "score": {
         "home": null,
@@ -23979,7 +24003,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
         "id": "yamaguchi",
@@ -24998,7 +25023,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "score": {
         "home": null,
@@ -25035,7 +25060,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "away": {
         "id": "kochi",
@@ -25188,7 +25213,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
         "home": null,
@@ -25703,7 +25729,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
         "home": null,
@@ -25750,7 +25777,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "score": {
         "home": null,
@@ -25880,7 +25907,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "away": {
         "id": "shiga",
@@ -26787,7 +26814,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "away": {
         "id": "tochigi-sc",
@@ -26846,7 +26873,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "score": {
         "home": null,
@@ -26881,7 +26908,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
         "id": "gunma",
@@ -27658,7 +27686,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
         "home": null,
@@ -27850,7 +27879,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "score": {
         "home": null,
@@ -27887,7 +27916,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "away": {
         "id": "sagamihara",
@@ -28703,7 +28732,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "away": {
         "id": "kitakyushu",
@@ -28749,7 +28778,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
         "id": "shiga",
@@ -28952,7 +28982,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "score": {
         "home": null,
@@ -29661,7 +29691,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "away": {
         "id": "matsumoto",
@@ -29853,7 +29883,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "away": {
         "id": "kitakyushu",
@@ -29958,7 +29988,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
         "home": null,
@@ -30617,7 +30648,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
         "id": "tottori",
@@ -30676,7 +30708,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "score": {
         "home": null,
@@ -30724,7 +30756,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "score": {
         "home": null,
@@ -31673,7 +31705,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "away": {
         "id": "fc-osaka",
@@ -31682,7 +31714,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
         "home": null,
@@ -31778,7 +31811,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "score": {
         "home": null,
@@ -32474,7 +32507,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "away": {
         "id": "kochi",
@@ -32519,7 +32552,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
         "id": "matsumoto",
@@ -32660,7 +32694,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "away": {
         "id": "ryukyu",
@@ -33388,7 +33422,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "score": {
         "home": null,
@@ -33484,7 +33518,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "score": {
         "home": null,
@@ -33674,7 +33708,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
         "home": null,
@@ -34370,7 +34405,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "away": {
         "id": "ryukyu",
@@ -34415,7 +34450,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
         "id": "gifu",
@@ -34556,7 +34592,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "away": {
         "id": "gunma",
@@ -35378,7 +35414,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
         "home": null,
@@ -35426,7 +35463,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "score": {
         "home": null,
@@ -35522,7 +35559,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "score": {
         "home": null,
@@ -36266,7 +36303,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "away": {
         "id": "sagamihara",
@@ -36358,7 +36395,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
         "id": "kochi",
@@ -36499,7 +36537,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "away": {
         "id": "nagano",
@@ -37631,7 +37669,8 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "osaka"
+        "officialSlug": "fc-osaka",
+        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "played": 21,
       "win": 11,
@@ -37756,7 +37795,7 @@
         "area": "石川",
         "officialSlug": "kanazawa",
         "logo": "https://www.jleague.jp/image/clubs/kanazawa.svg",
-        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/6 11:36 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
+        "venue": "金沢ゴーゴーカレースタジアム 入場可能数 ： 10,728 人 監督 辻田 真輝 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結果"
       },
       "played": 21,
       "win": 9,
@@ -38031,7 +38070,7 @@
         "area": "香川",
         "officialSlug": "sanuki",
         "logo": "https://www.jleague.jp/image/clubs/sanuki.svg",
-        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/6 11:35 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
+        "venue": "四国化成ＭＥＧＬＩＯスタジアム 入場可能数 ： 22,338 人 監督 大嶽 直人 試合日程をカレンダーに追加 更新日: 2026/12/7 15:45 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録について 概要 日程・結"
       },
       "played": 20,
       "win": 5,
