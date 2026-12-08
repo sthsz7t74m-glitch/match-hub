@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:52:10.439Z",
+  "updatedAt": "2026-12-08T13:31:52.872Z",
   "dataSource": "ESPN (J1) + J.LEAGUE official site (J2/J3)",
   "sourceDetails": {
     "j1": "ESPN scoreboard / standings",
@@ -47,12 +47,13 @@
       "j2": 20,
       "j3": 20
     },
-    "officialLogos": 40,
+    "officialLogos": 39,
     "officialVenues": 39
   },
   "errors": [
     "j1 scoreboard: https://site.api.espn.com/apis/site/v2/sports/soccer/jpn.1/scoreboard?dates=20260101-20261231&limit=1000: HTTP 400: {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "fc-osaka profile(osaka): The operation was aborted due to timeout"
+    "fc-osaka profile(osaka): The operation was aborted due to timeout",
+    "fc-osaka profile(fc-osaka): The operation was aborted due to timeout"
   ],
   "teams": [
     {
@@ -449,7 +450,7 @@
       "area": "徳島",
       "officialSlug": "tokushima",
       "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-      "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+      "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
     },
     {
       "id": "imabari",
@@ -601,8 +602,7 @@
       "name": "FC大阪",
       "shortName": "FC大阪",
       "area": "大阪",
-      "officialSlug": "fc-osaka",
-      "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+      "officialSlug": "osaka"
     },
     {
       "id": "nara",
@@ -753,7 +753,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "score": {
         "home": null,
@@ -1221,8 +1221,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "score": {
         "home": null,
@@ -2384,8 +2383,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "away": {
         "id": "nagano",
@@ -2479,7 +2477,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "away": {
         "id": "tosu",
@@ -2619,8 +2617,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "away": {
         "id": "ryukyu",
@@ -3054,7 +3051,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "score": {
         "home": null,
@@ -4124,7 +4121,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "away": {
         "id": "oita",
@@ -4415,8 +4412,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "score": {
         "home": null,
@@ -4555,8 +4551,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "score": {
         "home": null,
@@ -4827,7 +4822,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "away": {
         "id": "iwaki",
@@ -5449,7 +5444,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "score": {
         "home": null,
@@ -6329,8 +6324,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "away": {
         "id": "ehime",
@@ -6422,8 +6416,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "away": {
         "id": "fukushima",
@@ -6810,7 +6803,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "score": {
         "home": null,
@@ -7739,7 +7732,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "away": {
         "id": "tochigi-city",
@@ -8124,8 +8117,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "score": {
         "home": null,
@@ -8313,7 +8305,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "score": {
         "home": null,
@@ -8734,8 +8726,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "score": {
         "home": null,
@@ -9194,8 +9185,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "away": {
         "id": "kanazawa",
@@ -9383,7 +9373,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "away": {
         "id": "imabari",
@@ -10193,7 +10183,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "score": {
         "home": null,
@@ -10567,8 +10557,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "score": {
         "home": null,
@@ -11591,7 +11580,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "away": {
         "id": "hachinohe",
@@ -11777,8 +11766,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "away": {
         "id": "nara",
@@ -12071,7 +12059,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "score": {
         "home": null,
@@ -12199,8 +12187,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "away": {
         "id": "kagoshima",
@@ -13281,7 +13268,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "away": {
         "id": "yokohama-fc",
@@ -13525,8 +13512,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "score": {
         "home": null,
@@ -13889,8 +13875,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "away": {
         "id": "kumamoto",
@@ -13995,7 +13980,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "score": {
         "home": null,
@@ -15018,7 +15003,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "away": {
         "id": "miyazaki",
@@ -15168,8 +15153,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "score": {
         "home": null,
@@ -16344,7 +16328,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "score": {
         "home": null,
@@ -16671,8 +16655,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "score": {
         "home": null,
@@ -17507,7 +17490,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "away": {
         "id": "shonan",
@@ -17599,8 +17582,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "away": {
         "id": "sanuki",
@@ -18128,7 +18110,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "score": {
         "home": null,
@@ -18397,8 +18379,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "away": {
         "id": "tochigi-sc",
@@ -18736,8 +18717,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "score": {
         "home": null,
@@ -19019,7 +18999,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "score": {
         "home": null,
@@ -19760,7 +19740,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "away": {
         "id": "iwata",
@@ -20192,8 +20172,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "score": {
         "home": null,
@@ -20463,8 +20442,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "away": {
         "id": "sagamihara",
@@ -20945,7 +20923,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "score": {
         "home": null,
@@ -21224,8 +21202,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "away": {
         "id": "kitakyushu",
@@ -22134,7 +22111,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "away": {
         "id": "toyama",
@@ -22710,7 +22687,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "away": {
         "id": "akita",
@@ -23103,8 +23080,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "score": {
         "home": null,
@@ -23536,7 +23512,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "score": {
         "home": null,
@@ -24003,8 +23979,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "away": {
         "id": "yamaguchi",
@@ -24495,7 +24470,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "score": {
         "home": null,
@@ -25213,8 +25188,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "score": {
         "home": null,
@@ -25579,7 +25553,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "away": {
         "id": "omiya",
@@ -25729,8 +25703,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "score": {
         "home": null,
@@ -26574,7 +26547,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "away": {
         "id": "niigata",
@@ -26908,8 +26881,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "away": {
         "id": "gunma",
@@ -27592,7 +27564,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "score": {
         "home": null,
@@ -27686,8 +27658,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "score": {
         "home": null,
@@ -28444,7 +28415,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "away": {
         "id": "yamagata",
@@ -28778,8 +28749,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "away": {
         "id": "shiga",
@@ -29174,7 +29144,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "score": {
         "home": null,
@@ -29988,8 +29958,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "score": {
         "home": null,
@@ -30410,7 +30379,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "away": {
         "id": "sapporo",
@@ -30648,8 +30617,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "away": {
         "id": "tottori",
@@ -31332,7 +31300,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "score": {
         "home": null,
@@ -31714,8 +31682,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "score": {
         "home": null,
@@ -32366,7 +32333,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "away": {
         "id": "fujieda",
@@ -32552,8 +32519,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "away": {
         "id": "matsumoto",
@@ -33182,7 +33148,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "score": {
         "home": null,
@@ -33708,8 +33674,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "score": {
         "home": null,
@@ -34217,7 +34182,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "away": {
         "id": "sendai",
@@ -34450,8 +34415,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "away": {
         "id": "gifu",
@@ -34840,7 +34804,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "score": {
         "home": null,
@@ -35414,8 +35378,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "score": {
         "home": null,
@@ -36115,7 +36078,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "away": {
         "id": "kofu",
@@ -36395,8 +36358,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "away": {
         "id": "kochi",
@@ -37421,7 +37383,7 @@
         "area": "徳島",
         "officialSlug": "tokushima",
         "logo": "https://www.jleague.jp/image/clubs/tokushima.svg",
-        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/6 17:28 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
+        "venue": "鳴門・大塚スポーツパーク ポカリスエットスタジアム 入場可能数 ： 17,924 人 監督 吉本 岳史 試合日程をカレンダーに追加 更新日: 2026/12/8 15:06 クラブ公式サイト お気に入りクラブ登録 お気に入りクラブの登録につ"
       },
       "played": 21,
       "win": 8,
@@ -37669,8 +37631,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
-        "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
+        "officialSlug": "osaka"
       },
       "played": 21,
       "win": 11,
