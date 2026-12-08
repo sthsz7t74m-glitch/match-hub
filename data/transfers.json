@@ -1,9 +1,39 @@
 {
-  "updatedAt": "2026-12-07T13:51:07.307Z",
+  "updatedAt": "2026-12-08T04:29:16.719Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Haaland wants to",
+      "titleJa": "Haaland wants to、Barcelona - Tuesday's gossipへ加入",
+      "from": "",
+      "to": "Barcelona - Tuesday's gossip",
+      "summaryJa": "Haaland wants toがBarcelona - Tuesday's gossipへ移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Haaland wants to join Barcelona - Tuesday's gossip",
+      "summary": "Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more.",
+      "parsed": true,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-07T21:16:15.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c39w9qx4ydpzo?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Maresca 'did not speak' about charges when joining Man City",
+      "titleJa": "移籍情報：Maresca 'did not speak' about charges when joining Man City",
+      "from": "",
+      "to": "",
+      "summaryJa": "Maresca 'did not speak' about charges when joining Man City移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Maresca 'did not speak' about charges when joining Man City",
+      "summary": "Manchester City manager Enzo Maresca says he \"did not speak\" to the club about its financial charges when he replaced Pep Guardiola and \"fully trusts\" those in charge.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c39w9qx4ydpzo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-07T15:07:05.000Z"
+    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss",
       "status": "official",
@@ -17,22 +47,7 @@
       "parsed": false,
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-07T10:19:06.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Man City spent £420m on players after learning of charges verdict",
-      "titleJa": "移籍情報：Man City spent £420m on players after learning of charges verdict",
-      "from": "",
-      "to": "",
-      "summaryJa": "Man City spent £420m on players after learning of charges verdict移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Man City spent £420m on players after learning of charges verdict",
-      "summary": "Manchester City completed the signing of five players worth £420m in the summer after being sent a draft verdict of the Premier League charges against them, new documents show.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-06T19:23:54.000Z"
+      "date": "2026-12-07T16:34:55.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss",
@@ -50,19 +65,19 @@
       "date": "2026-12-06T22:06:07.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sounds/play/p0prvbqn?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
-      "player": "Football Daily",
-      "titleJa": "移籍情報：Football Daily",
+      "player": "Man City spent £420m on players after learning of charges verdict",
+      "titleJa": "移籍情報：Man City spent £420m on players after learning of charges verdict",
       "from": "",
       "to": "",
-      "summaryJa": "Football Daily移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Football Daily",
-      "summary": "Joe Smith and Laurie Whitwell join Rick and Lloyd to discuss the Man United fan protests",
+      "summaryJa": "Man City spent £420m on players after learning of charges verdict移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Man City spent £420m on players after learning of charges verdict",
+      "summary": "Manchester City completed the signing of five players worth £420m in the summer after being sent a draft verdict of the Premier League charges against them, new documents show.",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sounds/play/p0prvbqn?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-06T23:34:00.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T19:23:54.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro?at_medium=RSS&at_campaign=rss",
@@ -93,21 +108,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-05T13:44:24.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cq62pl79r08do?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "'Barron future at Middlebrough in further doubt' - gossip",
-      "titleJa": "移籍情報：'Barron future at Middlebrough in further doubt' - gossip",
-      "from": "",
-      "to": "",
-      "summaryJa": "'Barron future at Middlebrough in further doubt' - gossip移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "'Barron future at Middlebrough in further doubt' - gossip",
-      "summary": "Connor Barron's future on loan to Middlesbrough from Rangers is cast in further doubt as Celtic place £25m price on Camilo Duran's head.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq62pl79r08do?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-07T07:41:34.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
