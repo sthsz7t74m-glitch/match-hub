@@ -1,9 +1,54 @@
 {
-  "updatedAt": "2026-12-08T04:29:16.719Z",
+  "updatedAt": "2026-12-08T18:48:36.354Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Arsenal midfielder Rice commits to new long-term contract",
+      "titleJa": "移籍情報：Arsenal midfielder Rice commits to new long-term contract",
+      "from": "",
+      "to": "",
+      "summaryJa": "Arsenal midfielder Rice commits to new long-term contract移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Arsenal midfielder Rice commits to new long-term contract",
+      "summary": "Arsenal midfielder Declan Rice signs a new long-term contract which commits him to the club until 2031.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-08T08:11:06.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Pochettino's attacking tactics need time but early signs impressive",
+      "titleJa": "移籍情報：Pochettino's attacking tactics need time but early signs impressive",
+      "from": "",
+      "to": "",
+      "summaryJa": "Pochettino's attacking tactics need time but early signs impressive移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Pochettino's attacking tactics need time but early signs impressive",
+      "summary": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-08T06:50:32.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
+      "status": "talks",
+      "player": "Keane in talks over New York City FC head coach job",
+      "titleJa": "移籍情報：Keane in talks over New York City FC head coach job",
+      "from": "",
+      "to": "",
+      "summaryJa": "Keane in talks over New York City FC head coach job移る可能性について、交渉段階の報道です。",
+      "originalTitle": "Keane in talks over New York City FC head coach job",
+      "summary": "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-08T18:38:32.000Z"
+    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
@@ -18,6 +63,21 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-07T21:16:15.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6vg2zm0rl4jo?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Swindon appoint Woodman as new manager",
+      "titleJa": "移籍情報：Swindon appoint Woodman as new manager",
+      "from": "",
+      "to": "",
+      "summaryJa": "Swindon appoint Woodman as new manager移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Swindon appoint Woodman as new manager",
+      "summary": "Swindon Town appoint former Bromley boss Andy Woodman as their new manager on a deal until 2028.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6vg2zm0rl4jo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-08T16:21:08.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c39w9qx4ydpzo?at_medium=RSS&at_campaign=rss",
@@ -35,21 +95,6 @@
       "date": "2026-12-07T15:07:05.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss",
-      "status": "official",
-      "player": "Norwich boss Clement to take medical leave from club",
-      "titleJa": "移籍情報：Norwich boss Clement to take medical leave from club",
-      "from": "",
-      "to": "",
-      "summaryJa": "Norwich boss Clement to take medical leave from club移る可能性について、正式発表段階の報道です。",
-      "originalTitle": "Norwich boss Clement to take medical leave from club",
-      "summary": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-07T16:34:55.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
       "player": "Who has made Troy's Premier League team of the week?",
@@ -63,36 +108,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-06T22:06:07.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Man City spent £420m on players after learning of charges verdict",
-      "titleJa": "移籍情報：Man City spent £420m on players after learning of charges verdict",
-      "from": "",
-      "to": "",
-      "summaryJa": "Man City spent £420m on players after learning of charges verdict移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Man City spent £420m on players after learning of charges verdict",
-      "summary": "Manchester City completed the signing of five players worth £420m in the summer after being sent a draft verdict of the Premier League charges against them, new documents show.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-06T19:23:54.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "'I drove 4,000 miles to every club that signed me in football game'",
-      "titleJa": "移籍情報：'I drove 4,000 miles to every club that signed me in football game'",
-      "from": "",
-      "to": "",
-      "summaryJa": "'I drove 4,000 miles to every club that signed me in football game'移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "'I drove 4,000 miles to every club that signed me in football game'",
-      "summary": "Toby Raison's virtual career becomes reality during a trip to six European stadiums.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-05T06:30:58.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
@@ -110,19 +125,19 @@
       "date": "2026-12-05T13:44:24.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sport/football/articles/cqd01rx1er2zo?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
-      "player": "Wales feel the pain at someone else's party",
-      "titleJa": "移籍情報：Wales feel the pain at someone else's party",
+      "player": "'Celtic eye £6m-rated Hacken teen Doumbia' - gossip",
+      "titleJa": "移籍情報：'Celtic eye £6m-rated Hacken teen Doumbia' - gossip",
       "from": "",
       "to": "",
-      "summaryJa": "Wales feel the pain at someone else's party移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Wales feel the pain at someone else's party",
-      "summary": "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway.",
+      "summaryJa": "'Celtic eye £6m-rated Hacken teen Doumbia' - gossip移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "'Celtic eye £6m-rated Hacken teen Doumbia' - gossip",
+      "summary": "Celtic are reportedly interested in Hacken midfielder Abdoulaye Doumbia, while Rangers' Oscar Cortes is linked with a number of clubs in South America and Europe.",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-06T08:22:02.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqd01rx1er2zo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-08T07:23:40.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cz7z09v9pp1o?at_medium=RSS&at_campaign=rss",
