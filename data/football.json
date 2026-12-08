@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T23:53:09.931Z",
+  "updatedAt": "2026-12-08T11:00:40.254Z",
   "season": "2026",
   "dataSource": "football-data.org",
   "dataMode": "current-free-plan",
@@ -36554,7 +36554,7 @@
     {
       "id": 564769,
       "date": "2026-12-07T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Primera Division",
       "competitionJa": "ラ・リーガ",
@@ -36576,19 +36576,19 @@
         "logo": "https://crests.football-data.org/84.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 6,
+        "away": 1
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 6,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         }
       },
       "events": []
