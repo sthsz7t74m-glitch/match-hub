@@ -1,9 +1,69 @@
 {
-  "updatedAt": "2026-12-09T21:24:04.356Z",
+  "updatedAt": "2026-12-10T14:36:59.273Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Emery signs new Villa deal until 2031",
+      "titleJa": "移籍情報：Emery signs new Villa deal until 2031",
+      "from": "",
+      "to": "",
+      "summaryJa": "Emery signs new Villa deal until 2031移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Emery signs new Villa deal until 2031",
+      "summary": "Aston Villa manager Unai Emery signs a new contract that runs until 2031.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-10T11:03:43.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6g7l42881vvo?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Man Utd unlikely to get Wilcox replacement before transfer window shuts",
+      "titleJa": "移籍情報：Man Utd unlikely to get Wilcox replacement before transfer window shuts",
+      "from": "",
+      "to": "",
+      "summaryJa": "Man Utd unlikely to get Wilcox replacement before transfer window shuts移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Man Utd unlikely to get Wilcox replacement before transfer window shuts",
+      "summary": "Manchester United do not expect to appoint Jason Wilcox's replacement as director of football until after the transfer window closes on 1 February.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6g7l42881vvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-10T13:00:11.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
+      "titleJa": "移籍情報：Arsenal end pursuit of Vinicius Jr - Thursday gossip",
+      "from": "",
+      "to": "",
+      "summaryJa": "Arsenal end pursuit of Vinicius Jr - Thursday gossip移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
+      "summary": "Arsenal no longer consider Vinicius Jr a transfer target, Manchester United open-minded about offering new contracts to Harry Maguire, Lisandro Martinez and Luke Shaw, Ruben Amorim wants to beat former club United to David Raum signing, plus more.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T22:40:46.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cjwy523317qyo?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Galbraith 'wasn't ready' for Man United pressure",
+      "titleJa": "移籍情報：Galbraith 'wasn't ready' for Man United pressure",
+      "from": "",
+      "to": "",
+      "summaryJa": "Galbraith 'wasn't ready' for Man United pressure移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Galbraith 'wasn't ready' for Man United pressure",
+      "summary": "Northern Ireland midfielder Ethan Galbraith says he was \"really struggling\" with the weight of expectation after joining Manchester United as a teenager.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjwy523317qyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-10T14:08:50.000Z"
+    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
       "status": "official",
@@ -35,6 +95,21 @@
       "date": "2026-12-09T17:01:50.000Z"
     },
     {
+      "id": "https://www.bbc.co.uk/sport/football/videos/cry861lxdd45o?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Bratislava remain only winless team after defeat to Shakhtar",
+      "titleJa": "移籍情報：Bratislava remain only winless team after defeat to Shakhtar",
+      "from": "",
+      "to": "",
+      "summaryJa": "Bratislava remain only winless team after defeat to Shakhtar移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Bratislava remain only winless team after defeat to Shakhtar",
+      "summary": "Shakhtar Donetsk moved into the Champions League play-off places with a comfortable 3-0 victory over bottom side Slovan Bratislava.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cry861lxdd45o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T22:03:55.000Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
       "player": "How Bellingham is building a brand beyond the game",
@@ -48,21 +123,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-09T08:26:17.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/ckzd92m1944zo?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Penalty threshold much lower this term - McInnes",
-      "titleJa": "移籍情報：Penalty threshold much lower this term - McInnes",
-      "from": "",
-      "to": "",
-      "summaryJa": "Penalty threshold much lower this term - McInnes移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Penalty threshold much lower this term - McInnes",
-      "summary": "Derek McInnes believes the bar for penalty awards has been set significantly lower this season as he questions the \"outrage\" around recent Rangers spot-kicks.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckzd92m1944zo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-09T15:35:48.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss",
@@ -123,21 +183,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-09T17:37:23.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c6gm3p4rp8n2o?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Dundee United prepare for possible Cameron recall to Rangers - gossip",
-      "titleJa": "移籍情報：Dundee United prepare for possible Cameron recall to Rangers - gossip",
-      "from": "",
-      "to": "",
-      "summaryJa": "Dundee United prepare for possible Cameron recall to Rangers - gossip移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Dundee United prepare for possible Cameron recall to Rangers - gossip",
-      "summary": "Dundee United ponder possible January exit, former Celtic boss weighs in on transfers and St Johnstone attacker backed.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6gm3p4rp8n2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-09T07:37:47.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cz7z09v9pp1o?at_medium=RSS&at_campaign=rss",
