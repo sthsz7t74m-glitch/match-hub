@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-09T15:25:51.652Z",
+  "updatedAt": "2026-12-10T17:14:12.688Z",
   "source": "ESPN multi-competition annual adapter",
   "competitionCount": 15,
   "competitions": [
+    {
+      "code": "fifa.world",
+      "name": "FIFAワールドカップ",
+      "count": 104
+    },
+    {
+      "code": "fifa.worldq.conmebol",
+      "name": "W杯南米予選",
+      "count": 60
+    },
     {
       "code": "fifa.worldq.concacaf",
       "name": "W杯北中米予選",
@@ -12,26 +22,6 @@
       "code": "fifa.worldq.uefa",
       "name": "W杯欧州予選",
       "count": 204
-    },
-    {
-      "code": "fifa.worldq.conmebol",
-      "name": "W杯南米予選",
-      "count": 60
-    },
-    {
-      "code": "fifa.world",
-      "name": "FIFAワールドカップ",
-      "count": 104
-    },
-    {
-      "code": "uefa.euro",
-      "name": "UEFA欧州選手権",
-      "count": 51
-    },
-    {
-      "code": "fifa.worldq.afc",
-      "name": "W杯アジア予選",
-      "count": 170
     },
     {
       "code": "fifa.worldq.caf",
@@ -44,9 +34,19 @@
       "count": 18
     },
     {
-      "code": "concacaf.gold",
-      "name": "CONCACAFゴールドカップ",
-      "count": 31
+      "code": "fifa.worldq.afc",
+      "name": "W杯アジア予選",
+      "count": 170
+    },
+    {
+      "code": "uefa.euro",
+      "name": "UEFA欧州選手権",
+      "count": 51
+    },
+    {
+      "code": "uefa.nations",
+      "name": "UEFAネーションズリーグ",
+      "count": 370
     },
     {
       "code": "afc.asian.cup",
@@ -54,14 +54,14 @@
       "count": 91
     },
     {
+      "code": "concacaf.gold",
+      "name": "CONCACAFゴールドカップ",
+      "count": 31
+    },
+    {
       "code": "conmebol.america",
       "name": "コパ・アメリカ",
       "count": 32
-    },
-    {
-      "code": "uefa.nations",
-      "name": "UEFAネーションズリーグ",
-      "count": 370
     },
     {
       "code": "caf.nations",
@@ -82,22 +82,22 @@
   "skippedCompetitions": [
     {
       "code": "conmebol.copa_america",
-      "year": 2026,
-      "reason": "HTTP 400"
-    },
-    {
-      "code": "conmebol.copa_america",
       "year": 2025,
       "reason": "HTTP 400"
     },
     {
       "code": "conmebol.copa_america",
-      "year": 2027,
+      "year": 2026,
       "reason": "HTTP 400"
     },
     {
       "code": "conmebol.copa_america",
       "year": 2024,
+      "reason": "HTTP 400"
+    },
+    {
+      "code": "conmebol.copa_america",
+      "year": 2027,
       "reason": "HTTP 400"
     }
   ],
@@ -50768,7 +50768,7 @@
     {
       "id": "fifa.friendly-401936213",
       "kickoff": "2026-12-09T23:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "competition": "国際親善試合",
       "competitionCode": "fifa.friendly",
       "stage": "2026-international-friendly",
@@ -50777,12 +50777,12 @@
       "away": "panama",
       "homeName": "Peru",
       "awayName": "Panama",
-      "homeScore": 0,
+      "homeScore": 4,
       "awayScore": 0,
       "venue": "Estadio Inca Garcilaso de la Vega",
       "source": "ESPN",
-      "decision": null,
-      "decisionLabel": "",
+      "decision": "regular",
+      "decisionLabel": "通常決着",
       "penalties": null
     },
     {
@@ -51939,7 +51939,7 @@
       "awayName": "Germany",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "King Baudouin Stadium",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
@@ -51959,7 +51959,7 @@
       "awayName": "Denmark",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "Bilino Polje Stadium",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
@@ -51979,7 +51979,7 @@
       "awayName": "Serbia",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "Puskás Aréna",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
@@ -51999,7 +51999,7 @@
       "awayName": "France",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "Mestalla Stadium",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
@@ -52019,7 +52019,7 @@
       "awayName": "Georgia",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "Tórsvollur",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
@@ -52039,7 +52039,7 @@
       "awayName": "Romania",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "A. Le Coq Arena",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
@@ -52059,7 +52059,7 @@
       "awayName": "England",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "Ullevaal Stadion",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
@@ -52079,7 +52079,7 @@
       "awayName": "Portugal",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "De Kuip",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
@@ -52099,7 +52099,7 @@
       "awayName": "Croatia",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "Aviva Stadium",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
@@ -52139,7 +52139,7 @@
       "awayName": "Cyprus",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "Toše Proeski Arena",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
@@ -52159,7 +52159,7 @@
       "awayName": "Hungary",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "Rajko Mitic Stadium",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
@@ -52179,7 +52179,7 @@
       "awayName": "Bosnia-Herzegovina",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "Parken Stadium",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
@@ -52199,7 +52199,7 @@
       "awayName": "Spain",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "Stade de France",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
@@ -52239,7 +52239,7 @@
       "awayName": "Belarus",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "Nagyerdei Stadium",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
@@ -52259,7 +52259,7 @@
       "awayName": "Faroe Islands",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "Batumi Stadium (Adjarabet Arena)",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
@@ -52279,7 +52279,7 @@
       "awayName": "Republic of Ireland",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "Stadion Poljud",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
@@ -52319,7 +52319,7 @@
       "awayName": "Netherlands",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "Estádio do Dragão",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
@@ -52339,7 +52339,7 @@
       "awayName": "Estonia",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "National Arena",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
@@ -52359,7 +52359,7 @@
       "awayName": "Slovenia",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "Cardiff City Stadium",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
