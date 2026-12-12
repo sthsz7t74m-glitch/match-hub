@@ -1,8 +1,13 @@
 {
-  "updatedAt": "2026-12-11T18:37:33.907Z",
+  "updatedAt": "2026-12-12T17:17:00.721Z",
   "source": "ESPN multi-competition annual adapter",
   "competitionCount": 15,
   "competitions": [
+    {
+      "code": "fifa.worldq.uefa",
+      "name": "W杯欧州予選",
+      "count": 204
+    },
     {
       "code": "fifa.worldq.conmebol",
       "name": "W杯南米予選",
@@ -14,14 +19,14 @@
       "count": 100
     },
     {
-      "code": "fifa.worldq.uefa",
-      "name": "W杯欧州予選",
-      "count": 204
-    },
-    {
       "code": "fifa.world",
       "name": "FIFAワールドカップ",
       "count": 104
+    },
+    {
+      "code": "fifa.worldq.afc",
+      "name": "W杯アジア予選",
+      "count": 170
     },
     {
       "code": "fifa.worldq.ofc",
@@ -39,16 +44,6 @@
       "count": 219
     },
     {
-      "code": "fifa.worldq.afc",
-      "name": "W杯アジア予選",
-      "count": 170
-    },
-    {
-      "code": "afc.asian.cup",
-      "name": "AFCアジアカップ",
-      "count": 91
-    },
-    {
       "code": "concacaf.gold",
       "name": "CONCACAFゴールドカップ",
       "count": 31
@@ -59,13 +54,13 @@
       "count": 370
     },
     {
-      "code": "conmebol.america",
-      "name": "コパ・アメリカ",
-      "count": 32
+      "code": "afc.asian.cup",
+      "name": "AFCアジアカップ",
+      "count": 91
     },
     {
-      "code": "fifa.olympics",
-      "name": "オリンピック男子サッカー",
+      "code": "conmebol.america",
+      "name": "コパ・アメリカ",
       "count": 32
     },
     {
@@ -77,12 +72,22 @@
       "code": "fifa.friendly",
       "name": "国際親善試合",
       "count": 1006
+    },
+    {
+      "code": "fifa.olympics",
+      "name": "オリンピック男子サッカー",
+      "count": 32
     }
   ],
   "skippedCompetitions": [
     {
       "code": "conmebol.copa_america",
-      "year": 2024,
+      "year": 2025,
+      "reason": "HTTP 400"
+    },
+    {
+      "code": "conmebol.copa_america",
+      "year": 2027,
       "reason": "HTTP 400"
     },
     {
@@ -92,12 +97,7 @@
     },
     {
       "code": "conmebol.copa_america",
-      "year": 2025,
-      "reason": "HTTP 400"
-    },
-    {
-      "code": "conmebol.copa_america",
-      "year": 2027,
+      "year": 2024,
       "reason": "HTTP 400"
     }
   ],
