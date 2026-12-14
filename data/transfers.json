@@ -1,24 +1,9 @@
 {
-  "updatedAt": "2026-12-14T01:07:40.235Z",
+  "updatedAt": "2026-12-14T19:41:34.166Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
   "items": [
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Title feels like a formality for Arsenal side yet to hit top gear",
-      "titleJa": "移籍情報：Title feels like a formality for Arsenal side yet to hit top gear",
-      "from": "",
-      "to": "",
-      "summaryJa": "Title feels like a formality for Arsenal side yet to hit top gear移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Title feels like a formality for Arsenal side yet to hit top gear",
-      "summary": "Why does Arsenal's Premier League title defence increasingly feel like a formality, despite the Gunners failing to hit top gear so far?",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-13T18:24:49.000Z"
-    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/crz9dzgp1419o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
@@ -35,19 +20,19 @@
       "date": "2026-12-13T20:40:15.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
-      "player": "Brighton end winless run with victory against Everton",
-      "titleJa": "移籍情報：Brighton end winless run with victory against Everton",
+      "player": "Title feels like a formality for Arsenal side yet to hit top gear",
+      "titleJa": "移籍情報：Title feels like a formality for Arsenal side yet to hit top gear",
       "from": "",
       "to": "",
-      "summaryJa": "Brighton end winless run with victory against Everton移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Brighton end winless run with victory against Everton",
-      "summary": "Pascal Gross and Charalampos Kostoulas were on target as Brighton ende a four-match winless run in the Premier League with a deserved victory over a tepid Everton.",
+      "summaryJa": "Title feels like a formality for Arsenal side yet to hit top gear移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Title feels like a formality for Arsenal side yet to hit top gear",
+      "summary": "Why does Arsenal's Premier League title defence increasingly feel like a formality, despite the Gunners failing to hit top gear so far?",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-13T21:28:04.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-13T18:24:49.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss",
@@ -65,6 +50,21 @@
       "date": "2026-12-13T21:00:24.000Z"
     },
     {
+      "id": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Brighton end winless run with victory against Everton",
+      "titleJa": "移籍情報：Brighton end winless run with victory against Everton",
+      "from": "",
+      "to": "",
+      "summaryJa": "Brighton end winless run with victory against Everton移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Brighton end winless run with victory against Everton",
+      "summary": "Pascal Gross and Charalampos Kostoulas were on target as Brighton ende a four-match winless run in the Premier League with a deserved victory over a tepid Everton.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-13T21:28:04.000Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/sport/football/videos/c9y7r128ge00o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
       "player": "You can't beat winning feeling - Palace boss Frank",
@@ -78,21 +78,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/videos/c9y7r128ge00o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-13T22:07:59.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "How Bellingham is building a brand beyond the game",
-      "titleJa": "移籍情報：How Bellingham is building a brand beyond the game",
-      "from": "",
-      "to": "",
-      "summaryJa": "How Bellingham is building a brand beyond the game移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "How Bellingham is building a brand beyond the game",
-      "summary": "Jude Bellingham is developing a commercial identity that is becoming almost as significant as his footballing reputation. So just how big could his brand Bellingham become?",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-09T08:26:17.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
