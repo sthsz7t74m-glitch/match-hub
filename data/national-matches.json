@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-13T16:36:13.037Z",
+  "updatedAt": "2026-12-14T17:57:07.684Z",
   "source": "ESPN multi-competition annual adapter",
   "competitionCount": 15,
   "competitions": [
+    {
+      "code": "fifa.worldq.conmebol",
+      "name": "W杯南米予選",
+      "count": 60
+    },
+    {
+      "code": "fifa.worldq.concacaf",
+      "name": "W杯北中米予選",
+      "count": 100
+    },
     {
       "code": "fifa.world",
       "name": "FIFAワールドカップ",
@@ -14,29 +24,19 @@
       "count": 204
     },
     {
-      "code": "fifa.worldq.concacaf",
-      "name": "W杯北中米予選",
-      "count": 100
-    },
-    {
-      "code": "fifa.worldq.conmebol",
-      "name": "W杯南米予選",
-      "count": 60
-    },
-    {
       "code": "fifa.worldq.caf",
       "name": "W杯アフリカ予選",
       "count": 219
     },
     {
-      "code": "fifa.worldq.afc",
-      "name": "W杯アジア予選",
-      "count": 170
-    },
-    {
       "code": "uefa.euro",
       "name": "UEFA欧州選手権",
       "count": 51
+    },
+    {
+      "code": "fifa.worldq.afc",
+      "name": "W杯アジア予選",
+      "count": 170
     },
     {
       "code": "fifa.worldq.ofc",
@@ -49,11 +49,6 @@
       "count": 91
     },
     {
-      "code": "concacaf.gold",
-      "name": "CONCACAFゴールドカップ",
-      "count": 31
-    },
-    {
       "code": "uefa.nations",
       "name": "UEFAネーションズリーグ",
       "count": 370
@@ -62,6 +57,11 @@
       "code": "conmebol.america",
       "name": "コパ・アメリカ",
       "count": 32
+    },
+    {
+      "code": "concacaf.gold",
+      "name": "CONCACAFゴールドカップ",
+      "count": 31
     },
     {
       "code": "caf.nations",
@@ -82,22 +82,22 @@
   "skippedCompetitions": [
     {
       "code": "conmebol.copa_america",
-      "year": 2026,
-      "reason": "HTTP 400"
-    },
-    {
-      "code": "conmebol.copa_america",
       "year": 2027,
       "reason": "HTTP 400"
     },
     {
       "code": "conmebol.copa_america",
-      "year": 2024,
+      "year": 2026,
       "reason": "HTTP 400"
     },
     {
       "code": "conmebol.copa_america",
       "year": 2025,
+      "reason": "HTTP 400"
+    },
+    {
+      "code": "conmebol.copa_america",
+      "year": 2024,
       "reason": "HTTP 400"
     }
   ],
@@ -12729,7 +12729,7 @@
       "awayName": "Guatemala",
       "homeScore": 1,
       "awayScore": 1,
-      "venue": "Chase Stadium",
+      "venue": "Inter Miami CF Stadium",
       "source": "ESPN",
       "decision": "regular",
       "decisionLabel": "通常決着",
@@ -19049,7 +19049,7 @@
       "awayName": "Venezuela",
       "homeScore": 3,
       "awayScore": 1,
-      "venue": "Chase Stadium",
+      "venue": "Inter Miami CF Stadium",
       "source": "ESPN",
       "decision": "regular",
       "decisionLabel": "通常決着",
@@ -19249,7 +19249,7 @@
       "awayName": "Guatemala",
       "homeScore": 1,
       "awayScore": 2,
-      "venue": "Chase Stadium",
+      "venue": "Inter Miami CF Stadium",
       "source": "ESPN",
       "decision": "regular",
       "decisionLabel": "通常決着",
@@ -32713,7 +32713,7 @@
       "awayName": "Argentina",
       "homeScore": 0,
       "awayScore": 6,
-      "venue": "Chase Stadium",
+      "venue": "Inter Miami CF Stadium",
       "source": "ESPN",
       "decision": "regular",
       "decisionLabel": "通常決着",
@@ -34596,7 +34596,7 @@
       "awayName": "New Zealand",
       "homeScore": 2,
       "awayScore": 1,
-      "venue": "Chase Stadium",
+      "venue": "Inter Miami CF Stadium",
       "source": "ESPN",
       "decision": "regular",
       "decisionLabel": "通常決着",
@@ -35945,7 +35945,7 @@
       "awayName": "Canada",
       "homeScore": 0,
       "awayScore": 2,
-      "venue": "Chase Stadium",
+      "venue": "Inter Miami CF Stadium",
       "source": "ESPN",
       "decision": "regular",
       "decisionLabel": "通常決着",
@@ -40987,7 +40987,7 @@
       "awayName": "New Zealand",
       "homeScore": 4,
       "awayScore": 0,
-      "venue": "Chase Stadium",
+      "venue": "Inter Miami CF Stadium",
       "source": "ESPN",
       "decision": "regular",
       "decisionLabel": "通常決着",
@@ -42207,7 +42207,7 @@
       "awayName": "Türkiye",
       "homeScore": 1,
       "awayScore": 2,
-      "venue": "Chase Stadium",
+      "venue": "Inter Miami CF Stadium",
       "source": "ESPN",
       "decision": "regular",
       "decisionLabel": "通常決着",
@@ -50788,7 +50788,7 @@
     {
       "id": "fifa.friendly-401930977",
       "kickoff": "2026-12-13T20:30Z",
-      "status": "scheduled",
+      "status": "finished",
       "competition": "国際親善試合",
       "competitionCode": "fifa.friendly",
       "stage": "2026-international-friendly",
@@ -50797,12 +50797,12 @@
       "away": "jamaica",
       "homeName": "United States",
       "awayName": "Jamaica",
-      "homeScore": 0,
+      "homeScore": 4,
       "awayScore": 0,
-      "venue": "Chase Stadium",
+      "venue": "Inter Miami CF Stadium",
       "source": "ESPN",
-      "decision": null,
-      "decisionLabel": "",
+      "decision": "regular",
+      "decisionLabel": "通常決着",
       "penalties": null
     },
     {
