@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T17:57:07.684Z",
+  "updatedAt": "2026-12-15T22:03:58.641Z",
   "source": "ESPN multi-competition annual adapter",
   "competitionCount": 15,
   "competitions": [
@@ -9,14 +9,14 @@
       "count": 60
     },
     {
-      "code": "fifa.worldq.concacaf",
-      "name": "W杯北中米予選",
-      "count": 100
-    },
-    {
       "code": "fifa.world",
       "name": "FIFAワールドカップ",
       "count": 104
+    },
+    {
+      "code": "fifa.worldq.concacaf",
+      "name": "W杯北中米予選",
+      "count": 100
     },
     {
       "code": "fifa.worldq.uefa",
@@ -29,11 +29,6 @@
       "count": 219
     },
     {
-      "code": "uefa.euro",
-      "name": "UEFA欧州選手権",
-      "count": 51
-    },
-    {
       "code": "fifa.worldq.afc",
       "name": "W杯アジア予選",
       "count": 170
@@ -44,19 +39,9 @@
       "count": 18
     },
     {
-      "code": "afc.asian.cup",
-      "name": "AFCアジアカップ",
-      "count": 91
-    },
-    {
-      "code": "uefa.nations",
-      "name": "UEFAネーションズリーグ",
-      "count": 370
-    },
-    {
-      "code": "conmebol.america",
-      "name": "コパ・アメリカ",
-      "count": 32
+      "code": "uefa.euro",
+      "name": "UEFA欧州選手権",
+      "count": 51
     },
     {
       "code": "concacaf.gold",
@@ -64,14 +49,29 @@
       "count": 31
     },
     {
-      "code": "caf.nations",
-      "name": "アフリカネーションズカップ",
-      "count": 104
+      "code": "conmebol.america",
+      "name": "コパ・アメリカ",
+      "count": 32
+    },
+    {
+      "code": "uefa.nations",
+      "name": "UEFAネーションズリーグ",
+      "count": 370
+    },
+    {
+      "code": "afc.asian.cup",
+      "name": "AFCアジアカップ",
+      "count": 91
     },
     {
       "code": "fifa.friendly",
       "name": "国際親善試合",
-      "count": 1006
+      "count": 1009
+    },
+    {
+      "code": "caf.nations",
+      "name": "アフリカネーションズカップ",
+      "count": 104
     },
     {
       "code": "fifa.olympics",
@@ -80,11 +80,6 @@
     }
   ],
   "skippedCompetitions": [
-    {
-      "code": "conmebol.copa_america",
-      "year": 2027,
-      "reason": "HTTP 400"
-    },
     {
       "code": "conmebol.copa_america",
       "year": 2026,
@@ -98,6 +93,11 @@
     {
       "code": "conmebol.copa_america",
       "year": 2024,
+      "reason": "HTTP 400"
+    },
+    {
+      "code": "conmebol.copa_america",
+      "year": 2027,
       "reason": "HTTP 400"
     }
   ],
@@ -50986,6 +50986,26 @@
       "penalties": null
     },
     {
+      "id": "fifa.friendly-401943601",
+      "kickoff": "2027-01-09T20:00Z",
+      "status": "scheduled",
+      "competition": "国際親善試合",
+      "competitionCode": "fifa.friendly",
+      "stage": "2027-international-friendly",
+      "round": "",
+      "home": "oman",
+      "away": "jordan",
+      "homeName": "Oman",
+      "awayName": "Jordan",
+      "homeScore": 0,
+      "awayScore": 0,
+      "venue": "Sultan Qaboos Sports Complex'",
+      "source": "ESPN",
+      "decision": null,
+      "decisionLabel": "",
+      "penalties": null
+    },
+    {
       "id": "afc.asian.cup-401872245",
       "kickoff": "2027-01-10T10:30Z",
       "status": "post",
@@ -51906,6 +51926,26 @@
       "penalties": null
     },
     {
+      "id": "fifa.friendly-401943559",
+      "kickoff": "2027-03-25T18:00Z",
+      "status": "scheduled",
+      "competition": "国際親善試合",
+      "competitionCode": "fifa.friendly",
+      "stage": "2027-international-friendly",
+      "round": "",
+      "home": "oman",
+      "away": "russia",
+      "homeName": "Oman",
+      "awayName": "Russia",
+      "homeScore": 0,
+      "awayScore": 0,
+      "venue": "Sultan Qaboos Sports Complex'",
+      "source": "ESPN",
+      "decision": null,
+      "decisionLabel": "",
+      "penalties": null
+    },
+    {
       "id": "uefa.nations-401936095",
       "kickoff": "2027-03-25T19:45Z",
       "status": "scheduled",
@@ -52260,6 +52300,26 @@
       "homeScore": 0,
       "awayScore": 0,
       "venue": "Batumi Stadium (Adjarabet Arena)",
+      "source": "ESPN",
+      "decision": null,
+      "decisionLabel": "",
+      "penalties": null
+    },
+    {
+      "id": "fifa.friendly-401943558",
+      "kickoff": "2027-03-30T18:00Z",
+      "status": "scheduled",
+      "competition": "国際親善試合",
+      "competitionCode": "fifa.friendly",
+      "stage": "2027-international-friendly",
+      "round": "",
+      "home": "oman",
+      "away": "iran",
+      "homeName": "Oman",
+      "awayName": "Iran",
+      "homeScore": 0,
+      "awayScore": 0,
+      "venue": "Sultan Qaboos Sports Complex'",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
