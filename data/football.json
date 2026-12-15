@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:20:58.882Z",
+  "updatedAt": "2026-12-15T05:45:12.278Z",
   "season": "2026",
   "dataSource": "football-data.org",
   "dataMode": "current-free-plan",
@@ -86885,6 +86885,24 @@
         {
           "rank": 6,
           "team": {
+            "id": 322,
+            "name": "Hull City AFC",
+            "shortName": "Hull City AFC",
+            "logo": "https://crests.football-data.org/322.png"
+          },
+          "played": 15,
+          "win": 6,
+          "draw": 6,
+          "lose": 3,
+          "goalsFor": 21,
+          "goalsAgainst": 14,
+          "goalsDiff": 7,
+          "points": 24,
+          "form": ""
+        },
+        {
+          "rank": 7,
+          "team": {
             "id": 341,
             "name": "Leeds United FC",
             "shortName": "リーズ・ユナイテッド",
@@ -86901,7 +86919,7 @@
           "form": ""
         },
         {
-          "rank": 7,
+          "rank": 8,
           "team": {
             "id": 61,
             "name": "Chelsea FC",
@@ -86919,7 +86937,7 @@
           "form": ""
         },
         {
-          "rank": 8,
+          "rank": 9,
           "team": {
             "id": 58,
             "name": "Aston Villa FC",
@@ -86937,7 +86955,7 @@
           "form": ""
         },
         {
-          "rank": 9,
+          "rank": 10,
           "team": {
             "id": 67,
             "name": "Newcastle United FC",
@@ -86955,7 +86973,7 @@
           "form": ""
         },
         {
-          "rank": 10,
+          "rank": 11,
           "team": {
             "id": 1044,
             "name": "AFC Bournemouth",
@@ -86973,24 +86991,6 @@
           "form": ""
         },
         {
-          "rank": 11,
-          "team": {
-            "id": 322,
-            "name": "Hull City AFC",
-            "shortName": "Hull City AFC",
-            "logo": "https://crests.football-data.org/322.png"
-          },
-          "played": 14,
-          "win": 5,
-          "draw": 6,
-          "lose": 3,
-          "goalsFor": 19,
-          "goalsAgainst": 14,
-          "goalsDiff": 5,
-          "points": 21,
-          "form": ""
-        },
-        {
           "rank": 12,
           "team": {
             "id": 73,
@@ -86998,13 +86998,13 @@
             "shortName": "トッテナム・ホットスパー",
             "logo": "https://crests.football-data.org/73.png"
           },
-          "played": 14,
+          "played": 15,
           "win": 5,
           "draw": 5,
-          "lose": 4,
+          "lose": 5,
           "goalsFor": 16,
-          "goalsAgainst": 13,
-          "goalsDiff": 3,
+          "goalsAgainst": 15,
+          "goalsDiff": 1,
           "points": 20,
           "form": ""
         },
@@ -87380,6 +87380,24 @@
         {
           "rank": 13,
           "team": {
+            "id": 80,
+            "name": "RCD Espanyol de Barcelona",
+            "shortName": "エスパニョール",
+            "logo": "https://crests.football-data.org/80.png"
+          },
+          "played": 16,
+          "win": 4,
+          "draw": 6,
+          "lose": 6,
+          "goalsFor": 17,
+          "goalsAgainst": 17,
+          "goalsDiff": 0,
+          "points": 18,
+          "form": ""
+        },
+        {
+          "rank": 14,
+          "team": {
             "id": 87,
             "name": "Rayo Vallecano de Madrid",
             "shortName": "ラージョ・バジェカーノ",
@@ -87393,24 +87411,6 @@
           "goalsAgainst": 30,
           "goalsDiff": -12,
           "points": 18,
-          "form": ""
-        },
-        {
-          "rank": 14,
-          "team": {
-            "id": 80,
-            "name": "RCD Espanyol de Barcelona",
-            "shortName": "エスパニョール",
-            "logo": "https://crests.football-data.org/80.png"
-          },
-          "played": 15,
-          "win": 4,
-          "draw": 5,
-          "lose": 6,
-          "goalsFor": 16,
-          "goalsAgainst": 16,
-          "goalsDiff": 0,
-          "points": 17,
           "form": ""
         },
         {
@@ -87439,14 +87439,14 @@
             "shortName": "RC Celta de Vigo",
             "logo": "https://crests.football-data.org/558.png"
           },
-          "played": 15,
+          "played": 16,
           "win": 2,
-          "draw": 7,
+          "draw": 8,
           "lose": 6,
-          "goalsFor": 13,
-          "goalsAgainst": 18,
+          "goalsFor": 14,
+          "goalsAgainst": 19,
           "goalsDiff": -5,
-          "points": 13,
+          "points": 14,
           "form": ""
         },
         {
@@ -87646,13 +87646,13 @@
             "shortName": "ユヴェントス",
             "logo": "https://crests.football-data.org/109.png"
           },
-          "played": 14,
+          "played": 15,
           "win": 7,
           "draw": 3,
-          "lose": 4,
-          "goalsFor": 23,
-          "goalsAgainst": 15,
-          "goalsDiff": 8,
+          "lose": 5,
+          "goalsFor": 24,
+          "goalsAgainst": 17,
+          "goalsDiff": 7,
           "points": 24,
           "form": ""
         },
@@ -87677,6 +87677,24 @@
         {
           "rank": 9,
           "team": {
+            "id": 102,
+            "name": "Atalanta BC",
+            "shortName": "アタランタ",
+            "logo": "https://crests.football-data.org/102.png"
+          },
+          "played": 15,
+          "win": 6,
+          "draw": 4,
+          "lose": 5,
+          "goalsFor": 28,
+          "goalsAgainst": 27,
+          "goalsDiff": 1,
+          "points": 22,
+          "form": ""
+        },
+        {
+          "rank": 10,
+          "team": {
             "id": 113,
             "name": "SSC Napoli",
             "shortName": "ナポリ",
@@ -87693,24 +87711,6 @@
           "form": ""
         },
         {
-          "rank": 10,
-          "team": {
-            "id": 102,
-            "name": "Atalanta BC",
-            "shortName": "アタランタ",
-            "logo": "https://crests.football-data.org/102.png"
-          },
-          "played": 14,
-          "win": 5,
-          "draw": 4,
-          "lose": 5,
-          "goalsFor": 25,
-          "goalsAgainst": 27,
-          "goalsDiff": -2,
-          "points": 19,
-          "form": ""
-        },
-        {
           "rank": 11,
           "team": {
             "id": 107,
@@ -87718,13 +87718,13 @@
             "shortName": "ジェノア",
             "logo": "https://crests.football-data.org/107.png"
           },
-          "played": 14,
+          "played": 15,
           "win": 5,
           "draw": 2,
-          "lose": 7,
+          "lose": 8,
           "goalsFor": 15,
-          "goalsAgainst": 22,
-          "goalsDiff": -7,
+          "goalsAgainst": 25,
+          "goalsDiff": -10,
           "points": 17,
           "form": ""
         },
@@ -87772,14 +87772,14 @@
             "shortName": "AC Monza",
             "logo": "https://crests.football-data.org/5911.png"
           },
-          "played": 14,
-          "win": 4,
+          "played": 15,
+          "win": 5,
           "draw": 1,
           "lose": 9,
-          "goalsFor": 22,
-          "goalsAgainst": 29,
-          "goalsDiff": -7,
-          "points": 13,
+          "goalsFor": 24,
+          "goalsAgainst": 30,
+          "goalsDiff": -6,
+          "points": 16,
           "form": ""
         },
         {
