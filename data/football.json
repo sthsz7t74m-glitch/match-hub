@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:56:07.946Z",
+  "updatedAt": "2026-12-16T21:48:53.536Z",
   "season": "2026",
   "dataSource": "football-data.org",
   "dataMode": "current-free-plan",
@@ -45036,6 +45036,90 @@
       "events": []
     },
     {
+      "id": 564809,
+      "date": "2027-01-08T20:00:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Primera Division",
+      "competitionJa": "ラ・リーガ",
+      "leagueId": 140,
+      "leagueCode": "PD",
+      "stage": "REGULAR_SEASON",
+      "round": "第19節",
+      "venue": "",
+      "home": {
+        "id": 285,
+        "name": "Elche CF",
+        "shortName": "エルチェ",
+        "logo": "https://crests.football-data.org/285.png"
+      },
+      "away": {
+        "id": 82,
+        "name": "Getafe CF",
+        "shortName": "ヘタフェ",
+        "logo": "https://crests.football-data.org/82.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 564813,
+      "date": "2027-01-09T13:00:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Primera Division",
+      "competitionJa": "ラ・リーガ",
+      "leagueId": 140,
+      "leagueCode": "PD",
+      "stage": "REGULAR_SEASON",
+      "round": "第19節",
+      "venue": "",
+      "home": {
+        "id": 78,
+        "name": "Club Atlético de Madrid",
+        "shortName": "アトレティコ・マドリード",
+        "logo": "https://crests.football-data.org/78.png"
+      },
+      "away": {
+        "id": 5335,
+        "name": "Real Racing Club de Santander",
+        "shortName": "Real Racing Club de Santander",
+        "logo": "https://crests.football-data.org/5335.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
       "id": 558452,
       "date": "2027-01-09T14:00:00Z",
       "status": "TIMED",
@@ -45288,6 +45372,48 @@
       "events": []
     },
     {
+      "id": 564812,
+      "date": "2027-01-09T15:15:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Primera Division",
+      "competitionJa": "ラ・リーガ",
+      "leagueId": 140,
+      "leagueCode": "PD",
+      "stage": "REGULAR_SEASON",
+      "round": "第19節",
+      "venue": "",
+      "home": {
+        "id": 560,
+        "name": "RC Deportivo La Coruña",
+        "shortName": "RC Deportivo La Coruña",
+        "logo": "https://crests.football-data.org/560.png"
+      },
+      "away": {
+        "id": 87,
+        "name": "Rayo Vallecano de Madrid",
+        "shortName": "ラージョ・バジェカーノ",
+        "logo": "https://crests.football-data.org/87.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
       "id": 558458,
       "date": "2027-01-09T17:00:00Z",
       "status": "TIMED",
@@ -45310,6 +45436,48 @@
         "name": "AC Milan",
         "shortName": "ACミラン",
         "logo": "https://crests.football-data.org/98.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 564817,
+      "date": "2027-01-09T17:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Primera Division",
+      "competitionJa": "ラ・リーガ",
+      "leagueId": 140,
+      "leagueCode": "PD",
+      "stage": "REGULAR_SEASON",
+      "round": "第19節",
+      "venue": "",
+      "home": {
+        "id": 95,
+        "name": "Valencia CF",
+        "shortName": "バレンシア",
+        "logo": "https://crests.football-data.org/95.png"
+      },
+      "away": {
+        "id": 84,
+        "name": "Málaga CF",
+        "shortName": "Málaga CF",
+        "logo": "https://crests.football-data.org/84.png"
       },
       "goals": {
         "home": null,
@@ -45414,93 +45582,9 @@
       "events": []
     },
     {
-      "id": 564808,
-      "date": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Primera Division",
-      "competitionJa": "ラ・リーガ",
-      "leagueId": 140,
-      "leagueCode": "PD",
-      "stage": "REGULAR_SEASON",
-      "round": "第19節",
-      "venue": "",
-      "home": {
-        "id": 77,
-        "name": "Athletic Club",
-        "shortName": "アスレティック・ビルバオ",
-        "logo": "https://crests.football-data.org/77.png"
-      },
-      "away": {
-        "id": 94,
-        "name": "Villarreal CF",
-        "shortName": "ビジャレアル",
-        "logo": "https://crests.football-data.org/94.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 564809,
-      "date": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Primera Division",
-      "competitionJa": "ラ・リーガ",
-      "leagueId": 140,
-      "leagueCode": "PD",
-      "stage": "REGULAR_SEASON",
-      "round": "第19節",
-      "venue": "",
-      "home": {
-        "id": 285,
-        "name": "Elche CF",
-        "shortName": "エルチェ",
-        "logo": "https://crests.football-data.org/285.png"
-      },
-      "away": {
-        "id": 82,
-        "name": "Getafe CF",
-        "shortName": "ヘタフェ",
-        "logo": "https://crests.football-data.org/82.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
       "id": 564810,
-      "date": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
+      "date": "2027-01-09T20:00:00Z",
+      "status": "TIMED",
       "elapsed": null,
       "competition": "Primera Division",
       "competitionJa": "ラ・リーガ",
@@ -45520,300 +45604,6 @@
         "name": "Levante UD",
         "shortName": "レバンテ",
         "logo": "https://crests.football-data.org/88.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 564811,
-      "date": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Primera Division",
-      "competitionJa": "ラ・リーガ",
-      "leagueId": 140,
-      "leagueCode": "PD",
-      "stage": "REGULAR_SEASON",
-      "round": "第19節",
-      "venue": "",
-      "home": {
-        "id": 79,
-        "name": "CA Osasuna",
-        "shortName": "オサスナ",
-        "logo": "https://crests.football-data.org/79.png"
-      },
-      "away": {
-        "id": 81,
-        "name": "FC Barcelona",
-        "shortName": "バルセロナ",
-        "logo": "https://crests.football-data.org/81.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 564812,
-      "date": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Primera Division",
-      "competitionJa": "ラ・リーガ",
-      "leagueId": 140,
-      "leagueCode": "PD",
-      "stage": "REGULAR_SEASON",
-      "round": "第19節",
-      "venue": "",
-      "home": {
-        "id": 560,
-        "name": "RC Deportivo La Coruña",
-        "shortName": "RC Deportivo La Coruña",
-        "logo": "https://crests.football-data.org/560.png"
-      },
-      "away": {
-        "id": 87,
-        "name": "Rayo Vallecano de Madrid",
-        "shortName": "ラージョ・バジェカーノ",
-        "logo": "https://crests.football-data.org/87.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 564813,
-      "date": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Primera Division",
-      "competitionJa": "ラ・リーガ",
-      "leagueId": 140,
-      "leagueCode": "PD",
-      "stage": "REGULAR_SEASON",
-      "round": "第19節",
-      "venue": "",
-      "home": {
-        "id": 78,
-        "name": "Club Atlético de Madrid",
-        "shortName": "アトレティコ・マドリード",
-        "logo": "https://crests.football-data.org/78.png"
-      },
-      "away": {
-        "id": 5335,
-        "name": "Real Racing Club de Santander",
-        "shortName": "Real Racing Club de Santander",
-        "logo": "https://crests.football-data.org/5335.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 564814,
-      "date": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Primera Division",
-      "competitionJa": "ラ・リーガ",
-      "leagueId": 140,
-      "leagueCode": "PD",
-      "stage": "REGULAR_SEASON",
-      "round": "第19節",
-      "venue": "",
-      "home": {
-        "id": 263,
-        "name": "Deportivo Alavés",
-        "shortName": "アラベス",
-        "logo": "https://crests.football-data.org/263.png"
-      },
-      "away": {
-        "id": 92,
-        "name": "Real Sociedad de Fútbol",
-        "shortName": "レアル・ソシエダ",
-        "logo": "https://crests.football-data.org/92.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 564815,
-      "date": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Primera Division",
-      "competitionJa": "ラ・リーガ",
-      "leagueId": 140,
-      "leagueCode": "PD",
-      "stage": "REGULAR_SEASON",
-      "round": "第19節",
-      "venue": "",
-      "home": {
-        "id": 559,
-        "name": "Sevilla FC",
-        "shortName": "セビージャ",
-        "logo": "https://crests.football-data.org/559.png"
-      },
-      "away": {
-        "id": 558,
-        "name": "RC Celta de Vigo",
-        "shortName": "RC Celta de Vigo",
-        "logo": "https://crests.football-data.org/558.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 564816,
-      "date": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Primera Division",
-      "competitionJa": "ラ・リーガ",
-      "leagueId": 140,
-      "leagueCode": "PD",
-      "stage": "REGULAR_SEASON",
-      "round": "第19節",
-      "venue": "",
-      "home": {
-        "id": 80,
-        "name": "RCD Espanyol de Barcelona",
-        "shortName": "エスパニョール",
-        "logo": "https://crests.football-data.org/80.png"
-      },
-      "away": {
-        "id": 90,
-        "name": "Real Betis Balompié",
-        "shortName": "レアル・ベティス",
-        "logo": "https://crests.football-data.org/90.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 564817,
-      "date": "2027-01-10T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Primera Division",
-      "competitionJa": "ラ・リーガ",
-      "leagueId": 140,
-      "leagueCode": "PD",
-      "stage": "REGULAR_SEASON",
-      "round": "第19節",
-      "venue": "",
-      "home": {
-        "id": 95,
-        "name": "Valencia CF",
-        "shortName": "バレンシア",
-        "logo": "https://crests.football-data.org/95.png"
-      },
-      "away": {
-        "id": 84,
-        "name": "Málaga CF",
-        "shortName": "Málaga CF",
-        "logo": "https://crests.football-data.org/84.png"
       },
       "goals": {
         "home": null,
@@ -45856,6 +45646,48 @@
         "name": "SS Lazio",
         "shortName": "ラツィオ",
         "logo": "https://crests.football-data.org/110.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 564814,
+      "date": "2027-01-10T13:00:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Primera Division",
+      "competitionJa": "ラ・リーガ",
+      "leagueId": 140,
+      "leagueCode": "PD",
+      "stage": "REGULAR_SEASON",
+      "round": "第19節",
+      "venue": "",
+      "home": {
+        "id": 263,
+        "name": "Deportivo Alavés",
+        "shortName": "アラベス",
+        "logo": "https://crests.football-data.org/263.png"
+      },
+      "away": {
+        "id": 92,
+        "name": "Real Sociedad de Fútbol",
+        "shortName": "レアル・ソシエダ",
+        "logo": "https://crests.football-data.org/92.png"
       },
       "goals": {
         "home": null,
@@ -46002,6 +45834,48 @@
       "events": []
     },
     {
+      "id": 564816,
+      "date": "2027-01-10T15:15:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Primera Division",
+      "competitionJa": "ラ・リーガ",
+      "leagueId": 140,
+      "leagueCode": "PD",
+      "stage": "REGULAR_SEASON",
+      "round": "第19節",
+      "venue": "",
+      "home": {
+        "id": 80,
+        "name": "RCD Espanyol de Barcelona",
+        "shortName": "エスパニョール",
+        "logo": "https://crests.football-data.org/80.png"
+      },
+      "away": {
+        "id": 90,
+        "name": "Real Betis Balompié",
+        "shortName": "レアル・ベティス",
+        "logo": "https://crests.football-data.org/90.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
       "id": 565903,
       "date": "2027-01-10T16:30:00Z",
       "status": "TIMED",
@@ -46086,6 +45960,48 @@
       "events": []
     },
     {
+      "id": 564808,
+      "date": "2027-01-10T17:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Primera Division",
+      "competitionJa": "ラ・リーガ",
+      "leagueId": 140,
+      "leagueCode": "PD",
+      "stage": "REGULAR_SEASON",
+      "round": "第19節",
+      "venue": "",
+      "home": {
+        "id": 77,
+        "name": "Athletic Club",
+        "shortName": "アスレティック・ビルバオ",
+        "logo": "https://crests.football-data.org/77.png"
+      },
+      "away": {
+        "id": 94,
+        "name": "Villarreal CF",
+        "shortName": "ビジャレアル",
+        "logo": "https://crests.football-data.org/94.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
       "id": 558453,
       "date": "2027-01-10T19:45:00Z",
       "status": "TIMED",
@@ -46108,6 +46024,48 @@
         "name": "Juventus FC",
         "shortName": "ユヴェントス",
         "logo": "https://crests.football-data.org/109.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 564811,
+      "date": "2027-01-10T20:00:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Primera Division",
+      "competitionJa": "ラ・リーガ",
+      "leagueId": 140,
+      "leagueCode": "PD",
+      "stage": "REGULAR_SEASON",
+      "round": "第19節",
+      "venue": "",
+      "home": {
+        "id": 79,
+        "name": "CA Osasuna",
+        "shortName": "オサスナ",
+        "logo": "https://crests.football-data.org/79.png"
+      },
+      "away": {
+        "id": 81,
+        "name": "FC Barcelona",
+        "shortName": "バルセロナ",
+        "logo": "https://crests.football-data.org/81.png"
       },
       "goals": {
         "home": null,
@@ -46192,6 +46150,48 @@
         "name": "SSC Napoli",
         "shortName": "ナポリ",
         "logo": "https://crests.football-data.org/113.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 564815,
+      "date": "2027-01-11T20:00:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Primera Division",
+      "competitionJa": "ラ・リーガ",
+      "leagueId": 140,
+      "leagueCode": "PD",
+      "stage": "REGULAR_SEASON",
+      "round": "第19節",
+      "venue": "",
+      "home": {
+        "id": 559,
+        "name": "Sevilla FC",
+        "shortName": "セビージャ",
+        "logo": "https://crests.football-data.org/559.png"
+      },
+      "away": {
+        "id": 558,
+        "name": "RC Celta de Vigo",
+        "shortName": "RC Celta de Vigo",
+        "logo": "https://crests.football-data.org/558.png"
       },
       "goals": {
         "home": null,
@@ -46590,6 +46590,48 @@
       "events": []
     },
     {
+      "id": 558440,
+      "date": "2027-01-15T17:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Serie A",
+      "competitionJa": "セリエA",
+      "leagueId": 135,
+      "leagueCode": "SA",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 112,
+        "name": "Parma Calcio 1913",
+        "shortName": "パルマ",
+        "logo": "https://crests.football-data.org/112.png"
+      },
+      "away": {
+        "id": 108,
+        "name": "FC Internazionale Milano",
+        "shortName": "FC Internazionale Milano",
+        "logo": "https://crests.football-data.org/108.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
       "id": 565925,
       "date": "2027-01-15T19:30:00Z",
       "status": "TIMED",
@@ -46612,6 +46654,48 @@
         "name": "1. FSV Mainz 05",
         "shortName": "1. FSV Mainz 05",
         "logo": "https://crests.football-data.org/15.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 558448,
+      "date": "2027-01-15T19:45:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Serie A",
+      "competitionJa": "セリエA",
+      "leagueId": 135,
+      "leagueCode": "SA",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 102,
+        "name": "Atalanta BC",
+        "shortName": "アタランタ",
+        "logo": "https://crests.football-data.org/102.png"
+      },
+      "away": {
+        "id": 100,
+        "name": "AS Roma",
+        "shortName": "ローマ",
+        "logo": "https://crests.football-data.org/100.png"
       },
       "goals": {
         "home": null,
@@ -46696,6 +46780,48 @@
         "name": "Everton FC",
         "shortName": "エヴァートン",
         "logo": "https://crests.football-data.org/62.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 558443,
+      "date": "2027-01-16T14:00:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Serie A",
+      "competitionJa": "セリエA",
+      "leagueId": 135,
+      "leagueCode": "SA",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 104,
+        "name": "Cagliari Calcio",
+        "shortName": "カリアリ",
+        "logo": "https://crests.football-data.org/104.png"
+      },
+      "away": {
+        "id": 7397,
+        "name": "Como 1907",
+        "shortName": "コモ",
+        "logo": "https://crests.football-data.org/7397.png"
       },
       "goals": {
         "home": null,
@@ -47178,6 +47304,48 @@
       "events": []
     },
     {
+      "id": 558446,
+      "date": "2027-01-16T17:00:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Serie A",
+      "competitionJa": "セリエA",
+      "leagueId": 135,
+      "leagueCode": "SA",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 110,
+        "name": "SS Lazio",
+        "shortName": "ラツィオ",
+        "logo": "https://crests.football-data.org/110.png"
+      },
+      "away": {
+        "id": 103,
+        "name": "Bologna FC 1909",
+        "shortName": "ボローニャ",
+        "logo": "https://crests.football-data.org/103.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
       "id": 560746,
       "date": "2027-01-16T17:30:00Z",
       "status": "TIMED",
@@ -47242,6 +47410,48 @@
         "name": "FC Bayern München",
         "shortName": "バイエルン・ミュンヘン",
         "logo": "https://crests.football-data.org/5.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 558445,
+      "date": "2027-01-16T19:45:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Serie A",
+      "competitionJa": "セリエA",
+      "leagueId": 135,
+      "leagueCode": "SA",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 113,
+        "name": "SSC Napoli",
+        "shortName": "ナポリ",
+        "logo": "https://crests.football-data.org/113.png"
+      },
+      "away": {
+        "id": 99,
+        "name": "ACF Fiorentina",
+        "shortName": "フィオレンティーナ",
+        "logo": "https://crests.football-data.org/99.png"
       },
       "goals": {
         "home": null,
@@ -47850,135 +48060,9 @@
       "events": []
     },
     {
-      "id": 558439,
-      "date": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Serie A",
-      "competitionJa": "セリエA",
-      "leagueId": 135,
-      "leagueCode": "SA",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 98,
-        "name": "AC Milan",
-        "shortName": "ACミラン",
-        "logo": "https://crests.football-data.org/98.png"
-      },
-      "away": {
-        "id": 586,
-        "name": "Torino FC",
-        "shortName": "トリノ",
-        "logo": "https://crests.football-data.org/586.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 558440,
-      "date": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Serie A",
-      "competitionJa": "セリエA",
-      "leagueId": 135,
-      "leagueCode": "SA",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 112,
-        "name": "Parma Calcio 1913",
-        "shortName": "パルマ",
-        "logo": "https://crests.football-data.org/112.png"
-      },
-      "away": {
-        "id": 108,
-        "name": "FC Internazionale Milano",
-        "shortName": "FC Internazionale Milano",
-        "logo": "https://crests.football-data.org/108.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 558441,
-      "date": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Serie A",
-      "competitionJa": "セリエA",
-      "leagueId": 135,
-      "leagueCode": "SA",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 109,
-        "name": "Juventus FC",
-        "shortName": "ユヴェントス",
-        "logo": "https://crests.football-data.org/109.png"
-      },
-      "away": {
-        "id": 107,
-        "name": "Genoa CFC",
-        "shortName": "ジェノア",
-        "logo": "https://crests.football-data.org/107.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
       "id": 558442,
-      "date": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED",
+      "date": "2027-01-17T11:30:00Z",
+      "status": "TIMED",
       "elapsed": null,
       "competition": "Serie A",
       "competitionJa": "セリエA",
@@ -47998,258 +48082,6 @@
         "name": "Udinese Calcio",
         "shortName": "ウディネーゼ",
         "logo": "https://crests.football-data.org/115.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 558443,
-      "date": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Serie A",
-      "competitionJa": "セリエA",
-      "leagueId": 135,
-      "leagueCode": "SA",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 104,
-        "name": "Cagliari Calcio",
-        "shortName": "カリアリ",
-        "logo": "https://crests.football-data.org/104.png"
-      },
-      "away": {
-        "id": 7397,
-        "name": "Como 1907",
-        "shortName": "コモ",
-        "logo": "https://crests.football-data.org/7397.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 558444,
-      "date": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Serie A",
-      "competitionJa": "セリエA",
-      "leagueId": 135,
-      "leagueCode": "SA",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 471,
-        "name": "US Sassuolo Calcio",
-        "shortName": "サッスオーロ",
-        "logo": "https://crests.football-data.org/471.png"
-      },
-      "away": {
-        "id": 5911,
-        "name": "AC Monza",
-        "shortName": "AC Monza",
-        "logo": "https://crests.football-data.org/5911.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 558445,
-      "date": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Serie A",
-      "competitionJa": "セリエA",
-      "leagueId": 135,
-      "leagueCode": "SA",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 113,
-        "name": "SSC Napoli",
-        "shortName": "ナポリ",
-        "logo": "https://crests.football-data.org/113.png"
-      },
-      "away": {
-        "id": 99,
-        "name": "ACF Fiorentina",
-        "shortName": "フィオレンティーナ",
-        "logo": "https://crests.football-data.org/99.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 558446,
-      "date": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Serie A",
-      "competitionJa": "セリエA",
-      "leagueId": 135,
-      "leagueCode": "SA",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 110,
-        "name": "SS Lazio",
-        "shortName": "ラツィオ",
-        "logo": "https://crests.football-data.org/110.png"
-      },
-      "away": {
-        "id": 103,
-        "name": "Bologna FC 1909",
-        "shortName": "ボローニャ",
-        "logo": "https://crests.football-data.org/103.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 558447,
-      "date": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Serie A",
-      "competitionJa": "セリエA",
-      "leagueId": 135,
-      "leagueCode": "SA",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 454,
-        "name": "Venezia FC",
-        "shortName": "Venezia FC",
-        "logo": "https://crests.football-data.org/454.png"
-      },
-      "away": {
-        "id": 470,
-        "name": "Frosinone Calcio",
-        "shortName": "Frosinone Calcio",
-        "logo": "https://crests.football-data.org/470.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 558448,
-      "date": "2027-01-17T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Serie A",
-      "competitionJa": "セリエA",
-      "leagueId": 135,
-      "leagueCode": "SA",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 102,
-        "name": "Atalanta BC",
-        "shortName": "アタランタ",
-        "logo": "https://crests.football-data.org/102.png"
-      },
-      "away": {
-        "id": 100,
-        "name": "AS Roma",
-        "shortName": "ローマ",
-        "logo": "https://crests.football-data.org/100.png"
       },
       "goals": {
         "home": null,
@@ -48292,6 +48124,48 @@
         "name": "Ipswich Town FC",
         "shortName": "Ipswich Town FC",
         "logo": "https://crests.football-data.org/349.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 558444,
+      "date": "2027-01-17T14:00:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Serie A",
+      "competitionJa": "セリエA",
+      "leagueId": 135,
+      "leagueCode": "SA",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 471,
+        "name": "US Sassuolo Calcio",
+        "shortName": "サッスオーロ",
+        "logo": "https://crests.football-data.org/471.png"
+      },
+      "away": {
+        "id": 5911,
+        "name": "AC Monza",
+        "shortName": "AC Monza",
+        "logo": "https://crests.football-data.org/5911.png"
       },
       "goals": {
         "home": null,
@@ -48522,6 +48396,90 @@
       "events": []
     },
     {
+      "id": 558439,
+      "date": "2027-01-17T17:00:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Serie A",
+      "competitionJa": "セリエA",
+      "leagueId": 135,
+      "leagueCode": "SA",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 98,
+        "name": "AC Milan",
+        "shortName": "ACミラン",
+        "logo": "https://crests.football-data.org/98.png"
+      },
+      "away": {
+        "id": 586,
+        "name": "Torino FC",
+        "shortName": "トリノ",
+        "logo": "https://crests.football-data.org/586.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 558441,
+      "date": "2027-01-17T19:45:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Serie A",
+      "competitionJa": "セリエA",
+      "leagueId": 135,
+      "leagueCode": "SA",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 109,
+        "name": "Juventus FC",
+        "shortName": "ユヴェントス",
+        "logo": "https://crests.football-data.org/109.png"
+      },
+      "away": {
+        "id": 107,
+        "name": "Genoa CFC",
+        "shortName": "ジェノア",
+        "logo": "https://crests.football-data.org/107.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
       "id": 559577,
       "date": "2027-01-17T19:45:00Z",
       "status": "TIMED",
@@ -48544,6 +48502,48 @@
         "name": "FC Lorient",
         "shortName": "ロリアン",
         "logo": "https://crests.football-data.org/525.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 558447,
+      "date": "2027-01-18T19:45:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Serie A",
+      "competitionJa": "セリエA",
+      "leagueId": 135,
+      "leagueCode": "SA",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 454,
+        "name": "Venezia FC",
+        "shortName": "Venezia FC",
+        "logo": "https://crests.football-data.org/454.png"
+      },
+      "away": {
+        "id": 470,
+        "name": "Frosinone Calcio",
+        "shortName": "Frosinone Calcio",
+        "logo": "https://crests.football-data.org/470.png"
       },
       "goals": {
         "home": null,
@@ -50034,6 +50034,48 @@
       "events": []
     },
     {
+      "id": 558435,
+      "date": "2027-01-22T19:45:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Serie A",
+      "competitionJa": "セリエA",
+      "leagueId": 135,
+      "leagueCode": "SA",
+      "stage": "REGULAR_SEASON",
+      "round": "第21節",
+      "venue": "",
+      "home": {
+        "id": 103,
+        "name": "Bologna FC 1909",
+        "shortName": "ボローニャ",
+        "logo": "https://crests.football-data.org/103.png"
+      },
+      "away": {
+        "id": 102,
+        "name": "Atalanta BC",
+        "shortName": "アタランタ",
+        "logo": "https://crests.football-data.org/102.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
       "id": 559572,
       "date": "2027-01-22T19:45:00Z",
       "status": "TIMED",
@@ -50056,6 +50098,90 @@
         "name": "AS Monaco FC",
         "shortName": "モナコ",
         "logo": "https://crests.football-data.org/548.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 558429,
+      "date": "2027-01-23T14:00:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Serie A",
+      "competitionJa": "セリエA",
+      "leagueId": 135,
+      "leagueCode": "SA",
+      "stage": "REGULAR_SEASON",
+      "round": "第21節",
+      "venue": "",
+      "home": {
+        "id": 5890,
+        "name": "US Lecce",
+        "shortName": "レッチェ",
+        "logo": "https://crests.football-data.org/5890.png"
+      },
+      "away": {
+        "id": 586,
+        "name": "Torino FC",
+        "shortName": "トリノ",
+        "logo": "https://crests.football-data.org/586.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 558436,
+      "date": "2027-01-23T14:00:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Serie A",
+      "competitionJa": "セリエA",
+      "leagueId": 135,
+      "leagueCode": "SA",
+      "stage": "REGULAR_SEASON",
+      "round": "第21節",
+      "venue": "",
+      "home": {
+        "id": 107,
+        "name": "Genoa CFC",
+        "shortName": "ジェノア",
+        "logo": "https://crests.football-data.org/107.png"
+      },
+      "away": {
+        "id": 112,
+        "name": "Parma Calcio 1913",
+        "shortName": "パルマ",
+        "logo": "https://crests.football-data.org/112.png"
       },
       "goals": {
         "home": null,
@@ -50370,6 +50496,48 @@
       "events": []
     },
     {
+      "id": 558431,
+      "date": "2027-01-23T17:00:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Serie A",
+      "competitionJa": "セリエA",
+      "leagueId": 135,
+      "leagueCode": "SA",
+      "stage": "REGULAR_SEASON",
+      "round": "第21節",
+      "venue": "",
+      "home": {
+        "id": 108,
+        "name": "FC Internazionale Milano",
+        "shortName": "FC Internazionale Milano",
+        "logo": "https://crests.football-data.org/108.png"
+      },
+      "away": {
+        "id": 454,
+        "name": "Venezia FC",
+        "shortName": "Venezia FC",
+        "logo": "https://crests.football-data.org/454.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
       "id": 560756,
       "date": "2027-01-23T17:30:00Z",
       "status": "TIMED",
@@ -50434,6 +50602,48 @@
         "name": "Borussia Dortmund",
         "shortName": "ボルシア・ドルトムント",
         "logo": "https://crests.football-data.org/4.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 558434,
+      "date": "2027-01-23T19:45:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Serie A",
+      "competitionJa": "セリエA",
+      "leagueId": 135,
+      "leagueCode": "SA",
+      "stage": "REGULAR_SEASON",
+      "round": "第21節",
+      "venue": "",
+      "home": {
+        "id": 100,
+        "name": "AS Roma",
+        "shortName": "ローマ",
+        "logo": "https://crests.football-data.org/100.png"
+      },
+      "away": {
+        "id": 115,
+        "name": "Udinese Calcio",
+        "shortName": "ウディネーゼ",
+        "logo": "https://crests.football-data.org/115.png"
       },
       "goals": {
         "home": null,
@@ -51084,135 +51294,9 @@
       "events": []
     },
     {
-      "id": 558429,
-      "date": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Serie A",
-      "competitionJa": "セリエA",
-      "leagueId": 135,
-      "leagueCode": "SA",
-      "stage": "REGULAR_SEASON",
-      "round": "第21節",
-      "venue": "",
-      "home": {
-        "id": 5890,
-        "name": "US Lecce",
-        "shortName": "レッチェ",
-        "logo": "https://crests.football-data.org/5890.png"
-      },
-      "away": {
-        "id": 586,
-        "name": "Torino FC",
-        "shortName": "トリノ",
-        "logo": "https://crests.football-data.org/586.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 558430,
-      "date": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Serie A",
-      "competitionJa": "セリエA",
-      "leagueId": 135,
-      "leagueCode": "SA",
-      "stage": "REGULAR_SEASON",
-      "round": "第21節",
-      "venue": "",
-      "home": {
-        "id": 109,
-        "name": "Juventus FC",
-        "shortName": "ユヴェントス",
-        "logo": "https://crests.football-data.org/109.png"
-      },
-      "away": {
-        "id": 104,
-        "name": "Cagliari Calcio",
-        "shortName": "カリアリ",
-        "logo": "https://crests.football-data.org/104.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 558431,
-      "date": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Serie A",
-      "competitionJa": "セリエA",
-      "leagueId": 135,
-      "leagueCode": "SA",
-      "stage": "REGULAR_SEASON",
-      "round": "第21節",
-      "venue": "",
-      "home": {
-        "id": 108,
-        "name": "FC Internazionale Milano",
-        "shortName": "FC Internazionale Milano",
-        "logo": "https://crests.football-data.org/108.png"
-      },
-      "away": {
-        "id": 454,
-        "name": "Venezia FC",
-        "shortName": "Venezia FC",
-        "logo": "https://crests.football-data.org/454.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
       "id": 558432,
-      "date": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED",
+      "date": "2027-01-24T11:30:00Z",
+      "status": "TIMED",
       "elapsed": null,
       "competition": "Serie A",
       "competitionJa": "セリエA",
@@ -51232,258 +51316,6 @@
         "name": "US Sassuolo Calcio",
         "shortName": "サッスオーロ",
         "logo": "https://crests.football-data.org/471.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 558433,
-      "date": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Serie A",
-      "competitionJa": "セリエA",
-      "leagueId": 135,
-      "leagueCode": "SA",
-      "stage": "REGULAR_SEASON",
-      "round": "第21節",
-      "venue": "",
-      "home": {
-        "id": 470,
-        "name": "Frosinone Calcio",
-        "shortName": "Frosinone Calcio",
-        "logo": "https://crests.football-data.org/470.png"
-      },
-      "away": {
-        "id": 98,
-        "name": "AC Milan",
-        "shortName": "ACミラン",
-        "logo": "https://crests.football-data.org/98.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 558434,
-      "date": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Serie A",
-      "competitionJa": "セリエA",
-      "leagueId": 135,
-      "leagueCode": "SA",
-      "stage": "REGULAR_SEASON",
-      "round": "第21節",
-      "venue": "",
-      "home": {
-        "id": 100,
-        "name": "AS Roma",
-        "shortName": "ローマ",
-        "logo": "https://crests.football-data.org/100.png"
-      },
-      "away": {
-        "id": 115,
-        "name": "Udinese Calcio",
-        "shortName": "ウディネーゼ",
-        "logo": "https://crests.football-data.org/115.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 558435,
-      "date": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Serie A",
-      "competitionJa": "セリエA",
-      "leagueId": 135,
-      "leagueCode": "SA",
-      "stage": "REGULAR_SEASON",
-      "round": "第21節",
-      "venue": "",
-      "home": {
-        "id": 103,
-        "name": "Bologna FC 1909",
-        "shortName": "ボローニャ",
-        "logo": "https://crests.football-data.org/103.png"
-      },
-      "away": {
-        "id": 102,
-        "name": "Atalanta BC",
-        "shortName": "アタランタ",
-        "logo": "https://crests.football-data.org/102.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 558436,
-      "date": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Serie A",
-      "competitionJa": "セリエA",
-      "leagueId": 135,
-      "leagueCode": "SA",
-      "stage": "REGULAR_SEASON",
-      "round": "第21節",
-      "venue": "",
-      "home": {
-        "id": 107,
-        "name": "Genoa CFC",
-        "shortName": "ジェノア",
-        "logo": "https://crests.football-data.org/107.png"
-      },
-      "away": {
-        "id": 112,
-        "name": "Parma Calcio 1913",
-        "shortName": "パルマ",
-        "logo": "https://crests.football-data.org/112.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 558437,
-      "date": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Serie A",
-      "competitionJa": "セリエA",
-      "leagueId": 135,
-      "leagueCode": "SA",
-      "stage": "REGULAR_SEASON",
-      "round": "第21節",
-      "venue": "",
-      "home": {
-        "id": 7397,
-        "name": "Como 1907",
-        "shortName": "コモ",
-        "logo": "https://crests.football-data.org/7397.png"
-      },
-      "away": {
-        "id": 113,
-        "name": "SSC Napoli",
-        "shortName": "ナポリ",
-        "logo": "https://crests.football-data.org/113.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 558438,
-      "date": "2027-01-24T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Serie A",
-      "competitionJa": "セリエA",
-      "leagueId": 135,
-      "leagueCode": "SA",
-      "stage": "REGULAR_SEASON",
-      "round": "第21節",
-      "venue": "",
-      "home": {
-        "id": 5911,
-        "name": "AC Monza",
-        "shortName": "AC Monza",
-        "logo": "https://crests.football-data.org/5911.png"
-      },
-      "away": {
-        "id": 110,
-        "name": "SS Lazio",
-        "shortName": "ラツィオ",
-        "logo": "https://crests.football-data.org/110.png"
       },
       "goals": {
         "home": null,
@@ -51652,6 +51484,48 @@
         "name": "Tottenham Hotspur FC",
         "shortName": "トッテナム・ホットスパー",
         "logo": "https://crests.football-data.org/73.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 558437,
+      "date": "2027-01-24T14:00:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Serie A",
+      "competitionJa": "セリエA",
+      "leagueId": 135,
+      "leagueCode": "SA",
+      "stage": "REGULAR_SEASON",
+      "round": "第21節",
+      "venue": "",
+      "home": {
+        "id": 7397,
+        "name": "Como 1907",
+        "shortName": "コモ",
+        "logo": "https://crests.football-data.org/7397.png"
+      },
+      "away": {
+        "id": 113,
+        "name": "SSC Napoli",
+        "shortName": "ナポリ",
+        "logo": "https://crests.football-data.org/113.png"
       },
       "goals": {
         "home": null,
@@ -51882,6 +51756,48 @@
       "events": []
     },
     {
+      "id": 558433,
+      "date": "2027-01-24T17:00:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Serie A",
+      "competitionJa": "セリエA",
+      "leagueId": 135,
+      "leagueCode": "SA",
+      "stage": "REGULAR_SEASON",
+      "round": "第21節",
+      "venue": "",
+      "home": {
+        "id": 470,
+        "name": "Frosinone Calcio",
+        "shortName": "Frosinone Calcio",
+        "logo": "https://crests.football-data.org/470.png"
+      },
+      "away": {
+        "id": 98,
+        "name": "AC Milan",
+        "shortName": "ACミラン",
+        "logo": "https://crests.football-data.org/98.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
       "id": 565933,
       "date": "2027-01-24T18:30:00Z",
       "status": "TIMED",
@@ -51924,6 +51840,48 @@
       "events": []
     },
     {
+      "id": 558430,
+      "date": "2027-01-24T19:45:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Serie A",
+      "competitionJa": "セリエA",
+      "leagueId": 135,
+      "leagueCode": "SA",
+      "stage": "REGULAR_SEASON",
+      "round": "第21節",
+      "venue": "",
+      "home": {
+        "id": 109,
+        "name": "Juventus FC",
+        "shortName": "ユヴェントス",
+        "logo": "https://crests.football-data.org/109.png"
+      },
+      "away": {
+        "id": 104,
+        "name": "Cagliari Calcio",
+        "shortName": "カリアリ",
+        "logo": "https://crests.football-data.org/104.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
       "id": 559568,
       "date": "2027-01-24T19:45:00Z",
       "status": "TIMED",
@@ -51946,6 +51904,48 @@
         "name": "Olympique Lyonnais",
         "shortName": "リヨン",
         "logo": "https://crests.football-data.org/523.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 558438,
+      "date": "2027-01-25T19:45:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Serie A",
+      "competitionJa": "セリエA",
+      "leagueId": 135,
+      "leagueCode": "SA",
+      "stage": "REGULAR_SEASON",
+      "round": "第21節",
+      "venue": "",
+      "home": {
+        "id": 5911,
+        "name": "AC Monza",
+        "shortName": "AC Monza",
+        "logo": "https://crests.football-data.org/5911.png"
+      },
+      "away": {
+        "id": 110,
+        "name": "SS Lazio",
+        "shortName": "ラツィオ",
+        "logo": "https://crests.football-data.org/110.png"
       },
       "goals": {
         "home": null,
