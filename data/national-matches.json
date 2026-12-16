@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T22:03:58.641Z",
+  "updatedAt": "2026-12-16T13:43:03.388Z",
   "source": "ESPN multi-competition annual adapter",
   "competitionCount": 15,
   "competitions": [
@@ -9,9 +9,9 @@
       "count": 60
     },
     {
-      "code": "fifa.world",
-      "name": "FIFAワールドカップ",
-      "count": 104
+      "code": "fifa.worldq.uefa",
+      "name": "W杯欧州予選",
+      "count": 204
     },
     {
       "code": "fifa.worldq.concacaf",
@@ -19,19 +19,9 @@
       "count": 100
     },
     {
-      "code": "fifa.worldq.uefa",
-      "name": "W杯欧州予選",
-      "count": 204
-    },
-    {
-      "code": "fifa.worldq.caf",
-      "name": "W杯アフリカ予選",
-      "count": 219
-    },
-    {
-      "code": "fifa.worldq.afc",
-      "name": "W杯アジア予選",
-      "count": 170
+      "code": "fifa.world",
+      "name": "FIFAワールドカップ",
+      "count": 104
     },
     {
       "code": "fifa.worldq.ofc",
@@ -39,9 +29,19 @@
       "count": 18
     },
     {
+      "code": "fifa.worldq.caf",
+      "name": "W杯アフリカ予選",
+      "count": 219
+    },
+    {
       "code": "uefa.euro",
       "name": "UEFA欧州選手権",
       "count": 51
+    },
+    {
+      "code": "fifa.worldq.afc",
+      "name": "W杯アジア予選",
+      "count": 170
     },
     {
       "code": "concacaf.gold",
@@ -49,9 +49,9 @@
       "count": 31
     },
     {
-      "code": "conmebol.america",
-      "name": "コパ・アメリカ",
-      "count": 32
+      "code": "afc.asian.cup",
+      "name": "AFCアジアカップ",
+      "count": 91
     },
     {
       "code": "uefa.nations",
@@ -59,19 +59,19 @@
       "count": 370
     },
     {
-      "code": "afc.asian.cup",
-      "name": "AFCアジアカップ",
-      "count": 91
-    },
-    {
-      "code": "fifa.friendly",
-      "name": "国際親善試合",
-      "count": 1009
+      "code": "conmebol.america",
+      "name": "コパ・アメリカ",
+      "count": 32
     },
     {
       "code": "caf.nations",
       "name": "アフリカネーションズカップ",
       "count": 104
+    },
+    {
+      "code": "fifa.friendly",
+      "name": "国際親善試合",
+      "count": 1009
     },
     {
       "code": "fifa.olympics",
@@ -92,12 +92,12 @@
     },
     {
       "code": "conmebol.copa_america",
-      "year": 2024,
+      "year": 2027,
       "reason": "HTTP 400"
     },
     {
       "code": "conmebol.copa_america",
-      "year": 2027,
+      "year": 2024,
       "reason": "HTTP 400"
     }
   ],
@@ -51919,7 +51919,7 @@
       "awayName": "North Macedonia",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "Alphamega Stadium",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
@@ -52259,7 +52259,7 @@
       "awayName": "Belgium",
       "homeScore": 0,
       "awayScore": 0,
-      "venue": "",
+      "venue": "Signal Iduna Park",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
