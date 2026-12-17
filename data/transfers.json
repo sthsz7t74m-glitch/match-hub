@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-17T17:57:58.737Z",
+  "updatedAt": "2026-12-17T22:16:18.558Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
   "items": [
     {
-      "id": "https://www.bbc.co.uk/sport/articles/cm93rvwpg4r4o?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
-      "player": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
-      "titleJa": "移籍情報：'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
+      "player": "Man Utd target defender Simakan - Friday's gossip",
+      "titleJa": "移籍情報：Man Utd target defender Simakan - Friday's gossip",
       "from": "",
       "to": "",
-      "summaryJa": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
-      "summary": "Fleetwood have never reached the Carabao Cup quarter-finals before.",
+      "summaryJa": "Man Utd target defender Simakan - Friday's gossip移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Man Utd target defender Simakan - Friday's gossip",
+      "summary": "Manchester United target defender Mohamed Simakan, but are likely to miss out on Jean-Philippe Mateta, while Juventus are also keen on Mateta, and Mateo Kovacic is on AC Milan's radar.",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/articles/cm93rvwpg4r4o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T06:24:11.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T21:24:52.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
@@ -80,21 +80,6 @@
       "date": "2026-12-16T17:52:08.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Man Utd target Schlotterbeck move - Thursday's gossip",
-      "titleJa": "移籍情報：Man Utd target Schlotterbeck move - Thursday's gossip",
-      "from": "",
-      "to": "",
-      "summaryJa": "Man Utd target Schlotterbeck move - Thursday's gossip移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Man Utd target Schlotterbeck move - Thursday's gossip",
-      "summary": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T23:24:15.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
       "status": "official",
       "player": "Newcastle United announce plan to build new stadium",
@@ -108,21 +93,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-16T13:03:29.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
-      "status": "agreed",
-      "player": "Arsenal agree deal to appoint Cushing as manager",
-      "titleJa": "移籍情報：Arsenal agree deal to appoint Cushing as manager",
-      "from": "",
-      "to": "",
-      "summaryJa": "Arsenal agree deal to appoint Cushing as manager移る可能性について、合意段階の報道です。",
-      "originalTitle": "Arsenal agree deal to appoint Cushing as manager",
-      "summary": "Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T17:22:44.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c64gnvvz0j12o?at_medium=RSS&at_campaign=rss",
