@@ -1,8 +1,13 @@
 {
-  "updatedAt": "2026-12-17T08:48:32.351Z",
+  "updatedAt": "2026-12-18T08:42:46.700Z",
   "source": "ESPN multi-competition annual adapter",
   "competitionCount": 15,
   "competitions": [
+    {
+      "code": "fifa.worldq.uefa",
+      "name": "W杯欧州予選",
+      "count": 204
+    },
     {
       "code": "fifa.worldq.conmebol",
       "name": "W杯南米予選",
@@ -19,11 +24,6 @@
       "count": 100
     },
     {
-      "code": "fifa.worldq.uefa",
-      "name": "W杯欧州予選",
-      "count": 204
-    },
-    {
       "code": "fifa.worldq.ofc",
       "name": "W杯オセアニア予選",
       "count": 18
@@ -34,14 +34,19 @@
       "count": 51
     },
     {
+      "code": "fifa.worldq.caf",
+      "name": "W杯アフリカ予選",
+      "count": 219
+    },
+    {
       "code": "fifa.worldq.afc",
       "name": "W杯アジア予選",
       "count": 170
     },
     {
-      "code": "fifa.worldq.caf",
-      "name": "W杯アフリカ予選",
-      "count": 219
+      "code": "afc.asian.cup",
+      "name": "AFCアジアカップ",
+      "count": 91
     },
     {
       "code": "concacaf.gold",
@@ -52,11 +57,6 @@
       "code": "uefa.nations",
       "name": "UEFAネーションズリーグ",
       "count": 370
-    },
-    {
-      "code": "afc.asian.cup",
-      "name": "AFCアジアカップ",
-      "count": 91
     },
     {
       "code": "conmebol.america",
@@ -76,15 +76,10 @@
     {
       "code": "fifa.friendly",
       "name": "国際親善試合",
-      "count": 1009
+      "count": 1010
     }
   ],
   "skippedCompetitions": [
-    {
-      "code": "conmebol.copa_america",
-      "year": 2026,
-      "reason": "HTTP 400"
-    },
     {
       "code": "conmebol.copa_america",
       "year": 2024,
@@ -92,12 +87,17 @@
     },
     {
       "code": "conmebol.copa_america",
-      "year": 2027,
+      "year": 2025,
       "reason": "HTTP 400"
     },
     {
       "code": "conmebol.copa_america",
-      "year": 2025,
+      "year": 2026,
+      "reason": "HTTP 400"
+    },
+    {
+      "code": "conmebol.copa_america",
+      "year": 2027,
       "reason": "HTTP 400"
     }
   ],
@@ -51040,6 +51040,26 @@
       "homeScore": 0,
       "awayScore": 0,
       "venue": "Al-Shabab Club Stadium",
+      "source": "ESPN",
+      "decision": null,
+      "decisionLabel": "",
+      "penalties": null
+    },
+    {
+      "id": "fifa.friendly-401945254",
+      "kickoff": "2027-01-10T14:30Z",
+      "status": "scheduled",
+      "competition": "国際親善試合",
+      "competitionCode": "fifa.friendly",
+      "stage": "2027-international-friendly",
+      "round": "",
+      "home": "uae",
+      "away": "bosnia_herzegovina",
+      "homeName": "United Arab Emirates",
+      "awayName": "Bosnia-Herzegovina",
+      "homeScore": 0,
+      "awayScore": 0,
+      "venue": "Al Nahyan Stadium",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
