@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:49:57.924Z",
+  "updatedAt": "2026-12-18T20:36:00.048Z",
   "season": "2026",
   "dataSource": "football-data.org",
   "dataMode": "current-free-plan",
@@ -40040,7 +40040,7 @@
     {
       "id": 558482,
       "date": "2026-12-18T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Serie A",
       "competitionJa": "セリエA",
@@ -40062,19 +40062,19 @@
         "logo": "https://crests.football-data.org/110.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 6
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 6
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         }
       },
       "events": []
@@ -40082,7 +40082,7 @@
     {
       "id": 565894,
       "date": "2026-12-18T19:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "elapsed": null,
       "competition": "Bundesliga",
       "competitionJa": "ブンデスリーガ",
@@ -40104,19 +40104,19 @@
         "logo": "https://crests.football-data.org/12.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       },
       "events": []
@@ -40124,7 +40124,7 @@
     {
       "id": 558486,
       "date": "2026-12-18T19:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "elapsed": null,
       "competition": "Serie A",
       "competitionJa": "セリエA",
@@ -40146,15 +40146,15 @@
         "logo": "https://crests.football-data.org/108.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         },
         "halfTime": {
           "home": null,
@@ -87538,14 +87538,14 @@
             "shortName": "ラツィオ",
             "logo": "https://crests.football-data.org/110.png"
           },
-          "played": 15,
-          "win": 12,
+          "played": 16,
+          "win": 13,
           "draw": 3,
           "lose": 0,
-          "goalsFor": 34,
-          "goalsAgainst": 13,
-          "goalsDiff": 21,
-          "points": 39,
+          "goalsFor": 40,
+          "goalsAgainst": 15,
+          "goalsDiff": 25,
+          "points": 42,
           "form": ""
         },
         {
@@ -87556,14 +87556,14 @@
             "shortName": "FC Internazionale Milano",
             "logo": "https://crests.football-data.org/108.png"
           },
-          "played": 15,
-          "win": 10,
+          "played": 16,
+          "win": 11,
           "draw": 4,
           "lose": 1,
-          "goalsFor": 43,
+          "goalsFor": 46,
           "goalsAgainst": 24,
-          "goalsDiff": 19,
-          "points": 34,
+          "goalsDiff": 22,
+          "points": 37,
           "form": ""
         },
         {
@@ -87628,13 +87628,13 @@
             "shortName": "Frosinone Calcio",
             "logo": "https://crests.football-data.org/470.png"
           },
-          "played": 15,
+          "played": 16,
           "win": 8,
           "draw": 3,
-          "lose": 4,
-          "goalsFor": 35,
-          "goalsAgainst": 26,
-          "goalsDiff": 9,
+          "lose": 5,
+          "goalsFor": 37,
+          "goalsAgainst": 32,
+          "goalsDiff": 5,
           "points": 27,
           "form": ""
         },
@@ -87790,13 +87790,13 @@
             "shortName": "レッチェ",
             "logo": "https://crests.football-data.org/5890.png"
           },
-          "played": 15,
+          "played": 16,
           "win": 4,
           "draw": 1,
-          "lose": 10,
+          "lose": 11,
           "goalsFor": 14,
-          "goalsAgainst": 28,
-          "goalsDiff": -14,
+          "goalsAgainst": 31,
+          "goalsDiff": -17,
           "points": 13,
           "form": ""
         },
@@ -87920,6 +87920,24 @@
         {
           "rank": 2,
           "team": {
+            "id": 5,
+            "name": "FC Bayern München",
+            "shortName": "バイエルン・ミュンヘン",
+            "logo": "https://crests.football-data.org/5.png"
+          },
+          "played": 14,
+          "win": 8,
+          "draw": 5,
+          "lose": 1,
+          "goalsFor": 33,
+          "goalsAgainst": 13,
+          "goalsDiff": 20,
+          "points": 29,
+          "form": ""
+        },
+        {
+          "rank": 3,
+          "team": {
             "id": 3,
             "name": "Bayer 04 Leverkusen",
             "shortName": "Bayer 04 Leverkusen",
@@ -87936,7 +87954,7 @@
           "form": ""
         },
         {
-          "rank": 3,
+          "rank": 4,
           "team": {
             "id": 17,
             "name": "SC Freiburg",
@@ -87951,24 +87969,6 @@
           "goalsAgainst": 14,
           "goalsDiff": 14,
           "points": 27,
-          "form": ""
-        },
-        {
-          "rank": 4,
-          "team": {
-            "id": 5,
-            "name": "FC Bayern München",
-            "shortName": "バイエルン・ミュンヘン",
-            "logo": "https://crests.football-data.org/5.png"
-          },
-          "played": 13,
-          "win": 7,
-          "draw": 5,
-          "lose": 1,
-          "goalsFor": 32,
-          "goalsAgainst": 13,
-          "goalsDiff": 19,
-          "points": 26,
           "form": ""
         },
         {
@@ -88015,13 +88015,13 @@
             "shortName": "SV Werder Bremen",
             "logo": "https://crests.football-data.org/12.png"
           },
-          "played": 13,
+          "played": 14,
           "win": 5,
           "draw": 4,
-          "lose": 4,
+          "lose": 5,
           "goalsFor": 25,
-          "goalsAgainst": 23,
-          "goalsDiff": 2,
+          "goalsAgainst": 24,
+          "goalsDiff": 1,
           "points": 19,
           "form": ""
         },
@@ -88454,7 +88454,7 @@
             "id": 535,
             "name": "Le Mans FC",
             "shortName": "Le Mans FC",
-            "logo": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
+            "logo": "https://crests.football-data.org/535.png"
           },
           "played": 14,
           "win": 3,
