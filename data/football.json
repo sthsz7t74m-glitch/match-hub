@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:55:33.806Z",
+  "updatedAt": "2026-12-18T15:49:57.924Z",
   "season": "2026",
   "dataSource": "football-data.org",
   "dataMode": "current-free-plan",
@@ -53394,6 +53394,48 @@
       "source": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-europa-league-all-the-league-phase-fixtures-and-re/"
     },
     {
+      "id": 565939,
+      "date": "2027-01-29T19:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第19節",
+      "venue": "",
+      "home": {
+        "id": 16,
+        "name": "FC Augsburg",
+        "shortName": "アウクスブルク",
+        "logo": "https://crests.football-data.org/16.png"
+      },
+      "away": {
+        "id": 19,
+        "name": "Eintracht Frankfurt",
+        "shortName": "アイントラハト・フランクフルト",
+        "logo": "https://crests.football-data.org/19.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
       "id": 559564,
       "date": "2027-01-29T19:45:00Z",
       "status": "TIMED",
@@ -53436,9 +53478,51 @@
       "events": []
     },
     {
+      "id": 560769,
+      "date": "2027-01-30T12:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Premier League",
+      "competitionJa": "プレミアリーグ",
+      "leagueId": 39,
+      "leagueCode": "PL",
+      "stage": "REGULAR_SEASON",
+      "round": "第23節",
+      "venue": "",
+      "home": {
+        "id": 64,
+        "name": "Liverpool FC",
+        "shortName": "リヴァプール",
+        "logo": "https://crests.football-data.org/64.png"
+      },
+      "away": {
+        "id": 62,
+        "name": "Everton FC",
+        "shortName": "エヴァートン",
+        "logo": "https://crests.football-data.org/62.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
       "id": 565938,
-      "date": "2027-01-30T00:00:00Z",
-      "status": "SCHEDULED",
+      "date": "2027-01-30T14:30:00Z",
+      "status": "TIMED",
       "elapsed": null,
       "competition": "Bundesliga",
       "competitionJa": "ブンデスリーガ",
@@ -53478,51 +53562,9 @@
       "events": []
     },
     {
-      "id": 565939,
-      "date": "2027-01-30T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第19節",
-      "venue": "",
-      "home": {
-        "id": 16,
-        "name": "FC Augsburg",
-        "shortName": "アウクスブルク",
-        "logo": "https://crests.football-data.org/16.png"
-      },
-      "away": {
-        "id": 19,
-        "name": "Eintracht Frankfurt",
-        "shortName": "アイントラハト・フランクフルト",
-        "logo": "https://crests.football-data.org/19.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
       "id": 565940,
-      "date": "2027-01-30T00:00:00Z",
-      "status": "SCHEDULED",
+      "date": "2027-01-30T14:30:00Z",
+      "status": "TIMED",
       "elapsed": null,
       "competition": "Bundesliga",
       "competitionJa": "ブンデスリーガ",
@@ -53563,8 +53605,8 @@
     },
     {
       "id": 565941,
-      "date": "2027-01-30T00:00:00Z",
-      "status": "SCHEDULED",
+      "date": "2027-01-30T14:30:00Z",
+      "status": "TIMED",
       "elapsed": null,
       "competition": "Bundesliga",
       "competitionJa": "ブンデスリーガ",
@@ -53604,93 +53646,9 @@
       "events": []
     },
     {
-      "id": 565942,
-      "date": "2027-01-30T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第19節",
-      "venue": "",
-      "home": {
-        "id": 1,
-        "name": "1. FC Köln",
-        "shortName": "1. FC Köln",
-        "logo": "https://crests.football-data.org/1.png"
-      },
-      "away": {
-        "id": 10,
-        "name": "VfB Stuttgart",
-        "shortName": "シュトゥットガルト",
-        "logo": "https://crests.football-data.org/10.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565943,
-      "date": "2027-01-30T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第19節",
-      "venue": "",
-      "home": {
-        "id": 28,
-        "name": "1. FC Union Berlin",
-        "shortName": "ウニオン・ベルリン",
-        "logo": "https://crests.football-data.org/28.png"
-      },
-      "away": {
-        "id": 3,
-        "name": "Bayer 04 Leverkusen",
-        "shortName": "Bayer 04 Leverkusen",
-        "logo": "https://crests.football-data.org/3.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
       "id": 565944,
-      "date": "2027-01-30T00:00:00Z",
-      "status": "SCHEDULED",
+      "date": "2027-01-30T14:30:00Z",
+      "status": "TIMED",
       "elapsed": null,
       "competition": "Bundesliga",
       "competitionJa": "ブンデスリーガ",
@@ -53710,132 +53668,6 @@
         "name": "SC Paderborn 07",
         "shortName": "SC Paderborn 07",
         "logo": "https://crests.football-data.org/29.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565945,
-      "date": "2027-01-30T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第19節",
-      "venue": "",
-      "home": {
-        "id": 4,
-        "name": "Borussia Dortmund",
-        "shortName": "ボルシア・ドルトムント",
-        "logo": "https://crests.football-data.org/4.png"
-      },
-      "away": {
-        "id": 2,
-        "name": "TSG 1899 Hoffenheim",
-        "shortName": "ホッフェンハイム",
-        "logo": "https://crests.football-data.org/2.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565946,
-      "date": "2027-01-30T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第19節",
-      "venue": "",
-      "home": {
-        "id": 5,
-        "name": "FC Bayern München",
-        "shortName": "バイエルン・ミュンヘン",
-        "logo": "https://crests.football-data.org/5.png"
-      },
-      "away": {
-        "id": 6,
-        "name": "FC Schalke 04",
-        "shortName": "FC Schalke 04",
-        "logo": "https://crests.football-data.org/6.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 560769,
-      "date": "2027-01-30T12:30:00Z",
-      "status": "TIMED",
-      "elapsed": null,
-      "competition": "Premier League",
-      "competitionJa": "プレミアリーグ",
-      "leagueId": 39,
-      "leagueCode": "PL",
-      "stage": "REGULAR_SEASON",
-      "round": "第23節",
-      "venue": "",
-      "home": {
-        "id": 64,
-        "name": "Liverpool FC",
-        "shortName": "リヴァプール",
-        "logo": "https://crests.football-data.org/64.png"
-      },
-      "away": {
-        "id": 62,
-        "name": "Everton FC",
-        "shortName": "エヴァートン",
-        "logo": "https://crests.football-data.org/62.png"
       },
       "goals": {
         "home": null,
@@ -54004,6 +53836,48 @@
         "name": "Nottingham Forest FC",
         "shortName": "ノッティンガム・フォレスト",
         "logo": "https://crests.football-data.org/351.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565946,
+      "date": "2027-01-30T17:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第19節",
+      "venue": "",
+      "home": {
+        "id": 5,
+        "name": "FC Bayern München",
+        "shortName": "バイエルン・ミュンヘン",
+        "logo": "https://crests.football-data.org/5.png"
+      },
+      "away": {
+        "id": 6,
+        "name": "FC Schalke 04",
+        "shortName": "FC Schalke 04",
+        "logo": "https://crests.football-data.org/6.png"
       },
       "goals": {
         "home": null,
@@ -55242,6 +55116,48 @@
       "events": []
     },
     {
+      "id": 565943,
+      "date": "2027-01-31T14:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第19節",
+      "venue": "",
+      "home": {
+        "id": 28,
+        "name": "1. FC Union Berlin",
+        "shortName": "ウニオン・ベルリン",
+        "logo": "https://crests.football-data.org/28.png"
+      },
+      "away": {
+        "id": 3,
+        "name": "Bayer 04 Leverkusen",
+        "shortName": "Bayer 04 Leverkusen",
+        "logo": "https://crests.football-data.org/3.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
       "id": 559562,
       "date": "2027-01-31T16:15:00Z",
       "status": "TIMED",
@@ -55306,6 +55222,90 @@
         "name": "Arsenal FC",
         "shortName": "アーセナル",
         "logo": "https://crests.football-data.org/57.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565945,
+      "date": "2027-01-31T16:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第19節",
+      "venue": "",
+      "home": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "ボルシア・ドルトムント",
+        "logo": "https://crests.football-data.org/4.png"
+      },
+      "away": {
+        "id": 2,
+        "name": "TSG 1899 Hoffenheim",
+        "shortName": "ホッフェンハイム",
+        "logo": "https://crests.football-data.org/2.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565942,
+      "date": "2027-01-31T18:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第19節",
+      "venue": "",
+      "home": {
+        "id": 1,
+        "name": "1. FC Köln",
+        "shortName": "1. FC Köln",
+        "logo": "https://crests.football-data.org/1.png"
+      },
+      "away": {
+        "id": 10,
+        "name": "VfB Stuttgart",
+        "shortName": "シュトゥットガルト",
+        "logo": "https://crests.football-data.org/10.png"
       },
       "goals": {
         "home": null,
@@ -55410,219 +55410,9 @@
       "events": []
     },
     {
-      "id": 565947,
-      "date": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 19,
-        "name": "Eintracht Frankfurt",
-        "shortName": "アイントラハト・フランクフルト",
-        "logo": "https://crests.football-data.org/19.png"
-      },
-      "away": {
-        "id": 15,
-        "name": "1. FSV Mainz 05",
-        "shortName": "1. FSV Mainz 05",
-        "logo": "https://crests.football-data.org/15.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565948,
-      "date": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 18,
-        "name": "Borussia Mönchengladbach",
-        "shortName": "ボルシアMG",
-        "logo": "https://crests.football-data.org/18.png"
-      },
-      "away": {
-        "id": 17,
-        "name": "SC Freiburg",
-        "shortName": "フライブルク",
-        "logo": "https://crests.football-data.org/17.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565949,
-      "date": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 6,
-        "name": "FC Schalke 04",
-        "shortName": "FC Schalke 04",
-        "logo": "https://crests.football-data.org/6.png"
-      },
-      "away": {
-        "id": 28,
-        "name": "1. FC Union Berlin",
-        "shortName": "ウニオン・ベルリン",
-        "logo": "https://crests.football-data.org/28.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565950,
-      "date": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 7,
-        "name": "Hamburger SV",
-        "shortName": "ハンブルガーSV",
-        "logo": "https://crests.football-data.org/7.png"
-      },
-      "away": {
-        "id": 721,
-        "name": "RB Leipzig",
-        "shortName": "RBライプツィヒ",
-        "logo": "https://crests.football-data.org/721.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565951,
-      "date": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 3,
-        "name": "Bayer 04 Leverkusen",
-        "shortName": "Bayer 04 Leverkusen",
-        "logo": "https://crests.football-data.org/3.png"
-      },
-      "away": {
-        "id": 16,
-        "name": "FC Augsburg",
-        "shortName": "アウクスブルク",
-        "logo": "https://crests.football-data.org/16.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
       "id": 565952,
-      "date": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED",
+      "date": "2027-02-05T19:30:00Z",
+      "status": "TIMED",
       "elapsed": null,
       "competition": "Bundesliga",
       "competitionJa": "ブンデスリーガ",
@@ -55642,132 +55432,6 @@
         "name": "1. FC Köln",
         "shortName": "1. FC Köln",
         "logo": "https://crests.football-data.org/1.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565953,
-      "date": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 10,
-        "name": "VfB Stuttgart",
-        "shortName": "シュトゥットガルト",
-        "logo": "https://crests.football-data.org/10.png"
-      },
-      "away": {
-        "id": 2,
-        "name": "TSG 1899 Hoffenheim",
-        "shortName": "ホッフェンハイム",
-        "logo": "https://crests.football-data.org/2.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565954,
-      "date": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 5,
-        "name": "FC Bayern München",
-        "shortName": "バイエルン・ミュンヘン",
-        "logo": "https://crests.football-data.org/5.png"
-      },
-      "away": {
-        "id": 719,
-        "name": "SV 07 Elversberg",
-        "shortName": "SV 07 Elversberg",
-        "logo": "https://crests.football-data.org/719.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565955,
-      "date": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 29,
-        "name": "SC Paderborn 07",
-        "shortName": "SC Paderborn 07",
-        "logo": "https://crests.football-data.org/29.png"
-      },
-      "away": {
-        "id": 4,
-        "name": "Borussia Dortmund",
-        "shortName": "ボルシア・ドルトムント",
-        "logo": "https://crests.football-data.org/4.png"
       },
       "goals": {
         "home": null,
@@ -56104,6 +55768,216 @@
         "name": "AS Monaco FC",
         "shortName": "モナコ",
         "logo": "https://crests.football-data.org/548.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565947,
+      "date": "2027-02-06T14:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 19,
+        "name": "Eintracht Frankfurt",
+        "shortName": "アイントラハト・フランクフルト",
+        "logo": "https://crests.football-data.org/19.png"
+      },
+      "away": {
+        "id": 15,
+        "name": "1. FSV Mainz 05",
+        "shortName": "1. FSV Mainz 05",
+        "logo": "https://crests.football-data.org/15.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565948,
+      "date": "2027-02-06T14:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 18,
+        "name": "Borussia Mönchengladbach",
+        "shortName": "ボルシアMG",
+        "logo": "https://crests.football-data.org/18.png"
+      },
+      "away": {
+        "id": 17,
+        "name": "SC Freiburg",
+        "shortName": "フライブルク",
+        "logo": "https://crests.football-data.org/17.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565949,
+      "date": "2027-02-06T14:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 6,
+        "name": "FC Schalke 04",
+        "shortName": "FC Schalke 04",
+        "logo": "https://crests.football-data.org/6.png"
+      },
+      "away": {
+        "id": 28,
+        "name": "1. FC Union Berlin",
+        "shortName": "ウニオン・ベルリン",
+        "logo": "https://crests.football-data.org/28.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565951,
+      "date": "2027-02-06T14:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 3,
+        "name": "Bayer 04 Leverkusen",
+        "shortName": "Bayer 04 Leverkusen",
+        "logo": "https://crests.football-data.org/3.png"
+      },
+      "away": {
+        "id": 16,
+        "name": "FC Augsburg",
+        "shortName": "アウクスブルク",
+        "logo": "https://crests.football-data.org/16.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565953,
+      "date": "2027-02-06T14:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 10,
+        "name": "VfB Stuttgart",
+        "shortName": "シュトゥットガルト",
+        "logo": "https://crests.football-data.org/10.png"
+      },
+      "away": {
+        "id": 2,
+        "name": "TSG 1899 Hoffenheim",
+        "shortName": "ホッフェンハイム",
+        "logo": "https://crests.football-data.org/2.png"
       },
       "goals": {
         "home": null,
@@ -56524,6 +56398,48 @@
         "name": "Brentford FC",
         "shortName": "ブレントフォード",
         "logo": "https://crests.football-data.org/402.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565950,
+      "date": "2027-02-06T17:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 7,
+        "name": "Hamburger SV",
+        "shortName": "ハンブルガーSV",
+        "logo": "https://crests.football-data.org/7.png"
+      },
+      "away": {
+        "id": 721,
+        "name": "RB Leipzig",
+        "shortName": "RBライプツィヒ",
+        "logo": "https://crests.football-data.org/721.png"
       },
       "goals": {
         "home": null,
@@ -57300,6 +57216,90 @@
       "events": []
     },
     {
+      "id": 565954,
+      "date": "2027-02-07T14:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 5,
+        "name": "FC Bayern München",
+        "shortName": "バイエルン・ミュンヘン",
+        "logo": "https://crests.football-data.org/5.png"
+      },
+      "away": {
+        "id": 719,
+        "name": "SV 07 Elversberg",
+        "shortName": "SV 07 Elversberg",
+        "logo": "https://crests.football-data.org/719.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565955,
+      "date": "2027-02-07T16:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 29,
+        "name": "SC Paderborn 07",
+        "shortName": "SC Paderborn 07",
+        "logo": "https://crests.football-data.org/29.png"
+      },
+      "away": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "ボルシア・ドルトムント",
+        "logo": "https://crests.football-data.org/4.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
       "id": 559549,
       "date": "2027-02-07T19:45:00Z",
       "status": "TIMED",
@@ -57762,135 +57762,9 @@
       "events": []
     },
     {
-      "id": 565956,
-      "date": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第21節",
-      "venue": "",
-      "home": {
-        "id": 1,
-        "name": "1. FC Köln",
-        "shortName": "1. FC Köln",
-        "logo": "https://crests.football-data.org/1.png"
-      },
-      "away": {
-        "id": 7,
-        "name": "Hamburger SV",
-        "shortName": "ハンブルガーSV",
-        "logo": "https://crests.football-data.org/7.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565957,
-      "date": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第21節",
-      "venue": "",
-      "home": {
-        "id": 15,
-        "name": "1. FSV Mainz 05",
-        "shortName": "1. FSV Mainz 05",
-        "logo": "https://crests.football-data.org/15.png"
-      },
-      "away": {
-        "id": 18,
-        "name": "Borussia Mönchengladbach",
-        "shortName": "ボルシアMG",
-        "logo": "https://crests.football-data.org/18.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565958,
-      "date": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第21節",
-      "venue": "",
-      "home": {
-        "id": 28,
-        "name": "1. FC Union Berlin",
-        "shortName": "ウニオン・ベルリン",
-        "logo": "https://crests.football-data.org/28.png"
-      },
-      "away": {
-        "id": 5,
-        "name": "FC Bayern München",
-        "shortName": "バイエルン・ミュンヘン",
-        "logo": "https://crests.football-data.org/5.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
       "id": 565959,
-      "date": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
+      "date": "2027-02-12T19:30:00Z",
+      "status": "TIMED",
       "elapsed": null,
       "competition": "Bundesliga",
       "competitionJa": "ブンデスリーガ",
@@ -57910,216 +57784,6 @@
         "name": "FC Schalke 04",
         "shortName": "FC Schalke 04",
         "logo": "https://crests.football-data.org/6.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565960,
-      "date": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第21節",
-      "venue": "",
-      "home": {
-        "id": 4,
-        "name": "Borussia Dortmund",
-        "shortName": "ボルシア・ドルトムント",
-        "logo": "https://crests.football-data.org/4.png"
-      },
-      "away": {
-        "id": 10,
-        "name": "VfB Stuttgart",
-        "shortName": "シュトゥットガルト",
-        "logo": "https://crests.football-data.org/10.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565961,
-      "date": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第21節",
-      "venue": "",
-      "home": {
-        "id": 2,
-        "name": "TSG 1899 Hoffenheim",
-        "shortName": "ホッフェンハイム",
-        "logo": "https://crests.football-data.org/2.png"
-      },
-      "away": {
-        "id": 29,
-        "name": "SC Paderborn 07",
-        "shortName": "SC Paderborn 07",
-        "logo": "https://crests.football-data.org/29.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565962,
-      "date": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第21節",
-      "venue": "",
-      "home": {
-        "id": 17,
-        "name": "SC Freiburg",
-        "shortName": "フライブルク",
-        "logo": "https://crests.football-data.org/17.png"
-      },
-      "away": {
-        "id": 19,
-        "name": "Eintracht Frankfurt",
-        "shortName": "アイントラハト・フランクフルト",
-        "logo": "https://crests.football-data.org/19.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565963,
-      "date": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第21節",
-      "venue": "",
-      "home": {
-        "id": 16,
-        "name": "FC Augsburg",
-        "shortName": "アウクスブルク",
-        "logo": "https://crests.football-data.org/16.png"
-      },
-      "away": {
-        "id": 12,
-        "name": "SV Werder Bremen",
-        "shortName": "SV Werder Bremen",
-        "logo": "https://crests.football-data.org/12.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565964,
-      "date": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第21節",
-      "venue": "",
-      "home": {
-        "id": 721,
-        "name": "RB Leipzig",
-        "shortName": "RBライプツィヒ",
-        "logo": "https://crests.football-data.org/721.png"
-      },
-      "away": {
-        "id": 3,
-        "name": "Bayer 04 Leverkusen",
-        "shortName": "Bayer 04 Leverkusen",
-        "logo": "https://crests.football-data.org/3.png"
       },
       "goals": {
         "home": null,
@@ -58498,6 +58162,258 @@
         "name": "Racing Club de Lens",
         "shortName": "Racing Club de Lens",
         "logo": "https://crests.football-data.org/546.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565957,
+      "date": "2027-02-13T14:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第21節",
+      "venue": "",
+      "home": {
+        "id": 15,
+        "name": "1. FSV Mainz 05",
+        "shortName": "1. FSV Mainz 05",
+        "logo": "https://crests.football-data.org/15.png"
+      },
+      "away": {
+        "id": 18,
+        "name": "Borussia Mönchengladbach",
+        "shortName": "ボルシアMG",
+        "logo": "https://crests.football-data.org/18.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565958,
+      "date": "2027-02-13T14:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第21節",
+      "venue": "",
+      "home": {
+        "id": 28,
+        "name": "1. FC Union Berlin",
+        "shortName": "ウニオン・ベルリン",
+        "logo": "https://crests.football-data.org/28.png"
+      },
+      "away": {
+        "id": 5,
+        "name": "FC Bayern München",
+        "shortName": "バイエルン・ミュンヘン",
+        "logo": "https://crests.football-data.org/5.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565960,
+      "date": "2027-02-13T14:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第21節",
+      "venue": "",
+      "home": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "ボルシア・ドルトムント",
+        "logo": "https://crests.football-data.org/4.png"
+      },
+      "away": {
+        "id": 10,
+        "name": "VfB Stuttgart",
+        "shortName": "シュトゥットガルト",
+        "logo": "https://crests.football-data.org/10.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565961,
+      "date": "2027-02-13T14:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第21節",
+      "venue": "",
+      "home": {
+        "id": 2,
+        "name": "TSG 1899 Hoffenheim",
+        "shortName": "ホッフェンハイム",
+        "logo": "https://crests.football-data.org/2.png"
+      },
+      "away": {
+        "id": 29,
+        "name": "SC Paderborn 07",
+        "shortName": "SC Paderborn 07",
+        "logo": "https://crests.football-data.org/29.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565964,
+      "date": "2027-02-13T14:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第21節",
+      "venue": "",
+      "home": {
+        "id": 721,
+        "name": "RB Leipzig",
+        "shortName": "RBライプツィヒ",
+        "logo": "https://crests.football-data.org/721.png"
+      },
+      "away": {
+        "id": 3,
+        "name": "Bayer 04 Leverkusen",
+        "shortName": "Bayer 04 Leverkusen",
+        "logo": "https://crests.football-data.org/3.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565956,
+      "date": "2027-02-13T17:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第21節",
+      "venue": "",
+      "home": {
+        "id": 1,
+        "name": "1. FC Köln",
+        "shortName": "1. FC Köln",
+        "logo": "https://crests.football-data.org/1.png"
+      },
+      "away": {
+        "id": 7,
+        "name": "Hamburger SV",
+        "shortName": "ハンブルガーSV",
+        "logo": "https://crests.football-data.org/7.png"
       },
       "goals": {
         "home": null,
@@ -59358,9 +59274,93 @@
       "events": []
     },
     {
+      "id": 565963,
+      "date": "2027-02-14T14:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第21節",
+      "venue": "",
+      "home": {
+        "id": 16,
+        "name": "FC Augsburg",
+        "shortName": "アウクスブルク",
+        "logo": "https://crests.football-data.org/16.png"
+      },
+      "away": {
+        "id": 12,
+        "name": "SV Werder Bremen",
+        "shortName": "SV Werder Bremen",
+        "logo": "https://crests.football-data.org/12.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565962,
+      "date": "2027-02-14T16:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第21節",
+      "venue": "",
+      "home": {
+        "id": 17,
+        "name": "SC Freiburg",
+        "shortName": "フライブルク",
+        "logo": "https://crests.football-data.org/17.png"
+      },
+      "away": {
+        "id": 19,
+        "name": "Eintracht Frankfurt",
+        "shortName": "アイントラハト・フランクフルト",
+        "logo": "https://crests.football-data.org/19.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
       "id": 565965,
-      "date": "2027-02-20T00:00:00Z",
-      "status": "SCHEDULED",
+      "date": "2027-02-19T19:30:00Z",
+      "status": "TIMED",
       "elapsed": null,
       "competition": "Bundesliga",
       "competitionJa": "ブンデスリーガ",
@@ -59380,342 +59380,6 @@
         "name": "SC Freiburg",
         "shortName": "フライブルク",
         "logo": "https://crests.football-data.org/17.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565966,
-      "date": "2027-02-20T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第22節",
-      "venue": "",
-      "home": {
-        "id": 10,
-        "name": "VfB Stuttgart",
-        "shortName": "シュトゥットガルト",
-        "logo": "https://crests.football-data.org/10.png"
-      },
-      "away": {
-        "id": 29,
-        "name": "SC Paderborn 07",
-        "shortName": "SC Paderborn 07",
-        "logo": "https://crests.football-data.org/29.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565967,
-      "date": "2027-02-20T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第22節",
-      "venue": "",
-      "home": {
-        "id": 18,
-        "name": "Borussia Mönchengladbach",
-        "shortName": "ボルシアMG",
-        "logo": "https://crests.football-data.org/18.png"
-      },
-      "away": {
-        "id": 1,
-        "name": "1. FC Köln",
-        "shortName": "1. FC Köln",
-        "logo": "https://crests.football-data.org/1.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565968,
-      "date": "2027-02-20T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第22節",
-      "venue": "",
-      "home": {
-        "id": 12,
-        "name": "SV Werder Bremen",
-        "shortName": "SV Werder Bremen",
-        "logo": "https://crests.football-data.org/12.png"
-      },
-      "away": {
-        "id": 4,
-        "name": "Borussia Dortmund",
-        "shortName": "ボルシア・ドルトムント",
-        "logo": "https://crests.football-data.org/4.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565969,
-      "date": "2027-02-20T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第22節",
-      "venue": "",
-      "home": {
-        "id": 7,
-        "name": "Hamburger SV",
-        "shortName": "ハンブルガーSV",
-        "logo": "https://crests.football-data.org/7.png"
-      },
-      "away": {
-        "id": 2,
-        "name": "TSG 1899 Hoffenheim",
-        "shortName": "ホッフェンハイム",
-        "logo": "https://crests.football-data.org/2.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565970,
-      "date": "2027-02-20T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第22節",
-      "venue": "",
-      "home": {
-        "id": 3,
-        "name": "Bayer 04 Leverkusen",
-        "shortName": "Bayer 04 Leverkusen",
-        "logo": "https://crests.football-data.org/3.png"
-      },
-      "away": {
-        "id": 15,
-        "name": "1. FSV Mainz 05",
-        "shortName": "1. FSV Mainz 05",
-        "logo": "https://crests.football-data.org/15.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565971,
-      "date": "2027-02-20T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第22節",
-      "venue": "",
-      "home": {
-        "id": 19,
-        "name": "Eintracht Frankfurt",
-        "shortName": "アイントラハト・フランクフルト",
-        "logo": "https://crests.football-data.org/19.png"
-      },
-      "away": {
-        "id": 721,
-        "name": "RB Leipzig",
-        "shortName": "RBライプツィヒ",
-        "logo": "https://crests.football-data.org/721.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565972,
-      "date": "2027-02-20T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第22節",
-      "venue": "",
-      "home": {
-        "id": 5,
-        "name": "FC Bayern München",
-        "shortName": "バイエルン・ミュンヘン",
-        "logo": "https://crests.football-data.org/5.png"
-      },
-      "away": {
-        "id": 16,
-        "name": "FC Augsburg",
-        "shortName": "アウクスブルク",
-        "logo": "https://crests.football-data.org/16.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 565973,
-      "date": "2027-02-20T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Bundesliga",
-      "competitionJa": "ブンデスリーガ",
-      "leagueId": 78,
-      "leagueCode": "BL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第22節",
-      "venue": "",
-      "home": {
-        "id": 719,
-        "name": "SV 07 Elversberg",
-        "shortName": "SV 07 Elversberg",
-        "logo": "https://crests.football-data.org/719.png"
-      },
-      "away": {
-        "id": 28,
-        "name": "1. FC Union Berlin",
-        "shortName": "ウニオン・ベルリン",
-        "logo": "https://crests.football-data.org/28.png"
       },
       "goals": {
         "home": null,
@@ -60094,6 +59758,174 @@
         "name": "ES Troyes AC",
         "shortName": "ES Troyes AC",
         "logo": "https://crests.football-data.org/531.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565966,
+      "date": "2027-02-20T14:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第22節",
+      "venue": "",
+      "home": {
+        "id": 10,
+        "name": "VfB Stuttgart",
+        "shortName": "シュトゥットガルト",
+        "logo": "https://crests.football-data.org/10.png"
+      },
+      "away": {
+        "id": 29,
+        "name": "SC Paderborn 07",
+        "shortName": "SC Paderborn 07",
+        "logo": "https://crests.football-data.org/29.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565968,
+      "date": "2027-02-20T14:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第22節",
+      "venue": "",
+      "home": {
+        "id": 12,
+        "name": "SV Werder Bremen",
+        "shortName": "SV Werder Bremen",
+        "logo": "https://crests.football-data.org/12.png"
+      },
+      "away": {
+        "id": 4,
+        "name": "Borussia Dortmund",
+        "shortName": "ボルシア・ドルトムント",
+        "logo": "https://crests.football-data.org/4.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565972,
+      "date": "2027-02-20T14:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第22節",
+      "venue": "",
+      "home": {
+        "id": 5,
+        "name": "FC Bayern München",
+        "shortName": "バイエルン・ミュンヘン",
+        "logo": "https://crests.football-data.org/5.png"
+      },
+      "away": {
+        "id": 16,
+        "name": "FC Augsburg",
+        "shortName": "アウクスブルク",
+        "logo": "https://crests.football-data.org/16.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565973,
+      "date": "2027-02-20T14:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第22節",
+      "venue": "",
+      "home": {
+        "id": 719,
+        "name": "SV 07 Elversberg",
+        "shortName": "SV 07 Elversberg",
+        "logo": "https://crests.football-data.org/719.png"
+      },
+      "away": {
+        "id": 28,
+        "name": "1. FC Union Berlin",
+        "shortName": "ウニオン・ベルリン",
+        "logo": "https://crests.football-data.org/28.png"
       },
       "goals": {
         "home": null,
@@ -60514,6 +60346,48 @@
         "name": "Aston Villa FC",
         "shortName": "アストン・ヴィラ",
         "logo": "https://crests.football-data.org/58.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565971,
+      "date": "2027-02-20T17:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第22節",
+      "venue": "",
+      "home": {
+        "id": 19,
+        "name": "Eintracht Frankfurt",
+        "shortName": "アイントラハト・フランクフルト",
+        "logo": "https://crests.football-data.org/19.png"
+      },
+      "away": {
+        "id": 721,
+        "name": "RB Leipzig",
+        "shortName": "RBライプツィヒ",
+        "logo": "https://crests.football-data.org/721.png"
       },
       "goals": {
         "home": null,
@@ -61354,6 +61228,132 @@
         "name": "SSC Napoli",
         "shortName": "ナポリ",
         "logo": "https://crests.football-data.org/113.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565967,
+      "date": "2027-02-21T14:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第22節",
+      "venue": "",
+      "home": {
+        "id": 18,
+        "name": "Borussia Mönchengladbach",
+        "shortName": "ボルシアMG",
+        "logo": "https://crests.football-data.org/18.png"
+      },
+      "away": {
+        "id": 1,
+        "name": "1. FC Köln",
+        "shortName": "1. FC Köln",
+        "logo": "https://crests.football-data.org/1.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565969,
+      "date": "2027-02-21T16:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第22節",
+      "venue": "",
+      "home": {
+        "id": 7,
+        "name": "Hamburger SV",
+        "shortName": "ハンブルガーSV",
+        "logo": "https://crests.football-data.org/7.png"
+      },
+      "away": {
+        "id": 2,
+        "name": "TSG 1899 Hoffenheim",
+        "shortName": "ホッフェンハイム",
+        "logo": "https://crests.football-data.org/2.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 565970,
+      "date": "2027-02-21T18:30:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Bundesliga",
+      "competitionJa": "ブンデスリーガ",
+      "leagueId": 78,
+      "leagueCode": "BL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第22節",
+      "venue": "",
+      "home": {
+        "id": 3,
+        "name": "Bayer 04 Leverkusen",
+        "shortName": "Bayer 04 Leverkusen",
+        "logo": "https://crests.football-data.org/3.png"
+      },
+      "away": {
+        "id": 15,
+        "name": "1. FSV Mainz 05",
+        "shortName": "1. FSV Mainz 05",
+        "logo": "https://crests.football-data.org/15.png"
       },
       "goals": {
         "home": null,
@@ -88454,7 +88454,7 @@
             "id": 535,
             "name": "Le Mans FC",
             "shortName": "Le Mans FC",
-            "logo": "https://crests.football-data.org/535.png"
+            "logo": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
           },
           "played": 14,
           "win": 3,
