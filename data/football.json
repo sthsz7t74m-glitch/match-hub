@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:36:00.048Z",
+  "updatedAt": "2026-12-18T23:57:25.117Z",
   "season": "2026",
   "dataSource": "football-data.org",
   "dataMode": "current-free-plan",
@@ -40082,7 +40082,7 @@
     {
       "id": 565894,
       "date": "2026-12-18T19:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Bundesliga",
       "competitionJa": "ブンデスリーガ",
@@ -40104,14 +40104,14 @@
         "logo": "https://crests.football-data.org/12.png"
       },
       "goals": {
-        "home": 1,
+        "home": 2,
         "away": 0
       },
       "score": {
         "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 1,
+          "home": 2,
           "away": 0
         },
         "halfTime": {
@@ -40124,7 +40124,7 @@
     {
       "id": 558486,
       "date": "2026-12-18T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Serie A",
       "competitionJa": "セリエA",
@@ -40146,19 +40146,19 @@
         "logo": "https://crests.football-data.org/108.png"
       },
       "goals": {
-        "home": 0,
-        "away": 2
+        "home": 1,
+        "away": 5
       },
       "score": {
         "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 0,
-          "away": 2
+          "home": 1,
+          "away": 5
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         }
       },
       "events": []
@@ -87560,9 +87560,9 @@
           "win": 11,
           "draw": 4,
           "lose": 1,
-          "goalsFor": 46,
-          "goalsAgainst": 24,
-          "goalsDiff": 22,
+          "goalsFor": 48,
+          "goalsAgainst": 25,
+          "goalsDiff": 23,
           "points": 37,
           "form": ""
         },
@@ -87794,9 +87794,9 @@
           "win": 4,
           "draw": 1,
           "lose": 11,
-          "goalsFor": 14,
-          "goalsAgainst": 31,
-          "goalsDiff": -17,
+          "goalsFor": 15,
+          "goalsAgainst": 33,
+          "goalsDiff": -18,
           "points": 13,
           "form": ""
         },
@@ -87929,9 +87929,9 @@
           "win": 8,
           "draw": 5,
           "lose": 1,
-          "goalsFor": 33,
+          "goalsFor": 34,
           "goalsAgainst": 13,
-          "goalsDiff": 20,
+          "goalsDiff": 21,
           "points": 29,
           "form": ""
         },
@@ -88020,8 +88020,8 @@
           "draw": 4,
           "lose": 5,
           "goalsFor": 25,
-          "goalsAgainst": 24,
-          "goalsDiff": 1,
+          "goalsAgainst": 25,
+          "goalsDiff": 0,
           "points": 19,
           "form": ""
         },
