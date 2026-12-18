@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:16:18.558Z",
+  "updatedAt": "2026-12-18T05:38:14.548Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
@@ -20,21 +20,6 @@
       "date": "2026-12-17T21:24:52.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Can Palmer salvage his season with Chelsea?",
-      "titleJa": "移籍情報：Can Palmer salvage his season with Chelsea?",
-      "from": "",
-      "to": "",
-      "summaryJa": "Can Palmer salvage his season with Chelsea?移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Can Palmer salvage his season with Chelsea?",
-      "summary": "Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty?",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T07:13:29.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sounds/play/m00361tt?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
       "player": "Football Daily",
@@ -50,6 +35,21 @@
       "date": "2026-12-17T16:37:00.000Z"
     },
     {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Can Palmer salvage his season with Chelsea?",
+      "titleJa": "移籍情報：Can Palmer salvage his season with Chelsea?",
+      "from": "",
+      "to": "",
+      "summaryJa": "Can Palmer salvage his season with Chelsea?移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Can Palmer salvage his season with Chelsea?",
+      "summary": "Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty?",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T07:13:29.000Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
       "player": "The Spurs player who returned four months after brain surgery",
@@ -63,36 +63,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-17T07:59:07.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cx7v2p2zj851o?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Clubs set to agree £220m Scottish Premiership TV rights deal",
-      "titleJa": "移籍情報：Clubs set to agree £220m Scottish Premiership TV rights deal",
-      "from": "",
-      "to": "",
-      "summaryJa": "Clubs set to agree £220m Scottish Premiership TV rights deal移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Clubs set to agree £220m Scottish Premiership TV rights deal",
-      "summary": "Clubs could agree to the proposed six-year agreement with Sky Sports and Premier Sports in the coming days.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/news/articles/cx7v2p2zj851o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T17:52:08.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
-      "status": "official",
-      "player": "Newcastle United announce plan to build new stadium",
-      "titleJa": "移籍情報：Newcastle United announce plan to build new stadium",
-      "from": "",
-      "to": "",
-      "summaryJa": "Newcastle United announce plan to build new stadium移る可能性について、正式発表段階の報道です。",
-      "originalTitle": "Newcastle United announce plan to build new stadium",
-      "summary": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T13:03:29.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c64gnvvz0j12o?at_medium=RSS&at_campaign=rss",
@@ -138,21 +108,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-05T13:44:24.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cr8688q9yxleo?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Tahirovic 'rejected Old Firm' to",
-      "titleJa": "Tahirovic 'rejected Old Firm' to、Genk - gossipへ加入",
-      "from": "",
-      "to": "Genk - gossip",
-      "summaryJa": "Tahirovic 'rejected Old Firm' toがGenk - gossipへ移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Tahirovic 'rejected Old Firm' to join Genk - gossip",
-      "summary": "Genk's Benjamin Tahirovic says he turned down Celtic and Rangers this summer, while the Ibrox club are linked with Lech Poznan's Terry Yegbe.",
-      "parsed": true,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr8688q9yxleo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T07:32:19.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cz7z09v9pp1o?at_medium=RSS&at_campaign=rss",
