@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:53:12.948Z",
+  "updatedAt": "2026-12-19T23:07:12.781Z",
   "season": "2026",
   "dataSource": "football-data.org",
   "dataMode": "current-free-plan",
@@ -40796,7 +40796,7 @@
     {
       "id": 558481,
       "date": "2026-12-19T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Serie A",
       "competitionJa": "セリエA",
@@ -40819,18 +40819,18 @@
       },
       "goals": {
         "home": 0,
-        "away": 0
+        "away": 3
       },
       "score": {
-        "winner": "DRAW",
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
           "home": 0,
-          "away": 0
+          "away": 3
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         }
       },
       "events": []
@@ -40838,7 +40838,7 @@
     {
       "id": 564793,
       "date": "2026-12-19T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Primera Division",
       "competitionJa": "ラ・リーガ",
@@ -40860,19 +40860,19 @@
         "logo": "https://crests.football-data.org/92.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 0
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         }
       },
       "events": []
@@ -87169,14 +87169,14 @@
             "shortName": "バルセロナ",
             "logo": "https://crests.football-data.org/81.png"
           },
-          "played": 17,
-          "win": 16,
+          "played": 18,
+          "win": 17,
           "draw": 0,
           "lose": 1,
-          "goalsFor": 68,
+          "goalsFor": 71,
           "goalsAgainst": 18,
-          "goalsDiff": 50,
-          "points": 48,
+          "goalsDiff": 53,
+          "points": 51,
           "form": ""
         },
         {
@@ -87277,13 +87277,13 @@
             "shortName": "レアル・ソシエダ",
             "logo": "https://crests.football-data.org/92.png"
           },
-          "played": 17,
+          "played": 18,
           "win": 8,
           "draw": 1,
-          "lose": 8,
+          "lose": 9,
           "goalsFor": 28,
-          "goalsAgainst": 34,
-          "goalsDiff": -6,
+          "goalsAgainst": 37,
+          "goalsDiff": -9,
           "points": 25,
           "form": ""
         },
@@ -87594,12 +87594,12 @@
           },
           "played": 16,
           "win": 10,
-          "draw": 4,
-          "lose": 2,
+          "draw": 3,
+          "lose": 3,
           "goalsFor": 41,
-          "goalsAgainst": 14,
-          "goalsDiff": 27,
-          "points": 34,
+          "goalsAgainst": 17,
+          "goalsDiff": 24,
+          "points": 33,
           "form": ""
         },
         {
@@ -87623,6 +87623,24 @@
         {
           "rank": 6,
           "team": {
+            "id": 109,
+            "name": "Juventus FC",
+            "shortName": "ユヴェントス",
+            "logo": "https://crests.football-data.org/109.png"
+          },
+          "played": 16,
+          "win": 8,
+          "draw": 3,
+          "lose": 5,
+          "goalsFor": 27,
+          "goalsAgainst": 17,
+          "goalsDiff": 10,
+          "points": 27,
+          "form": ""
+        },
+        {
+          "rank": 7,
+          "team": {
             "id": 470,
             "name": "Frosinone Calcio",
             "shortName": "Frosinone Calcio",
@@ -87636,24 +87654,6 @@
           "goalsAgainst": 32,
           "goalsDiff": 5,
           "points": 27,
-          "form": ""
-        },
-        {
-          "rank": 7,
-          "team": {
-            "id": 109,
-            "name": "Juventus FC",
-            "shortName": "ユヴェントス",
-            "logo": "https://crests.football-data.org/109.png"
-          },
-          "played": 16,
-          "win": 7,
-          "draw": 4,
-          "lose": 5,
-          "goalsFor": 24,
-          "goalsAgainst": 17,
-          "goalsDiff": 7,
-          "points": 25,
           "form": ""
         },
         {
