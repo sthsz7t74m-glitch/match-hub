@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-18T08:42:46.700Z",
+  "updatedAt": "2026-12-19T08:29:52.271Z",
   "source": "ESPN multi-competition annual adapter",
   "competitionCount": 15,
   "competitions": [
     {
-      "code": "fifa.worldq.uefa",
-      "name": "W杯欧州予選",
-      "count": 204
-    },
-    {
       "code": "fifa.worldq.conmebol",
       "name": "W杯南米予選",
       "count": 60
+    },
+    {
+      "code": "fifa.worldq.concacaf",
+      "name": "W杯北中米予選",
+      "count": 100
     },
     {
       "code": "fifa.world",
@@ -19,9 +19,9 @@
       "count": 104
     },
     {
-      "code": "fifa.worldq.concacaf",
-      "name": "W杯北中米予選",
-      "count": 100
+      "code": "fifa.worldq.uefa",
+      "name": "W杯欧州予選",
+      "count": 204
     },
     {
       "code": "fifa.worldq.ofc",
@@ -34,14 +34,14 @@
       "count": 51
     },
     {
-      "code": "fifa.worldq.caf",
-      "name": "W杯アフリカ予選",
-      "count": 219
-    },
-    {
       "code": "fifa.worldq.afc",
       "name": "W杯アジア予選",
       "count": 170
+    },
+    {
+      "code": "fifa.worldq.caf",
+      "name": "W杯アフリカ予選",
+      "count": 219
     },
     {
       "code": "afc.asian.cup",
@@ -82,22 +82,22 @@
   "skippedCompetitions": [
     {
       "code": "conmebol.copa_america",
-      "year": 2024,
-      "reason": "HTTP 400"
-    },
-    {
-      "code": "conmebol.copa_america",
       "year": 2025,
       "reason": "HTTP 400"
     },
     {
       "code": "conmebol.copa_america",
-      "year": 2026,
+      "year": 2024,
       "reason": "HTTP 400"
     },
     {
       "code": "conmebol.copa_america",
       "year": 2027,
+      "reason": "HTTP 400"
+    },
+    {
+      "code": "conmebol.copa_america",
+      "year": 2026,
       "reason": "HTTP 400"
     }
   ],
