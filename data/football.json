@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:07:12.781Z",
+  "updatedAt": "2026-12-20T01:59:43.318Z",
   "season": "2026",
   "dataSource": "football-data.org",
   "dataMode": "current-free-plan",
@@ -40250,7 +40250,7 @@
     {
       "id": 558480,
       "date": "2026-12-19T14:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "elapsed": null,
       "competition": "Serie A",
       "competitionJa": "セリエA",
@@ -40272,19 +40272,19 @@
         "logo": "https://crests.football-data.org/112.png"
       },
       "goals": {
-        "home": 4,
-        "away": 1
+        "home": null,
+        "away": null
       },
       "score": {
-        "winner": "HOME_TEAM",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 4,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 0,
-          "away": 1
+          "home": null,
+          "away": null
         }
       },
       "events": []
@@ -40628,7 +40628,7 @@
     {
       "id": 558479,
       "date": "2026-12-19T17:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "elapsed": null,
       "competition": "Serie A",
       "competitionJa": "セリエA",
@@ -40650,19 +40650,19 @@
         "logo": "https://crests.football-data.org/7397.png"
       },
       "goals": {
-        "home": 1,
-        "away": 1
+        "home": null,
+        "away": null
       },
       "score": {
-        "winner": "DRAW",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 1,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         }
       },
       "events": []
@@ -40796,7 +40796,7 @@
     {
       "id": 558481,
       "date": "2026-12-19T19:45:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "elapsed": null,
       "competition": "Serie A",
       "competitionJa": "セリエA",
@@ -40818,19 +40818,19 @@
         "logo": "https://crests.football-data.org/109.png"
       },
       "goals": {
-        "home": 0,
-        "away": 3
+        "home": null,
+        "away": null
       },
       "score": {
-        "winner": "AWAY_TEAM",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 0,
-          "away": 3
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 0,
-          "away": 2
+          "home": null,
+          "away": null
         }
       },
       "events": []
