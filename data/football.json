@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:17:12.812Z",
+  "updatedAt": "2026-12-20T14:41:39.694Z",
   "season": "2026",
   "dataSource": "football-data.org",
   "dataMode": "current-free-plan",
@@ -40292,7 +40292,7 @@
     {
       "id": 565895,
       "date": "2026-12-19T14:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Bundesliga",
       "competitionJa": "ブンデスリーガ",
@@ -40314,19 +40314,19 @@
         "logo": "https://crests.football-data.org/7.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "events": []
@@ -40334,7 +40334,7 @@
     {
       "id": 565896,
       "date": "2026-12-19T14:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Bundesliga",
       "competitionJa": "ブンデスリーガ",
@@ -40356,19 +40356,19 @@
         "logo": "https://crests.football-data.org/19.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 1
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       },
       "events": []
@@ -40376,7 +40376,7 @@
     {
       "id": 565899,
       "date": "2026-12-19T14:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Bundesliga",
       "competitionJa": "ブンデスリーガ",
@@ -40398,19 +40398,19 @@
         "logo": "https://crests.football-data.org/1.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         }
       },
       "events": []
@@ -40418,7 +40418,7 @@
     {
       "id": 565901,
       "date": "2026-12-19T14:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Bundesliga",
       "competitionJa": "ブンデスリーガ",
@@ -40440,19 +40440,19 @@
         "logo": "https://crests.football-data.org/29.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 2
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       },
       "events": []
@@ -40754,7 +40754,7 @@
     {
       "id": 565898,
       "date": "2026-12-19T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Bundesliga",
       "competitionJa": "ブンデスリーガ",
@@ -40776,19 +40776,19 @@
         "logo": "https://crests.football-data.org/4.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       },
       "events": []
@@ -40880,7 +40880,7 @@
     {
       "id": 558484,
       "date": "2026-12-20T11:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Serie A",
       "competitionJa": "セリエA",
@@ -40902,19 +40902,19 @@
         "logo": "https://crests.football-data.org/103.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 3
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 3
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       },
       "events": []
@@ -40922,7 +40922,7 @@
     {
       "id": 564795,
       "date": "2026-12-20T13:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "elapsed": null,
       "competition": "Primera Division",
       "competitionJa": "ラ・リーガ",
@@ -40944,19 +40944,19 @@
         "logo": "https://crests.football-data.org/84.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 1
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         }
       },
       "events": []
@@ -40964,7 +40964,7 @@
     {
       "id": 560693,
       "date": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "elapsed": null,
       "competition": "Premier League",
       "competitionJa": "プレミアリーグ",
@@ -40986,15 +40986,15 @@
         "logo": "https://crests.football-data.org/349.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -41006,7 +41006,7 @@
     {
       "id": 560694,
       "date": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "elapsed": null,
       "competition": "Premier League",
       "competitionJa": "プレミアリーグ",
@@ -41028,15 +41028,15 @@
         "logo": "https://crests.football-data.org/62.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -41048,7 +41048,7 @@
     {
       "id": 560697,
       "date": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "elapsed": null,
       "competition": "Premier League",
       "competitionJa": "プレミアリーグ",
@@ -41070,15 +41070,15 @@
         "logo": "https://crests.football-data.org/354.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -41090,7 +41090,7 @@
     {
       "id": 558487,
       "date": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "elapsed": null,
       "competition": "Serie A",
       "competitionJa": "セリエA",
@@ -41112,15 +41112,15 @@
         "logo": "https://crests.football-data.org/104.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -41132,7 +41132,7 @@
     {
       "id": 558488,
       "date": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "elapsed": null,
       "competition": "Serie A",
       "competitionJa": "セリエA",
@@ -41154,15 +41154,15 @@
         "logo": "https://crests.football-data.org/5911.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -41174,7 +41174,7 @@
     {
       "id": 565897,
       "date": "2026-12-20T14:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "elapsed": null,
       "competition": "Bundesliga",
       "competitionJa": "ブンデスリーガ",
@@ -41196,15 +41196,15 @@
         "logo": "https://crests.football-data.org/10.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -86854,14 +86854,14 @@
             "shortName": "ブライトン",
             "logo": "https://crests.football-data.org/397.png"
           },
-          "played": 15,
+          "played": 16,
           "win": 8,
-          "draw": 3,
+          "draw": 4,
           "lose": 4,
           "goalsFor": 28,
           "goalsAgainst": 11,
           "goalsDiff": 17,
-          "points": 27,
+          "points": 28,
           "form": ""
         },
         {
@@ -87016,18 +87016,36 @@
             "shortName": "エヴァートン",
             "logo": "https://crests.football-data.org/62.png"
           },
-          "played": 15,
+          "played": 16,
           "win": 4,
-          "draw": 6,
+          "draw": 7,
           "lose": 5,
           "goalsFor": 17,
           "goalsAgainst": 21,
           "goalsDiff": -4,
-          "points": 18,
+          "points": 19,
           "form": ""
         },
         {
           "rank": 14,
+          "team": {
+            "id": 351,
+            "name": "Nottingham Forest FC",
+            "shortName": "ノッティンガム・フォレスト",
+            "logo": "https://crests.football-data.org/351.png"
+          },
+          "played": 16,
+          "win": 3,
+          "draw": 7,
+          "lose": 6,
+          "goalsFor": 15,
+          "goalsAgainst": 20,
+          "goalsDiff": -5,
+          "points": 16,
+          "form": ""
+        },
+        {
+          "rank": 15,
           "team": {
             "id": 1076,
             "name": "Coventry City FC",
@@ -87045,25 +87063,25 @@
           "form": ""
         },
         {
-          "rank": 15,
+          "rank": 16,
           "team": {
-            "id": 351,
-            "name": "Nottingham Forest FC",
-            "shortName": "ノッティンガム・フォレスト",
-            "logo": "https://crests.football-data.org/351.png"
+            "id": 354,
+            "name": "Crystal Palace FC",
+            "shortName": "クリスタル・パレス",
+            "logo": "https://crests.football-data.org/354.png"
           },
-          "played": 15,
-          "win": 3,
-          "draw": 6,
-          "lose": 6,
-          "goalsFor": 15,
-          "goalsAgainst": 20,
-          "goalsDiff": -5,
-          "points": 15,
+          "played": 16,
+          "win": 4,
+          "draw": 2,
+          "lose": 10,
+          "goalsFor": 21,
+          "goalsAgainst": 36,
+          "goalsDiff": -15,
+          "points": 14,
           "form": ""
         },
         {
-          "rank": 16,
+          "rank": 17,
           "team": {
             "id": 63,
             "name": "Fulham FC",
@@ -87081,43 +87099,43 @@
           "form": ""
         },
         {
-          "rank": 17,
+          "rank": 18,
           "team": {
             "id": 71,
             "name": "Sunderland AFC",
             "shortName": "サンダーランド",
             "logo": "https://crests.football-data.org/71.png"
           },
-          "played": 15,
+          "played": 16,
           "win": 3,
           "draw": 4,
-          "lose": 8,
+          "lose": 9,
           "goalsFor": 12,
-          "goalsAgainst": 23,
-          "goalsDiff": -11,
+          "goalsAgainst": 24,
+          "goalsDiff": -12,
           "points": 13,
           "form": ""
         },
         {
-          "rank": 18,
+          "rank": 19,
           "team": {
             "id": 349,
             "name": "Ipswich Town FC",
             "shortName": "Ipswich Town FC",
             "logo": "https://crests.football-data.org/349.png"
           },
-          "played": 15,
+          "played": 16,
           "win": 3,
-          "draw": 3,
+          "draw": 4,
           "lose": 9,
           "goalsFor": 18,
           "goalsAgainst": 31,
           "goalsDiff": -13,
-          "points": 12,
+          "points": 13,
           "form": ""
         },
         {
-          "rank": 19,
+          "rank": 20,
           "team": {
             "id": 66,
             "name": "Manchester United FC",
@@ -87131,24 +87149,6 @@
           "goalsFor": 19,
           "goalsAgainst": 32,
           "goalsDiff": -13,
-          "points": 11,
-          "form": ""
-        },
-        {
-          "rank": 20,
-          "team": {
-            "id": 354,
-            "name": "Crystal Palace FC",
-            "shortName": "クリスタル・パレス",
-            "logo": "https://crests.football-data.org/354.png"
-          },
-          "played": 15,
-          "win": 3,
-          "draw": 2,
-          "lose": 10,
-          "goalsFor": 20,
-          "goalsAgainst": 36,
-          "goalsDiff": -16,
           "points": 11,
           "form": ""
         }
@@ -87344,6 +87344,24 @@
         {
           "rank": 11,
           "team": {
+            "id": 87,
+            "name": "Rayo Vallecano de Madrid",
+            "shortName": "ラージョ・バジェカーノ",
+            "logo": "https://crests.football-data.org/87.png"
+          },
+          "played": 17,
+          "win": 6,
+          "draw": 3,
+          "lose": 8,
+          "goalsFor": 21,
+          "goalsAgainst": 31,
+          "goalsDiff": -10,
+          "points": 21,
+          "form": ""
+        },
+        {
+          "rank": 12,
+          "team": {
             "id": 5335,
             "name": "Real Racing Club de Santander",
             "shortName": "Real Racing Club de Santander",
@@ -87360,7 +87378,7 @@
           "form": ""
         },
         {
-          "rank": 12,
+          "rank": 13,
           "team": {
             "id": 560,
             "name": "RC Deportivo La Coruña",
@@ -87378,7 +87396,7 @@
           "form": ""
         },
         {
-          "rank": 13,
+          "rank": 14,
           "team": {
             "id": 79,
             "name": "CA Osasuna",
@@ -87393,24 +87411,6 @@
           "goalsAgainst": 32,
           "goalsDiff": -15,
           "points": 19,
-          "form": ""
-        },
-        {
-          "rank": 14,
-          "team": {
-            "id": 87,
-            "name": "Rayo Vallecano de Madrid",
-            "shortName": "ラージョ・バジェカーノ",
-            "logo": "https://crests.football-data.org/87.png"
-          },
-          "played": 16,
-          "win": 5,
-          "draw": 3,
-          "lose": 8,
-          "goalsFor": 18,
-          "goalsAgainst": 30,
-          "goalsDiff": -12,
-          "points": 18,
           "form": ""
         },
         {
@@ -87511,13 +87511,13 @@
             "shortName": "Málaga CF",
             "logo": "https://crests.football-data.org/84.png"
           },
-          "played": 16,
+          "played": 17,
           "win": 0,
           "draw": 5,
-          "lose": 11,
-          "goalsFor": 13,
-          "goalsAgainst": 40,
-          "goalsDiff": -27,
+          "lose": 12,
+          "goalsFor": 14,
+          "goalsAgainst": 43,
+          "goalsDiff": -29,
           "points": 5,
           "form": ""
         }
@@ -87664,14 +87664,14 @@
             "shortName": "ボローニャ",
             "logo": "https://crests.football-data.org/103.png"
           },
-          "played": 15,
-          "win": 6,
+          "played": 16,
+          "win": 7,
           "draw": 4,
           "lose": 5,
-          "goalsFor": 19,
-          "goalsAgainst": 17,
-          "goalsDiff": 2,
-          "points": 22,
+          "goalsFor": 22,
+          "goalsAgainst": 18,
+          "goalsDiff": 4,
+          "points": 25,
           "form": ""
         },
         {
@@ -87713,6 +87713,60 @@
         {
           "rank": 11,
           "team": {
+            "id": 104,
+            "name": "Cagliari Calcio",
+            "shortName": "カリアリ",
+            "logo": "https://crests.football-data.org/104.png"
+          },
+          "played": 16,
+          "win": 5,
+          "draw": 3,
+          "lose": 8,
+          "goalsFor": 11,
+          "goalsAgainst": 21,
+          "goalsDiff": -10,
+          "points": 18,
+          "form": ""
+        },
+        {
+          "rank": 12,
+          "team": {
+            "id": 586,
+            "name": "Torino FC",
+            "shortName": "トリノ",
+            "logo": "https://crests.football-data.org/586.png"
+          },
+          "played": 16,
+          "win": 4,
+          "draw": 5,
+          "lose": 7,
+          "goalsFor": 21,
+          "goalsAgainst": 25,
+          "goalsDiff": -4,
+          "points": 17,
+          "form": ""
+        },
+        {
+          "rank": 13,
+          "team": {
+            "id": 5911,
+            "name": "AC Monza",
+            "shortName": "AC Monza",
+            "logo": "https://crests.football-data.org/5911.png"
+          },
+          "played": 16,
+          "win": 5,
+          "draw": 2,
+          "lose": 9,
+          "goalsFor": 25,
+          "goalsAgainst": 31,
+          "goalsDiff": -6,
+          "points": 17,
+          "form": ""
+        },
+        {
+          "rank": 14,
+          "team": {
             "id": 107,
             "name": "Genoa CFC",
             "shortName": "ジェノア",
@@ -87726,60 +87780,6 @@
           "goalsAgainst": 25,
           "goalsDiff": -10,
           "points": 17,
-          "form": ""
-        },
-        {
-          "rank": 12,
-          "team": {
-            "id": 104,
-            "name": "Cagliari Calcio",
-            "shortName": "カリアリ",
-            "logo": "https://crests.football-data.org/104.png"
-          },
-          "played": 15,
-          "win": 5,
-          "draw": 2,
-          "lose": 8,
-          "goalsFor": 11,
-          "goalsAgainst": 21,
-          "goalsDiff": -10,
-          "points": 17,
-          "form": ""
-        },
-        {
-          "rank": 13,
-          "team": {
-            "id": 586,
-            "name": "Torino FC",
-            "shortName": "トリノ",
-            "logo": "https://crests.football-data.org/586.png"
-          },
-          "played": 15,
-          "win": 4,
-          "draw": 4,
-          "lose": 7,
-          "goalsFor": 21,
-          "goalsAgainst": 25,
-          "goalsDiff": -4,
-          "points": 16,
-          "form": ""
-        },
-        {
-          "rank": 14,
-          "team": {
-            "id": 5911,
-            "name": "AC Monza",
-            "shortName": "AC Monza",
-            "logo": "https://crests.football-data.org/5911.png"
-          },
-          "played": 15,
-          "win": 5,
-          "draw": 1,
-          "lose": 9,
-          "goalsFor": 24,
-          "goalsAgainst": 30,
-          "goalsDiff": -6,
-          "points": 16,
           "form": ""
         },
         {
@@ -87826,13 +87826,13 @@
             "shortName": "フィオレンティーナ",
             "logo": "https://crests.football-data.org/99.png"
           },
-          "played": 15,
+          "played": 16,
           "win": 3,
           "draw": 3,
-          "lose": 9,
-          "goalsFor": 20,
-          "goalsAgainst": 31,
-          "goalsDiff": -11,
+          "lose": 10,
+          "goalsFor": 21,
+          "goalsAgainst": 34,
+          "goalsDiff": -13,
           "points": 12,
           "form": ""
         },
@@ -87844,14 +87844,14 @@
             "shortName": "Venezia FC",
             "logo": "https://crests.football-data.org/454.png"
           },
-          "played": 15,
+          "played": 16,
           "win": 3,
-          "draw": 2,
+          "draw": 3,
           "lose": 10,
-          "goalsFor": 10,
-          "goalsAgainst": 26,
+          "goalsFor": 11,
+          "goalsAgainst": 27,
           "goalsDiff": -16,
-          "points": 11,
+          "points": 12,
           "form": ""
         },
         {
@@ -87961,14 +87961,14 @@
             "shortName": "フライブルク",
             "logo": "https://crests.football-data.org/17.png"
           },
-          "played": 13,
+          "played": 14,
           "win": 8,
-          "draw": 3,
+          "draw": 4,
           "lose": 2,
           "goalsFor": 28,
           "goalsAgainst": 14,
           "goalsDiff": 14,
-          "points": 27,
+          "points": 28,
           "form": ""
         },
         {
@@ -88064,6 +88064,24 @@
         {
           "rank": 10,
           "team": {
+            "id": 10,
+            "name": "VfB Stuttgart",
+            "shortName": "シュトゥットガルト",
+            "logo": "https://crests.football-data.org/10.png"
+          },
+          "played": 14,
+          "win": 5,
+          "draw": 3,
+          "lose": 6,
+          "goalsFor": 21,
+          "goalsAgainst": 23,
+          "goalsDiff": -2,
+          "points": 18,
+          "form": ""
+        },
+        {
+          "rank": 11,
+          "team": {
             "id": 1,
             "name": "1. FC Köln",
             "shortName": "1. FC Köln",
@@ -88076,24 +88094,6 @@
           "goalsFor": 22,
           "goalsAgainst": 20,
           "goalsDiff": 2,
-          "points": 17,
-          "form": ""
-        },
-        {
-          "rank": 11,
-          "team": {
-            "id": 10,
-            "name": "VfB Stuttgart",
-            "shortName": "シュトゥットガルト",
-            "logo": "https://crests.football-data.org/10.png"
-          },
-          "played": 13,
-          "win": 5,
-          "draw": 2,
-          "lose": 6,
-          "goalsFor": 21,
-          "goalsAgainst": 23,
-          "goalsDiff": -2,
           "points": 17,
           "form": ""
         },
