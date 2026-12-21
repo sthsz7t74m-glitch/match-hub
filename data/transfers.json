@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:25:00.550Z",
+  "updatedAt": "2026-12-21T00:30:57.295Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
@@ -20,6 +20,21 @@
       "date": "2026-12-20T18:53:52.000Z"
     },
     {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+      "titleJa": "移籍情報：Arsenal eye winger Nusa as Arteta bids to boost attack",
+      "from": "",
+      "to": "",
+      "summaryJa": "Arsenal eye winger Nusa as Arteta bids to boost attack移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+      "summary": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T21:30:14.000Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
       "player": "Top at Christmas - are McInnes' Rangers finally the real deal?",
@@ -35,6 +50,36 @@
       "date": "2026-12-20T18:43:07.000Z"
     },
     {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Bayern confident of Ngumoha deal - Monday's gossip",
+      "titleJa": "移籍情報：Bayern confident of Ngumoha deal - Monday's gossip",
+      "from": "",
+      "to": "",
+      "summaryJa": "Bayern confident of Ngumoha deal - Monday's gossip移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Bayern confident of Ngumoha deal - Monday's gossip",
+      "summary": "Bayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T22:48:41.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/cqn7088ev33eo?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Forest withstand nervy finish to earn win over Everton",
+      "titleJa": "移籍情報：Forest withstand nervy finish to earn win over Everton",
+      "from": "",
+      "to": "",
+      "summaryJa": "Forest withstand nervy finish to earn win over Everton移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Forest withstand nervy finish to earn win over Everton",
+      "summary": "Liam Delap gets on the scoresheet as Nottingham Forest hang on to claim a deserved 2-1 win over Everton at the City Ground to move five points clear of the Premier League relegation zone.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqn7088ev33eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T20:30:09.000Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
       "player": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
@@ -48,21 +93,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-19T20:17:15.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-      "titleJa": "移籍情報：Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-      "from": "",
-      "to": "",
-      "summaryJa": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-      "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-19T20:00:18.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
@@ -95,19 +125,19 @@
       "date": "2026-12-20T14:34:02.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
-      "player": "Man Utd's January signings need 'mentality for a relegation battle'",
-      "titleJa": "移籍情報：Man Utd's January signings need 'mentality for a relegation battle'",
+      "player": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+      "titleJa": "移籍情報：'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
       "from": "",
       "to": "",
-      "summaryJa": "Man Utd's January signings need 'mentality for a relegation battle'移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Man Utd's January signings need 'mentality for a relegation battle'",
-      "summary": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+      "summaryJa": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+      "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was looking to go to ground in anticipation of the contact from the Arsenal centre half.",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-20T06:37:35.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-21T00:00:44.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/videos/c5kgg2nlpw38o?at_medium=RSS&at_campaign=rss",
@@ -123,6 +153,21 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/videos/c5kgg2nlpw38o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-20T17:38:33.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/cm0rrw1znypwo?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "'It became a basketball game' - Arteta dissatisfied despite Arsenal win",
+      "titleJa": "移籍情報：'It became a basketball game' - Arteta dissatisfied despite Arsenal win",
+      "from": "",
+      "to": "",
+      "summaryJa": "'It became a basketball game' - Arteta dissatisfied despite Arsenal win移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "'It became a basketball game' - Arteta dissatisfied despite Arsenal win",
+      "summary": "Arsenal manager Mikel Arteta feels his side were \"too open\" and \"missed huge chances\" in their 3-2 win over Manchester United, which restores Arsenal's six-point lead at the top of the Premier League.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm0rrw1znypwo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T20:49:44.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
