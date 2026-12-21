@@ -1,18 +1,8 @@
 {
-  "updatedAt": "2026-12-20T08:42:51.498Z",
+  "updatedAt": "2026-12-21T09:35:32.355Z",
   "source": "ESPN multi-competition annual adapter",
   "competitionCount": 15,
   "competitions": [
-    {
-      "code": "fifa.worldq.conmebol",
-      "name": "W杯南米予選",
-      "count": 60
-    },
-    {
-      "code": "fifa.worldq.concacaf",
-      "name": "W杯北中米予選",
-      "count": 100
-    },
     {
       "code": "fifa.world",
       "name": "FIFAワールドカップ",
@@ -24,19 +14,14 @@
       "count": 204
     },
     {
-      "code": "uefa.euro",
-      "name": "UEFA欧州選手権",
-      "count": 51
+      "code": "fifa.worldq.concacaf",
+      "name": "W杯北中米予選",
+      "count": 100
     },
     {
-      "code": "fifa.worldq.ofc",
-      "name": "W杯オセアニア予選",
-      "count": 18
-    },
-    {
-      "code": "fifa.worldq.caf",
-      "name": "W杯アフリカ予選",
-      "count": 219
+      "code": "fifa.worldq.conmebol",
+      "name": "W杯南米予選",
+      "count": 60
     },
     {
       "code": "fifa.worldq.afc",
@@ -44,14 +29,19 @@
       "count": 170
     },
     {
-      "code": "concacaf.gold",
-      "name": "CONCACAFゴールドカップ",
-      "count": 31
+      "code": "fifa.worldq.ofc",
+      "name": "W杯オセアニア予選",
+      "count": 18
     },
     {
-      "code": "uefa.nations",
-      "name": "UEFAネーションズリーグ",
-      "count": 370
+      "code": "uefa.euro",
+      "name": "UEFA欧州選手権",
+      "count": 51
+    },
+    {
+      "code": "fifa.worldq.caf",
+      "name": "W杯アフリカ予選",
+      "count": 219
     },
     {
       "code": "afc.asian.cup",
@@ -59,9 +49,24 @@
       "count": 91
     },
     {
+      "code": "uefa.nations",
+      "name": "UEFAネーションズリーグ",
+      "count": 370
+    },
+    {
+      "code": "concacaf.gold",
+      "name": "CONCACAFゴールドカップ",
+      "count": 31
+    },
+    {
       "code": "conmebol.america",
       "name": "コパ・アメリカ",
       "count": 32
+    },
+    {
+      "code": "caf.nations",
+      "name": "アフリカネーションズカップ",
+      "count": 104
     },
     {
       "code": "fifa.olympics",
@@ -71,18 +76,13 @@
     {
       "code": "fifa.friendly",
       "name": "国際親善試合",
-      "count": 1010
-    },
-    {
-      "code": "caf.nations",
-      "name": "アフリカネーションズカップ",
-      "count": 104
+      "count": 1011
     }
   ],
   "skippedCompetitions": [
     {
       "code": "conmebol.copa_america",
-      "year": 2026,
+      "year": 2024,
       "reason": "HTTP 400"
     },
     {
@@ -92,12 +92,12 @@
     },
     {
       "code": "conmebol.copa_america",
-      "year": 2024,
+      "year": 2027,
       "reason": "HTTP 400"
     },
     {
       "code": "conmebol.copa_america",
-      "year": 2027,
+      "year": 2026,
       "reason": "HTTP 400"
     }
   ],
@@ -51800,6 +51800,26 @@
       "homeScore": 0,
       "awayScore": 0,
       "venue": "King Abdullah Sports City",
+      "source": "ESPN",
+      "decision": null,
+      "decisionLabel": "",
+      "penalties": null
+    },
+    {
+      "id": "fifa.friendly-401948549",
+      "kickoff": "2027-01-29T02:00Z",
+      "status": "scheduled",
+      "competition": "国際親善試合",
+      "competitionCode": "fifa.friendly",
+      "stage": "2027-international-friendly",
+      "round": "",
+      "home": "mexico",
+      "away": "uruguay",
+      "homeName": "Mexico",
+      "awayName": "Uruguay",
+      "homeScore": 0,
+      "awayScore": 0,
+      "venue": "Estadio Corregidora",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
