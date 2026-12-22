@@ -1,9 +1,54 @@
 {
-  "updatedAt": "2026-12-22T10:30:11.197Z",
+  "updatedAt": "2026-12-22T19:28:08.921Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "status": "agreed",
+      "player": "Six members of Maradona's medical team guilty of contributing to his death",
+      "titleJa": "移籍情報：Six members of Maradona's medical team guilty of contributing to his death",
+      "from": "",
+      "to": "",
+      "summaryJa": "Six members of Maradona's medical team guilty of contributing to his death移る可能性について、合意段階の報道です。",
+      "originalTitle": "Six members of Maradona's medical team guilty of contributing to his death",
+      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-22T17:58:06.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Kerr to rejoin Chelsea - just six months after leaving",
+      "titleJa": "移籍情報：Kerr to rejoin Chelsea - just six months after leaving",
+      "from": "",
+      "to": "",
+      "summaryJa": "Kerr to rejoin Chelsea - just six months after leaving移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Kerr to rejoin Chelsea - just six months after leaving",
+      "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-22T16:30:02.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Ruiz leaves Brighton after only four months",
+      "titleJa": "移籍情報：Ruiz leaves Brighton after only four months",
+      "from": "",
+      "to": "",
+      "summaryJa": "Ruiz leaves Brighton after only four months移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Ruiz leaves Brighton after only four months",
+      "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-22T18:54:36.000Z"
+    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
@@ -13,11 +58,26 @@
       "to": "",
       "summaryJa": "Man Utd target Watkins has 'no interest' in Premier League return移る可能性について、関心・噂段階の報道です。",
       "originalTitle": "Man Utd target Watkins has 'no interest' in Premier League return",
-      "summary": "Former Aston Villa striker Ollie Watkins says he has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
+      "summary": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
       "parsed": false,
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-22T10:12:36.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Richarlison agrees to",
+      "titleJa": "Richarlison agrees to、Trabzonsporへ加入（トッテナムから）",
+      "from": "トッテナム",
+      "to": "Trabzonspor",
+      "summaryJa": "Richarlison agrees toがトッテナムからTrabzonsporへ移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Richarlison agrees to join Trabzonspor from Tottenham",
+      "summary": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
+      "parsed": true,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-22T13:27:14.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss",
@@ -33,6 +93,21 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-22T09:37:14.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Scotland forward Davidson to",
+      "titleJa": "Scotland forward Davidson to、トッテナムへ加入",
+      "from": "",
+      "to": "トッテナム",
+      "summaryJa": "Scotland forward Davidson toがトッテナムへ移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Scotland forward Davidson to join Tottenham",
+      "summary": "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January.",
+      "parsed": true,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-22T14:43:21.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss",
@@ -65,36 +140,6 @@
       "date": "2026-12-22T08:34:53.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/videos/cqn7088ev33eo?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Forest withstand nervy finish to earn win over Everton",
-      "titleJa": "移籍情報：Forest withstand nervy finish to earn win over Everton",
-      "from": "",
-      "to": "",
-      "summaryJa": "Forest withstand nervy finish to earn win over Everton移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Forest withstand nervy finish to earn win over Everton",
-      "summary": "Liam Delap gets on the scoresheet as Nottingham Forest hang on to claim a deserved 2-1 win over Everton at the City Ground to move five points clear of the Premier League relegation zone.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqn7088ev33eo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-20T20:30:09.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-      "titleJa": "移籍情報：Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-      "from": "",
-      "to": "",
-      "summaryJa": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-      "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-19T20:17:15.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
       "player": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
@@ -125,21 +170,6 @@
       "date": "2026-12-21T19:03:41.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Tottenham agree to sell Richarlison to Trabzonspor",
-      "titleJa": "移籍情報：Tottenham agree to sell Richarlison to Trabzonspor",
-      "from": "",
-      "to": "",
-      "summaryJa": "Tottenham agree to sell Richarlison to Trabzonspor移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Tottenham agree to sell Richarlison to Trabzonspor",
-      "summary": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-21T10:44:59.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
       "player": "Man Utd bottom of the table at Christmas - what does history tell us?",
@@ -155,21 +185,6 @@
       "date": "2026-12-20T18:53:52.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "I block critics on social media - Kerkez",
-      "titleJa": "移籍情報：I block critics on social media - Kerkez",
-      "from": "",
-      "to": "",
-      "summaryJa": "I block critics on social media - Kerkez移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "I block critics on social media - Kerkez",
-      "summary": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-21T12:01:07.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/articles/c6wyyjvw18lyo?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
       "player": "Swansea agree fee for winger Ronald's Mexico move",
@@ -183,36 +198,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6wyyjvw18lyo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-21T18:02:51.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "'Disappointing and embarrassing' - what now for Bristol City?",
-      "titleJa": "移籍情報：'Disappointing and embarrassing' - what now for Bristol City?",
-      "from": "",
-      "to": "",
-      "summaryJa": "'Disappointing and embarrassing' - what now for Bristol City?移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "'Disappointing and embarrassing' - what now for Bristol City?",
-      "summary": "Defeat to Cardiff City has sent managerless Bristol City into the Championship bottom three for the first time since March 2017 with uncertainty on the pitch and in the dugout plus significant disquiet in the stands.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-20T14:34:02.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/iplayer/episode/m0035lxg?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Football Daily",
-      "titleJa": "移籍情報：Football Daily",
-      "from": "",
-      "to": "",
-      "summaryJa": "Football Daily移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Football Daily",
-      "summary": "But did this game show why they won’t be there for long? Nedum Onuoha joins Rick & Lloyd.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0035lxg?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-21T00:00:00.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/videos/cqlyyn8k2v4go?at_medium=RSS&at_campaign=rss",
@@ -258,21 +243,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-05T13:44:24.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Top at Christmas - are McInnes' Rangers finally the real deal?",
-      "titleJa": "移籍情報：Top at Christmas - are McInnes' Rangers finally the real deal?",
-      "from": "",
-      "to": "",
-      "summaryJa": "Top at Christmas - are McInnes' Rangers finally the real deal?移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Top at Christmas - are McInnes' Rangers finally the real deal?",
-      "summary": "Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race?",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-20T18:43:07.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cz7z09v9pp1o?at_medium=RSS&at_campaign=rss",
