@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:01:43.553Z",
+  "updatedAt": "2026-12-24T09:16:19.150Z",
   "source": "ESPN multi-competition annual adapter",
   "competitionCount": 15,
   "competitions": [
@@ -24,9 +24,9 @@
       "count": 204
     },
     {
-      "code": "fifa.worldq.ofc",
-      "name": "W杯オセアニア予選",
-      "count": 18
+      "code": "fifa.worldq.caf",
+      "name": "W杯アフリカ予選",
+      "count": 219
     },
     {
       "code": "fifa.worldq.afc",
@@ -34,9 +34,9 @@
       "count": 170
     },
     {
-      "code": "fifa.worldq.caf",
-      "name": "W杯アフリカ予選",
-      "count": 219
+      "code": "fifa.worldq.ofc",
+      "name": "W杯オセアニア予選",
+      "count": 18
     },
     {
       "code": "uefa.euro",
@@ -44,9 +44,9 @@
       "count": 51
     },
     {
-      "code": "concacaf.gold",
-      "name": "CONCACAFゴールドカップ",
-      "count": 31
+      "code": "afc.asian.cup",
+      "name": "AFCアジアカップ",
+      "count": 91
     },
     {
       "code": "uefa.nations",
@@ -54,14 +54,19 @@
       "count": 370
     },
     {
-      "code": "afc.asian.cup",
-      "name": "AFCアジアカップ",
-      "count": 91
+      "code": "concacaf.gold",
+      "name": "CONCACAFゴールドカップ",
+      "count": 31
     },
     {
       "code": "conmebol.america",
       "name": "コパ・アメリカ",
       "count": 32
+    },
+    {
+      "code": "fifa.friendly",
+      "name": "国際親善試合",
+      "count": 1013
     },
     {
       "code": "caf.nations",
@@ -72,19 +77,9 @@
       "code": "fifa.olympics",
       "name": "オリンピック男子サッカー",
       "count": 32
-    },
-    {
-      "code": "fifa.friendly",
-      "name": "国際親善試合",
-      "count": 1011
     }
   ],
   "skippedCompetitions": [
-    {
-      "code": "conmebol.copa_america",
-      "year": 2027,
-      "reason": "HTTP 400"
-    },
     {
       "code": "conmebol.copa_america",
       "year": 2026,
@@ -92,12 +87,17 @@
     },
     {
       "code": "conmebol.copa_america",
-      "year": 2025,
+      "year": 2024,
       "reason": "HTTP 400"
     },
     {
       "code": "conmebol.copa_america",
-      "year": 2024,
+      "year": 2027,
+      "reason": "HTTP 400"
+    },
+    {
+      "code": "conmebol.copa_america",
+      "year": 2025,
       "reason": "HTTP 400"
     }
   ],
@@ -52460,6 +52460,46 @@
       "homeScore": 0,
       "awayScore": 0,
       "venue": "Cardiff City Stadium",
+      "source": "ESPN",
+      "decision": null,
+      "decisionLabel": "",
+      "penalties": null
+    },
+    {
+      "id": "fifa.friendly-401950967",
+      "kickoff": "2027-06-11T18:00Z",
+      "status": "scheduled",
+      "competition": "国際親善試合",
+      "competitionCode": "fifa.friendly",
+      "stage": "2027-international-friendly",
+      "round": "",
+      "home": "serbia",
+      "away": "north_macedonia",
+      "homeName": "Serbia",
+      "awayName": "North Macedonia",
+      "homeScore": 0,
+      "awayScore": 0,
+      "venue": "",
+      "source": "ESPN",
+      "decision": null,
+      "decisionLabel": "",
+      "penalties": null
+    },
+    {
+      "id": "fifa.friendly-401950966",
+      "kickoff": "2027-06-14T18:00Z",
+      "status": "scheduled",
+      "competition": "国際親善試合",
+      "competitionCode": "fifa.friendly",
+      "stage": "2027-international-friendly",
+      "round": "",
+      "home": "serbia",
+      "away": "bulgaria",
+      "homeName": "Serbia",
+      "awayName": "Bulgaria",
+      "homeScore": 0,
+      "awayScore": 0,
+      "venue": "",
       "source": "ESPN",
       "decision": null,
       "decisionLabel": "",
