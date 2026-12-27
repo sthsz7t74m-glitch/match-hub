@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:41:40.700Z",
+  "updatedAt": "2026-12-27T21:06:38.141Z",
   "season": "2026",
   "dataSource": "football-data.org",
   "dataMode": "current-free-plan",
@@ -42014,7 +42014,7 @@
     {
       "id": 560703,
       "date": "2026-12-27T16:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Premier League",
       "competitionJa": "プレミアリーグ",
@@ -42036,19 +42036,19 @@
         "logo": "https://crests.football-data.org/351.png"
       },
       "goals": {
-        "home": 0,
+        "home": 2,
         "away": 0
       },
       "score": {
-        "winner": "DRAW",
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 0,
+          "home": 2,
           "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "events": []
@@ -42056,7 +42056,7 @@
     {
       "id": 560704,
       "date": "2026-12-27T19:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Premier League",
       "competitionJa": "プレミアリーグ",
@@ -42078,19 +42078,19 @@
         "logo": "https://crests.football-data.org/57.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "events": []
@@ -86800,14 +86800,14 @@
             "shortName": "アーセナル",
             "logo": "https://crests.football-data.org/57.png"
           },
-          "played": 16,
+          "played": 17,
           "win": 11,
-          "draw": 4,
+          "draw": 5,
           "lose": 1,
-          "goalsFor": 28,
-          "goalsAgainst": 14,
+          "goalsFor": 29,
+          "goalsAgainst": 15,
           "goalsDiff": 14,
-          "points": 37,
+          "points": 38,
           "form": ""
         },
         {
@@ -87018,12 +87018,12 @@
           },
           "played": 17,
           "win": 4,
-          "draw": 7,
-          "lose": 6,
+          "draw": 6,
+          "lose": 7,
           "goalsFor": 17,
-          "goalsAgainst": 21,
-          "goalsDiff": -4,
-          "points": 19,
+          "goalsAgainst": 23,
+          "goalsDiff": -6,
+          "points": 18,
           "form": ""
         },
         {
@@ -87083,6 +87083,24 @@
         {
           "rank": 17,
           "team": {
+            "id": 66,
+            "name": "Manchester United FC",
+            "shortName": "マンチェスター・ユナイテッド",
+            "logo": "https://crests.football-data.org/66.png"
+          },
+          "played": 17,
+          "win": 3,
+          "draw": 5,
+          "lose": 9,
+          "goalsFor": 23,
+          "goalsAgainst": 35,
+          "goalsDiff": -12,
+          "points": 14,
+          "form": ""
+        },
+        {
+          "rank": 18,
+          "team": {
             "id": 63,
             "name": "Fulham FC",
             "shortName": "フラム",
@@ -87099,7 +87117,25 @@
           "form": ""
         },
         {
-          "rank": 18,
+          "rank": 19,
+          "team": {
+            "id": 354,
+            "name": "Crystal Palace FC",
+            "shortName": "クリスタル・パレス",
+            "logo": "https://crests.football-data.org/354.png"
+          },
+          "played": 17,
+          "win": 3,
+          "draw": 4,
+          "lose": 10,
+          "goalsFor": 23,
+          "goalsAgainst": 39,
+          "goalsDiff": -16,
+          "points": 13,
+          "form": ""
+        },
+        {
+          "rank": 20,
           "team": {
             "id": 349,
             "name": "Ipswich Town FC",
@@ -87114,42 +87150,6 @@
           "goalsAgainst": 35,
           "goalsDiff": -17,
           "points": 13,
-          "form": ""
-        },
-        {
-          "rank": 19,
-          "team": {
-            "id": 66,
-            "name": "Manchester United FC",
-            "shortName": "マンチェスター・ユナイテッド",
-            "logo": "https://crests.football-data.org/66.png"
-          },
-          "played": 17,
-          "win": 2,
-          "draw": 6,
-          "lose": 9,
-          "goalsFor": 21,
-          "goalsAgainst": 35,
-          "goalsDiff": -14,
-          "points": 12,
-          "form": ""
-        },
-        {
-          "rank": 20,
-          "team": {
-            "id": 354,
-            "name": "Crystal Palace FC",
-            "shortName": "クリスタル・パレス",
-            "logo": "https://crests.football-data.org/354.png"
-          },
-          "played": 16,
-          "win": 3,
-          "draw": 3,
-          "lose": 10,
-          "goalsFor": 22,
-          "goalsAgainst": 38,
-          "goalsDiff": -16,
-          "points": 12,
           "form": ""
         }
       ]
