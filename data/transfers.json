@@ -1,9 +1,24 @@
 {
-  "updatedAt": "2026-12-27T06:02:48.851Z",
+  "updatedAt": "2026-12-27T13:39:50.762Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
+      "status": "agreed",
+      "player": "Rotherham apologise after music played as fan treated",
+      "titleJa": "移籍情報：Rotherham apologise after music played as fan treated",
+      "from": "",
+      "to": "",
+      "summaryJa": "Rotherham apologise after music played as fan treated移る可能性について、合意段階の報道です。",
+      "originalTitle": "Rotherham apologise after music played as fan treated",
+      "summary": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26T19:27:08.000Z"
+    },
     {
       "id": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
@@ -35,21 +50,6 @@
       "date": "2026-12-26T22:37:09.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
-      "status": "agreed",
-      "player": "Rotherham apologise after music played as fan treated",
-      "titleJa": "移籍情報：Rotherham apologise after music played as fan treated",
-      "from": "",
-      "to": "",
-      "summaryJa": "Rotherham apologise after music played as fan treated移る可能性について、合意段階の報道です。",
-      "originalTitle": "Rotherham apologise after music played as fan treated",
-      "summary": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-26T19:27:08.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
       "player": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
@@ -65,21 +65,6 @@
       "date": "2026-12-26T20:21:21.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Pochettino wants Man Utd players to ignore transfer rumours",
-      "titleJa": "移籍情報：Pochettino wants Man Utd players to ignore transfer rumours",
-      "from": "",
-      "to": "",
-      "summaryJa": "Pochettino wants Man Utd players to ignore transfer rumours移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Pochettino wants Man Utd players to ignore transfer rumours",
-      "summary": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-26T18:55:02.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
       "player": "Is the injury time out law flawed?",
@@ -93,6 +78,21 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-27T00:10:58.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Pochettino wants Man Utd players to ignore transfer rumours",
+      "titleJa": "移籍情報：Pochettino wants Man Utd players to ignore transfer rumours",
+      "from": "",
+      "to": "",
+      "summaryJa": "Pochettino wants Man Utd players to ignore transfer rumours移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Pochettino wants Man Utd players to ignore transfer rumours",
+      "summary": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26T18:55:02.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&at_campaign=rss",
@@ -138,6 +138,21 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-05T13:44:24.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Chiakha ready for move amid links to Celtic - gossip",
+      "titleJa": "移籍情報：Chiakha ready for move amid links to Celtic - gossip",
+      "from": "",
+      "to": "",
+      "summaryJa": "Chiakha ready for move amid links to Celtic - gossip移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Chiakha ready for move amid links to Celtic - gossip",
+      "summary": "Injury issues for Celtic as linked striker says he is ready to move away from Norway...",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-27T08:40:07.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
