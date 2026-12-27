@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:31:29.315Z",
+  "updatedAt": "2026-12-27T16:41:40.700Z",
   "season": "2026",
   "dataSource": "football-data.org",
   "dataMode": "current-free-plan",
@@ -41972,7 +41972,7 @@
     {
       "id": 560706,
       "date": "2026-12-27T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Premier League",
       "competitionJa": "プレミアリーグ",
@@ -41994,19 +41994,19 @@
         "logo": "https://crests.football-data.org/61.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 3
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 3
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       },
       "events": []
@@ -42014,7 +42014,7 @@
     {
       "id": 560703,
       "date": "2026-12-27T16:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "elapsed": null,
       "competition": "Premier League",
       "competitionJa": "プレミアリーグ",
@@ -42036,15 +42036,15 @@
         "logo": "https://crests.football-data.org/351.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -86921,6 +86921,24 @@
         {
           "rank": 8,
           "team": {
+            "id": 61,
+            "name": "Chelsea FC",
+            "shortName": "チェルシー",
+            "logo": "https://crests.football-data.org/61.png"
+          },
+          "played": 17,
+          "win": 8,
+          "draw": 2,
+          "lose": 7,
+          "goalsFor": 33,
+          "goalsAgainst": 30,
+          "goalsDiff": 3,
+          "points": 26,
+          "form": ""
+        },
+        {
+          "rank": 9,
+          "team": {
             "id": 322,
             "name": "Hull City AFC",
             "shortName": "Hull City AFC",
@@ -86937,7 +86955,7 @@
           "form": ""
         },
         {
-          "rank": 9,
+          "rank": 10,
           "team": {
             "id": 67,
             "name": "Newcastle United FC",
@@ -86952,24 +86970,6 @@
           "goalsAgainst": 23,
           "goalsDiff": 3,
           "points": 25,
-          "form": ""
-        },
-        {
-          "rank": 10,
-          "team": {
-            "id": 61,
-            "name": "Chelsea FC",
-            "shortName": "チェルシー",
-            "logo": "https://crests.football-data.org/61.png"
-          },
-          "played": 16,
-          "win": 7,
-          "draw": 2,
-          "lose": 7,
-          "goalsFor": 30,
-          "goalsAgainst": 29,
-          "goalsDiff": 1,
-          "points": 23,
           "form": ""
         },
         {
@@ -87016,14 +87016,14 @@
             "shortName": "ノッティンガム・フォレスト",
             "logo": "https://crests.football-data.org/351.png"
           },
-          "played": 16,
+          "played": 17,
           "win": 4,
-          "draw": 6,
+          "draw": 7,
           "lose": 6,
           "goalsFor": 17,
           "goalsAgainst": 21,
           "goalsDiff": -4,
-          "points": 18,
+          "points": 19,
           "form": ""
         },
         {
@@ -87070,13 +87070,13 @@
             "shortName": "Coventry City FC",
             "logo": "https://crests.football-data.org/1076.png"
           },
-          "played": 16,
+          "played": 17,
           "win": 5,
           "draw": 1,
-          "lose": 10,
-          "goalsFor": 17,
-          "goalsAgainst": 34,
-          "goalsDiff": -17,
+          "lose": 11,
+          "goalsFor": 18,
+          "goalsAgainst": 37,
+          "goalsDiff": -19,
           "points": 16,
           "form": ""
         },
@@ -87119,6 +87119,24 @@
         {
           "rank": 19,
           "team": {
+            "id": 66,
+            "name": "Manchester United FC",
+            "shortName": "マンチェスター・ユナイテッド",
+            "logo": "https://crests.football-data.org/66.png"
+          },
+          "played": 17,
+          "win": 2,
+          "draw": 6,
+          "lose": 9,
+          "goalsFor": 21,
+          "goalsAgainst": 35,
+          "goalsDiff": -14,
+          "points": 12,
+          "form": ""
+        },
+        {
+          "rank": 20,
+          "team": {
             "id": 354,
             "name": "Crystal Palace FC",
             "shortName": "クリスタル・パレス",
@@ -87132,24 +87150,6 @@
           "goalsAgainst": 38,
           "goalsDiff": -16,
           "points": 12,
-          "form": ""
-        },
-        {
-          "rank": 20,
-          "team": {
-            "id": 66,
-            "name": "Manchester United FC",
-            "shortName": "マンチェスター・ユナイテッド",
-            "logo": "https://crests.football-data.org/66.png"
-          },
-          "played": 16,
-          "win": 2,
-          "draw": 5,
-          "lose": 9,
-          "goalsFor": 21,
-          "goalsAgainst": 35,
-          "goalsDiff": -14,
-          "points": 11,
           "form": ""
         }
       ]
