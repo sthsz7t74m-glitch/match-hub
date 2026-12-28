@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:08:07.542Z",
+  "updatedAt": "2026-12-28T10:03:24.892Z",
   "dataSource": "ESPN (J1) + J.LEAGUE official site (J2/J3)",
   "sourceDetails": {
     "j1": "ESPN scoreboard / standings",
@@ -51,8 +51,7 @@
     "officialVenues": 39
   },
   "errors": [
-    "j1 scoreboard: https://site.api.espn.com/apis/site/v2/sports/soccer/jpn.1/scoreboard?dates=20260101-20261231&limit=1000: HTTP 400: {\"code\":400,\"message\":\"Failed to get events endpoint.\"}",
-    "fc-osaka profile(osaka): The operation was aborted due to timeout"
+    "j1 scoreboard: https://site.api.espn.com/apis/site/v2/sports/soccer/jpn.1/scoreboard?dates=20260101-20261231&limit=1000: HTTP 400: {\"code\":400,\"message\":\"Failed to get events endpoint.\"}"
   ],
   "teams": [
     {
@@ -601,7 +600,7 @@
       "name": "FC大阪",
       "shortName": "FC大阪",
       "area": "大阪",
-      "officialSlug": "fc-osaka",
+      "officialSlug": "osaka",
       "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
     },
     {
@@ -1221,7 +1220,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
@@ -2384,7 +2383,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
@@ -2619,7 +2618,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
@@ -4415,7 +4414,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
@@ -4555,7 +4554,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
@@ -6329,7 +6328,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
@@ -6422,7 +6421,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
@@ -8124,7 +8123,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
@@ -8734,7 +8733,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
@@ -9194,7 +9193,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
@@ -10567,7 +10566,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
@@ -11777,7 +11776,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
@@ -12199,7 +12198,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
@@ -13525,7 +13524,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
@@ -13889,7 +13888,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
@@ -15168,7 +15167,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
@@ -16671,7 +16670,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
@@ -17599,7 +17598,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
@@ -18397,7 +18396,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
@@ -18736,7 +18735,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
@@ -20192,7 +20191,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
@@ -20463,7 +20462,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
@@ -21224,7 +21223,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
@@ -23103,7 +23102,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
@@ -24003,7 +24002,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
@@ -25213,7 +25212,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
@@ -25729,7 +25728,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
@@ -26908,7 +26907,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
@@ -27686,7 +27685,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
@@ -28778,7 +28777,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
@@ -29988,7 +29987,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
@@ -30648,7 +30647,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
@@ -31714,7 +31713,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
@@ -32552,7 +32551,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
@@ -33708,7 +33707,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
@@ -34450,7 +34449,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
@@ -35414,7 +35413,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "score": {
@@ -36395,7 +36394,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "away": {
@@ -37694,7 +37693,7 @@
         "name": "FC大阪",
         "shortName": "FC大阪",
         "area": "大阪",
-        "officialSlug": "fc-osaka",
+        "officialSlug": "osaka",
         "logo": "https://www.jleague.jp/_next/image/?url=%2Fimage%2Flogo%2Fja%2Fj1--v--w.webp&amp;w=256&amp;q=75"
       },
       "played": 22,
