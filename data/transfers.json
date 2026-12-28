@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-28T11:54:47.190Z",
+  "updatedAt": "2026-12-28T22:44:28.512Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
   "items": [
     {
-      "id": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
-      "status": "talks",
-      "player": "How Rashford gave Man Utd something different in number nine role",
-      "titleJa": "移籍情報：How Rashford gave Man Utd something different in number nine role",
+      "id": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Man Utd transfer stance could open door to Amad exit",
+      "titleJa": "移籍情報：Man Utd transfer stance could open door to Amad exit",
       "from": "",
       "to": "",
-      "summaryJa": "How Rashford gave Man Utd something different in number nine role移る可能性について、交渉段階の報道です。",
-      "originalTitle": "How Rashford gave Man Utd something different in number nine role",
-      "summary": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
+      "summaryJa": "Man Utd transfer stance could open door to Amad exit移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Man Utd transfer stance could open door to Amad exit",
+      "summary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T23:21:05.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T17:25:57.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
@@ -35,34 +35,34 @@
       "date": "2026-12-28T08:46:22.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
-      "player": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-      "titleJa": "移籍情報：'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "player": "Bristol City given permission to hold talks with Ramsey",
+      "titleJa": "移籍情報：Bristol City given permission to hold talks with Ramsey",
       "from": "",
       "to": "",
-      "summaryJa": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-      "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
+      "summaryJa": "Bristol City given permission to hold talks with Ramsey移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Bristol City given permission to hold talks with Ramsey",
+      "summary": "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T23:01:46.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T13:18:45.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Inter weigh up Donnarumma move  - Monday's gossip",
-      "titleJa": "移籍情報：Inter weigh up Donnarumma move  - Monday's gossip",
+      "id": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
+      "status": "talks",
+      "player": "How Rashford gave Man Utd something different in number nine role",
+      "titleJa": "移籍情報：How Rashford gave Man Utd something different in number nine role",
       "from": "",
       "to": "",
-      "summaryJa": "Inter weigh up Donnarumma move  - Monday's gossip移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Inter weigh up Donnarumma move  - Monday's gossip",
-      "summary": "Manchester City goalkeeper Gianluigi Donnarumma a target for Inter Milan, Arsenal revive interest in Juventus winger Kenan Yildiz, Liverpool cool enthusiasm for Milan centre-back Koni de Winter, plus more.",
+      "summaryJa": "How Rashford gave Man Utd something different in number nine role移る可能性について、交渉段階の報道です。",
+      "originalTitle": "How Rashford gave Man Utd something different in number nine role",
+      "summary": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T20:48:13.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-27T23:21:05.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
@@ -80,19 +80,19 @@
       "date": "2026-12-27T23:56:04.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sounds/play/p0pwc3dz?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
-      "player": "Football Daily",
-      "titleJa": "移籍情報：Football Daily",
+      "player": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "titleJa": "移籍情報：'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
       "from": "",
       "to": "",
-      "summaryJa": "Football Daily移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Football Daily",
-      "summary": "It’s been a bleak midwinter. Matt Jones & Adam Clery join Rick & Lloyd for a closer look.",
+      "summaryJa": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pwc3dz?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T00:34:00.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-27T23:01:46.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
