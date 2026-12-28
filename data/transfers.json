@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:22:25.711Z",
+  "updatedAt": "2026-12-28T11:54:47.190Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
@@ -20,6 +20,21 @@
       "date": "2026-12-27T23:21:05.000Z"
     },
     {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "'Player farming' and loyalty bonuses - inside football's loan market",
+      "titleJa": "移籍情報：'Player farming' and loyalty bonuses - inside football's loan market",
+      "from": "",
+      "to": "",
+      "summaryJa": "'Player farming' and loyalty bonuses - inside football's loan market移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "'Player farming' and loyalty bonuses - inside football's loan market",
+      "summary": "Loans have become big business for clubs in the Premier League.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T08:46:22.000Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
       "player": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
@@ -33,21 +48,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-27T23:01:46.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Who has made Troy's Premier League team of the week?",
-      "titleJa": "移籍情報：Who has made Troy's Premier League team of the week?",
-      "from": "",
-      "to": "",
-      "summaryJa": "Who has made Troy's Premier League team of the week?移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Who has made Troy's Premier League team of the week?",
-      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T23:56:04.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
@@ -65,34 +65,34 @@
       "date": "2026-12-27T20:48:13.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
-      "status": "agreed",
-      "player": "Rotherham apologise after music played as fan treated",
-      "titleJa": "移籍情報：Rotherham apologise after music played as fan treated",
+      "id": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Who has made Troy's Premier League team of the week?",
+      "titleJa": "移籍情報：Who has made Troy's Premier League team of the week?",
       "from": "",
       "to": "",
-      "summaryJa": "Rotherham apologise after music played as fan treated移る可能性について、合意段階の報道です。",
-      "originalTitle": "Rotherham apologise after music played as fan treated",
-      "summary": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
+      "summaryJa": "Who has made Troy's Premier League team of the week?移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Who has made Troy's Premier League team of the week?",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-26T19:27:08.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-27T23:56:04.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sounds/play/p0pwc3dz?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
-      "player": "Garnacho wants to leave Villa in January - Emery",
-      "titleJa": "移籍情報：Garnacho wants to leave Villa in January - Emery",
+      "player": "Football Daily",
+      "titleJa": "移籍情報：Football Daily",
       "from": "",
       "to": "",
-      "summaryJa": "Garnacho wants to leave Villa in January - Emery移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Garnacho wants to leave Villa in January - Emery",
-      "summary": "Aston Villa boss Unai Emery says Alejandro Garnacho wants to leave the club in the January transfer window.",
+      "summaryJa": "Football Daily移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Football Daily",
+      "summary": "It’s been a bleak midwinter. Matt Jones & Adam Clery join Rick & Lloyd for a closer look.",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-26T16:51:39.000Z"
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwc3dz?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T00:34:00.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
@@ -125,19 +125,19 @@
       "date": "2026-12-05T13:44:24.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sport/football/articles/cq144nv5y74ko?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
-      "player": "Chiakha ready for move amid links to Celtic - gossip",
-      "titleJa": "移籍情報：Chiakha ready for move amid links to Celtic - gossip",
+      "player": "'Kuhn among Celtic wing targets' - gossip",
+      "titleJa": "移籍情報：'Kuhn among Celtic wing targets' - gossip",
       "from": "",
       "to": "",
-      "summaryJa": "Chiakha ready for move amid links to Celtic - gossip移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Chiakha ready for move amid links to Celtic - gossip",
-      "summary": "Injury issues for Celtic as linked striker says he is ready to move away from Norway...",
+      "summaryJa": "'Kuhn among Celtic wing targets' - gossip移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "'Kuhn among Celtic wing targets' - gossip",
+      "summary": "Celtic are reportedly considering a move to bring back Nicolas Kuhn from Como, while former Rangers midfielder Ianis Hagi could sign for Europa League opponents Marseille.",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T08:40:07.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq144nv5y74ko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T09:40:40.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
