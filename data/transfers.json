@@ -1,9 +1,24 @@
 {
-  "updatedAt": "2026-12-28T22:44:28.512Z",
+  "updatedAt": "2026-12-29T07:25:39.807Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+      "titleJa": "移籍情報：Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+      "from": "",
+      "to": "",
+      "summaryJa": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+      "summary": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T06:53:11.000Z"
+    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
@@ -35,21 +50,6 @@
       "date": "2026-12-28T08:46:22.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Bristol City given permission to hold talks with Ramsey",
-      "titleJa": "移籍情報：Bristol City given permission to hold talks with Ramsey",
-      "from": "",
-      "to": "",
-      "summaryJa": "Bristol City given permission to hold talks with Ramsey移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Bristol City given permission to hold talks with Ramsey",
-      "summary": "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T13:18:45.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
       "status": "talks",
       "player": "How Rashford gave Man Utd something different in number nine role",
@@ -63,6 +63,21 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-27T23:21:05.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Bristol City given permission to hold talks with Ramsey",
+      "titleJa": "移籍情報：Bristol City given permission to hold talks with Ramsey",
+      "from": "",
+      "to": "",
+      "summaryJa": "Bristol City given permission to hold talks with Ramsey移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Bristol City given permission to hold talks with Ramsey",
+      "summary": "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T13:18:45.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
