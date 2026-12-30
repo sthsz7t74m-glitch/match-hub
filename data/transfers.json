@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-30T06:52:22.626Z",
+  "updatedAt": "2026-12-30T17:09:43.965Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
   "items": [
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
-      "player": "Spurs on the up but De Zerbi must fix obvious striker flaw",
-      "titleJa": "移籍情報：Spurs on the up but De Zerbi must fix obvious striker flaw",
+      "player": "Freedman leaves role amid Premier League return links",
+      "titleJa": "移籍情報：Freedman leaves role amid Premier League return links",
       "from": "",
       "to": "",
-      "summaryJa": "Spurs on the up but De Zerbi must fix obvious striker flaw移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Spurs on the up but De Zerbi must fix obvious striker flaw",
-      "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+      "summaryJa": "Freedman leaves role amid Premier League return links移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Freedman leaves role amid Premier League return links",
+      "summary": "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League.",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-29T23:23:18.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30T11:47:56.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
@@ -35,19 +35,19 @@
       "date": "2026-12-29T22:29:08.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
-      "player": "Arsenal must use 'special talent' Dowman - Arteta",
-      "titleJa": "移籍情報：Arsenal must use 'special talent' Dowman - Arteta",
+      "player": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+      "titleJa": "移籍情報：Spurs on the up but De Zerbi must fix obvious striker flaw",
       "from": "",
       "to": "",
-      "summaryJa": "Arsenal must use 'special talent' Dowman - Arteta移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Arsenal must use 'special talent' Dowman - Arteta",
-      "summary": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+      "summaryJa": "Spurs on the up but De Zerbi must fix obvious striker flaw移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+      "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-29T22:31:51.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T23:23:18.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
@@ -65,6 +65,51 @@
       "date": "2026-12-29T22:32:54.000Z"
     },
     {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Arsenal must use 'special talent' Dowman - Arteta",
+      "titleJa": "移籍情報：Arsenal must use 'special talent' Dowman - Arteta",
+      "from": "",
+      "to": "",
+      "summaryJa": "Arsenal must use 'special talent' Dowman - Arteta移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Arsenal must use 'special talent' Dowman - Arteta",
+      "summary": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T22:31:51.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Cardiff's Moylan living the dream amid transfer talk",
+      "titleJa": "移籍情報：Cardiff's Moylan living the dream amid transfer talk",
+      "from": "",
+      "to": "",
+      "summaryJa": "Cardiff's Moylan living the dream amid transfer talk移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Cardiff's Moylan living the dream amid transfer talk",
+      "summary": "Jack Moylan says he is \"living the dream\" at Cardiff City amid suggestions he will attract transfer interest from Premier League clubs.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30T11:15:08.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "Is the injury time out law flawed?",
+      "titleJa": "移籍情報：Is the injury time out law flawed?",
+      "from": "",
+      "to": "",
+      "summaryJa": "Is the injury time out law flawed?移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Is the injury time out law flawed?",
+      "summary": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull City while being forced to defend with ten men.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-27T00:10:58.000Z"
+    },
+    {
       "id": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
       "player": "The potential striker signings that could save a club's season",
@@ -78,21 +123,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-29T08:21:46.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sounds/play/p0pwl5np?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Donnarumma dropped & Leeds move into top four",
-      "titleJa": "移籍情報：Donnarumma dropped & Leeds move into top four",
-      "from": "",
-      "to": "",
-      "summaryJa": "Donnarumma dropped & Leeds move into top four移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Donnarumma dropped & Leeds move into top four",
-      "summary": "Donnarumma dropped as City drop points, & Leeds smash Hull 5-0 to move into the Top 4!",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pwl5np?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-29T23:03:00.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
@@ -125,21 +155,6 @@
       "date": "2026-12-29T06:53:11.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Is the injury time out law flawed?",
-      "titleJa": "移籍情報：Is the injury time out law flawed?",
-      "from": "",
-      "to": "",
-      "summaryJa": "Is the injury time out law flawed?移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Is the injury time out law flawed?",
-      "summary": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull City while being forced to defend with ten men.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-27T00:10:58.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
       "player": "All done deals from September-December 2026",
@@ -155,19 +170,19 @@
       "date": "2026-12-05T13:44:24.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c8r44225gzzro?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sport/football/articles/c3n00j4wlq51o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
-      "player": "'Hibs eye Tottenham centre-back Dorrington' - gossip",
-      "titleJa": "移籍情報：'Hibs eye Tottenham centre-back Dorrington' - gossip",
+      "player": "Rangers set to offer Raskin new deal - Gossip",
+      "titleJa": "移籍情報：Rangers set to offer Raskin new deal - Gossip",
       "from": "",
       "to": "",
-      "summaryJa": "'Hibs eye Tottenham centre-back Dorrington' - gossip移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "'Hibs eye Tottenham centre-back Dorrington' - gossip",
-      "summary": "Hibernian are linked with Alfie Dorrington with the centre-back reportedly poised to leave Tottenham Hotspur, while Besiktas are said to still be interested in Nicolas Raskin while wanting to offload Vaclav Cerny.",
+      "summaryJa": "Rangers set to offer Raskin new deal - Gossip移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Rangers set to offer Raskin new deal - Gossip",
+      "summary": "Rangers to discuss new contract with Nicolas Raskin, while Gornik Zabrze aim to secure on-loan Celtic midfielder Paulo Bernardo on permanent deal.",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8r44225gzzro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-29T09:12:12.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3n00j4wlq51o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30T09:43:08.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
