@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:46:56.991Z",
+  "updatedAt": "2026-12-30T06:52:22.626Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
@@ -22,12 +22,12 @@
     {
       "id": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
-      "player": "Five star Leeds thrash Hull to move into top four",
-      "titleJa": "移籍情報：Five star Leeds thrash Hull to move into top four",
+      "player": "Five-star Leeds thrash Hull to move into top four",
+      "titleJa": "移籍情報：Five-star Leeds thrash Hull to move into top four",
       "from": "",
       "to": "",
-      "summaryJa": "Five star Leeds thrash Hull to move into top four移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Five star Leeds thrash Hull to move into top four",
+      "summaryJa": "Five-star Leeds thrash Hull to move into top four移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Five-star Leeds thrash Hull to move into top four",
       "summary": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
       "parsed": false,
       "source": "BBC Sport",
@@ -80,21 +80,6 @@
       "date": "2026-12-29T08:21:46.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "'Player farming' and loyalty bonuses - inside football's loan market",
-      "titleJa": "移籍情報：'Player farming' and loyalty bonuses - inside football's loan market",
-      "from": "",
-      "to": "",
-      "summaryJa": "'Player farming' and loyalty bonuses - inside football's loan market移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "'Player farming' and loyalty bonuses - inside football's loan market",
-      "summary": "Loans have become big business for clubs in the Premier League.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T08:46:22.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sounds/play/p0pwl5np?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
       "player": "Donnarumma dropped & Leeds move into top four",
@@ -108,6 +93,21 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sounds/play/p0pwl5np?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-29T23:03:00.000Z"
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "'Player farming' and loyalty bonuses - inside football's loan market",
+      "titleJa": "移籍情報：'Player farming' and loyalty bonuses - inside football's loan market",
+      "from": "",
+      "to": "",
+      "summaryJa": "'Player farming' and loyalty bonuses - inside football's loan market移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "'Player farming' and loyalty bonuses - inside football's loan market",
+      "summary": "Loans have become big business for clubs in the Premier League.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T08:46:22.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
