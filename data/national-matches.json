@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:49:28.039Z",
+  "updatedAt": "2026-12-31T09:49:11.642Z",
   "source": "ESPN multi-competition annual adapter",
   "competitionCount": 15,
   "competitions": [
@@ -9,9 +9,9 @@
       "count": 104
     },
     {
-      "code": "fifa.worldq.conmebol",
-      "name": "W杯南米予選",
-      "count": 60
+      "code": "fifa.worldq.concacaf",
+      "name": "W杯北中米予選",
+      "count": 100
     },
     {
       "code": "fifa.worldq.uefa",
@@ -19,19 +19,9 @@
       "count": 204
     },
     {
-      "code": "fifa.worldq.concacaf",
-      "name": "W杯北中米予選",
-      "count": 100
-    },
-    {
-      "code": "fifa.worldq.ofc",
-      "name": "W杯オセアニア予選",
-      "count": 18
-    },
-    {
-      "code": "fifa.worldq.caf",
-      "name": "W杯アフリカ予選",
-      "count": 219
+      "code": "fifa.worldq.conmebol",
+      "name": "W杯南米予選",
+      "count": 60
     },
     {
       "code": "uefa.euro",
@@ -39,9 +29,24 @@
       "count": 51
     },
     {
+      "code": "fifa.worldq.caf",
+      "name": "W杯アフリカ予選",
+      "count": 219
+    },
+    {
+      "code": "fifa.worldq.ofc",
+      "name": "W杯オセアニア予選",
+      "count": 18
+    },
+    {
       "code": "fifa.worldq.afc",
       "name": "W杯アジア予選",
       "count": 170
+    },
+    {
+      "code": "concacaf.gold",
+      "name": "CONCACAFゴールドカップ",
+      "count": 31
     },
     {
       "code": "afc.asian.cup",
@@ -54,24 +59,19 @@
       "count": 370
     },
     {
-      "code": "concacaf.gold",
-      "name": "CONCACAFゴールドカップ",
-      "count": 31
-    },
-    {
       "code": "conmebol.america",
       "name": "コパ・アメリカ",
-      "count": 32
-    },
-    {
-      "code": "fifa.olympics",
-      "name": "オリンピック男子サッカー",
       "count": 32
     },
     {
       "code": "caf.nations",
       "name": "アフリカネーションズカップ",
       "count": 104
+    },
+    {
+      "code": "fifa.olympics",
+      "name": "オリンピック男子サッカー",
+      "count": 32
     },
     {
       "code": "fifa.friendly",
@@ -82,17 +82,17 @@
   "skippedCompetitions": [
     {
       "code": "conmebol.copa_america",
+      "year": 2026,
+      "reason": "HTTP 400"
+    },
+    {
+      "code": "conmebol.copa_america",
       "year": 2027,
       "reason": "HTTP 400"
     },
     {
       "code": "conmebol.copa_america",
       "year": 2025,
-      "reason": "HTTP 400"
-    },
-    {
-      "code": "conmebol.copa_america",
-      "year": 2026,
       "reason": "HTTP 400"
     },
     {
