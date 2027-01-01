@@ -1,8 +1,13 @@
 {
-  "updatedAt": "2026-12-31T09:49:11.642Z",
+  "updatedAt": "2027-01-01T10:09:17.101Z",
   "source": "ESPN multi-competition annual adapter",
-  "competitionCount": 15,
+  "competitionCount": 12,
   "competitions": [
+    {
+      "code": "fifa.worldq.conmebol",
+      "name": "W杯南米予選",
+      "count": 30
+    },
     {
       "code": "fifa.world",
       "name": "FIFAワールドカップ",
@@ -11,7 +16,7 @@
     {
       "code": "fifa.worldq.concacaf",
       "name": "W杯北中米予選",
-      "count": 100
+      "count": 66
     },
     {
       "code": "fifa.worldq.uefa",
@@ -19,29 +24,19 @@
       "count": 204
     },
     {
-      "code": "fifa.worldq.conmebol",
-      "name": "W杯南米予選",
-      "count": 60
-    },
-    {
-      "code": "uefa.euro",
-      "name": "UEFA欧州選手権",
-      "count": 51
-    },
-    {
-      "code": "fifa.worldq.caf",
-      "name": "W杯アフリカ予選",
-      "count": 219
+      "code": "fifa.worldq.afc",
+      "name": "W杯アジア予選",
+      "count": 44
     },
     {
       "code": "fifa.worldq.ofc",
       "name": "W杯オセアニア予選",
-      "count": 18
+      "count": 3
     },
     {
-      "code": "fifa.worldq.afc",
-      "name": "W杯アジア予選",
-      "count": 170
+      "code": "fifa.worldq.caf",
+      "name": "W杯アフリカ予選",
+      "count": 165
     },
     {
       "code": "concacaf.gold",
@@ -49,45 +44,35 @@
       "count": 31
     },
     {
-      "code": "afc.asian.cup",
-      "name": "AFCアジアカップ",
-      "count": 91
-    },
-    {
       "code": "uefa.nations",
       "name": "UEFAネーションズリーグ",
-      "count": 370
+      "count": 212
     },
     {
-      "code": "conmebol.america",
-      "name": "コパ・アメリカ",
-      "count": 32
+      "code": "afc.asian.cup",
+      "name": "AFCアジアカップ",
+      "count": 40
     },
     {
       "code": "caf.nations",
       "name": "アフリカネーションズカップ",
-      "count": 104
-    },
-    {
-      "code": "fifa.olympics",
-      "name": "オリンピック男子サッカー",
-      "count": 32
+      "count": 52
     },
     {
       "code": "fifa.friendly",
       "name": "国際親善試合",
-      "count": 1015
+      "count": 712
     }
   ],
   "skippedCompetitions": [
     {
       "code": "conmebol.copa_america",
-      "year": 2026,
+      "year": 2028,
       "reason": "HTTP 400"
     },
     {
       "code": "conmebol.copa_america",
-      "year": 2027,
+      "year": 2026,
       "reason": "HTTP 400"
     },
     {
@@ -97,17 +82,37 @@
     },
     {
       "code": "conmebol.copa_america",
-      "year": 2024,
+      "year": 2027,
+      "reason": "HTTP 400"
+    },
+    {
+      "code": "olympics-mens-soccer",
+      "year": 2028,
+      "reason": "HTTP 400"
+    },
+    {
+      "code": "olympics-mens-soccer",
+      "year": 2026,
+      "reason": "HTTP 400"
+    },
+    {
+      "code": "olympics-mens-soccer",
+      "year": 2025,
+      "reason": "HTTP 400"
+    },
+    {
+      "code": "olympics-mens-soccer",
+      "year": 2027,
       "reason": "HTTP 400"
     }
   ],
   "dateYears": [
-    2024,
     2025,
     2026,
-    2027
+    2027,
+    2028
   ],
-  "requestCount": 64,
+  "requestCount": 68,
   "matches": [
     {
       "id": "fifa.friendly-689519",
