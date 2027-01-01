@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:18:05.163Z",
+  "updatedAt": "2027-01-01T23:53:36.439Z",
   "season": "2026",
   "dataSource": "football-data.org",
   "dataMode": "current-free-plan",
@@ -86849,6 +86849,24 @@
         {
           "rank": 4,
           "team": {
+            "id": 341,
+            "name": "Leeds United FC",
+            "shortName": "リーズ・ユナイテッド",
+            "logo": "https://crests.football-data.org/341.png"
+          },
+          "played": 19,
+          "win": 9,
+          "draw": 6,
+          "lose": 4,
+          "goalsFor": 30,
+          "goalsAgainst": 15,
+          "goalsDiff": 15,
+          "points": 33,
+          "form": ""
+        },
+        {
+          "rank": 5,
+          "team": {
             "id": 64,
             "name": "Liverpool FC",
             "shortName": "リヴァプール",
@@ -86862,24 +86880,6 @@
           "goalsAgainst": 19,
           "goalsDiff": 10,
           "points": 33,
-          "form": ""
-        },
-        {
-          "rank": 5,
-          "team": {
-            "id": 341,
-            "name": "Leeds United FC",
-            "shortName": "リーズ・ユナイテッド",
-            "logo": "https://crests.football-data.org/341.png"
-          },
-          "played": 18,
-          "win": 8,
-          "draw": 6,
-          "lose": 4,
-          "goalsFor": 27,
-          "goalsAgainst": 14,
-          "goalsDiff": 13,
-          "points": 30,
           "form": ""
         },
         {
@@ -87034,13 +87034,13 @@
             "shortName": "エヴァートン",
             "logo": "https://crests.football-data.org/62.png"
           },
-          "played": 18,
+          "played": 19,
           "win": 4,
           "draw": 7,
-          "lose": 7,
-          "goalsFor": 18,
-          "goalsAgainst": 25,
-          "goalsDiff": -7,
+          "lose": 8,
+          "goalsFor": 19,
+          "goalsAgainst": 28,
+          "goalsDiff": -9,
           "points": 19,
           "form": ""
         },
@@ -88454,7 +88454,7 @@
             "id": 535,
             "name": "Le Mans FC",
             "shortName": "Le Mans FC",
-            "logo": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
+            "logo": "https://crests.football-data.org/535.png"
           },
           "played": 14,
           "win": 3,
