@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T10:09:17.101Z",
+  "updatedAt": "2027-01-02T09:32:48.174Z",
   "source": "ESPN multi-competition annual adapter",
   "competitionCount": 12,
   "competitions": [
@@ -9,14 +9,14 @@
       "count": 30
     },
     {
-      "code": "fifa.world",
-      "name": "FIFAワールドカップ",
-      "count": 104
-    },
-    {
       "code": "fifa.worldq.concacaf",
       "name": "W杯北中米予選",
       "count": 66
+    },
+    {
+      "code": "fifa.world",
+      "name": "FIFAワールドカップ",
+      "count": 104
     },
     {
       "code": "fifa.worldq.uefa",
@@ -24,9 +24,9 @@
       "count": 204
     },
     {
-      "code": "fifa.worldq.afc",
-      "name": "W杯アジア予選",
-      "count": 44
+      "code": "fifa.worldq.caf",
+      "name": "W杯アフリカ予選",
+      "count": 165
     },
     {
       "code": "fifa.worldq.ofc",
@@ -34,9 +34,14 @@
       "count": 3
     },
     {
-      "code": "fifa.worldq.caf",
-      "name": "W杯アフリカ予選",
-      "count": 165
+      "code": "fifa.worldq.afc",
+      "name": "W杯アジア予選",
+      "count": 44
+    },
+    {
+      "code": "afc.asian.cup",
+      "name": "AFCアジアカップ",
+      "count": 40
     },
     {
       "code": "concacaf.gold",
@@ -47,11 +52,6 @@
       "code": "uefa.nations",
       "name": "UEFAネーションズリーグ",
       "count": 212
-    },
-    {
-      "code": "afc.asian.cup",
-      "name": "AFCアジアカップ",
-      "count": 40
     },
     {
       "code": "caf.nations",
@@ -67,12 +67,12 @@
   "skippedCompetitions": [
     {
       "code": "conmebol.copa_america",
-      "year": 2028,
+      "year": 2026,
       "reason": "HTTP 400"
     },
     {
       "code": "conmebol.copa_america",
-      "year": 2026,
+      "year": 2028,
       "reason": "HTTP 400"
     },
     {
@@ -92,17 +92,17 @@
     },
     {
       "code": "olympics-mens-soccer",
-      "year": 2026,
-      "reason": "HTTP 400"
-    },
-    {
-      "code": "olympics-mens-soccer",
       "year": 2025,
       "reason": "HTTP 400"
     },
     {
       "code": "olympics-mens-soccer",
       "year": 2027,
+      "reason": "HTTP 400"
+    },
+    {
+      "code": "olympics-mens-soccer",
+      "year": 2026,
       "reason": "HTTP 400"
     }
   ],
@@ -50833,7 +50833,7 @@
     {
       "id": "fifa.friendly-401931515",
       "kickoff": "2027-01-02T15:00Z",
-      "status": "scheduled",
+      "status": "post",
       "competition": "国際親善試合",
       "competitionCode": "fifa.friendly",
       "stage": "2027-international-friendly",
