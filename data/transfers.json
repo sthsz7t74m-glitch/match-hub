@@ -1,9 +1,24 @@
 {
-  "updatedAt": "2027-01-01T23:52:39.804Z",
+  "updatedAt": "2027-01-02T06:48:12.879Z",
   "source": "BBC Sport Football RSS",
   "sourceUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
   "translationMode": "free-rule-based",
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
+      "status": "rumour",
+      "player": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+      "titleJa": "移籍情報：'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+      "from": "",
+      "to": "",
+      "summaryJa": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+      "summary": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
+      "parsed": false,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T06:33:31.000Z"
+    },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
@@ -65,21 +80,6 @@
       "date": "2026-12-31T16:28:02.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "Everton to open talks with Espanyol striker Fernandez",
-      "titleJa": "移籍情報：Everton to open talks with Espanyol striker Fernandez",
-      "from": "",
-      "to": "",
-      "summaryJa": "Everton to open talks with Espanyol striker Fernandez移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Everton to open talks with Espanyol striker Fernandez",
-      "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T20:03:49.000Z"
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
       "player": "Charlton sign former Brighton winger March",
@@ -95,34 +95,19 @@
       "date": "2027-01-01T13:16:30.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
-      "player": "Transfer sagas and wonder kids - young players to watch in 2027",
-      "titleJa": "移籍情報：Transfer sagas and wonder kids - young players to watch in 2027",
+      "player": "Everton to open talks with Espanyol striker Fernandez",
+      "titleJa": "移籍情報：Everton to open talks with Espanyol striker Fernandez",
       "from": "",
       "to": "",
-      "summaryJa": "Transfer sagas and wonder kids - young players to watch in 2027移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "Transfer sagas and wonder kids - young players to watch in 2027",
-      "summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
+      "summaryJa": "Everton to open talks with Espanyol striker Fernandez移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "Everton to open talks with Espanyol striker Fernandez",
+      "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T08:05:56.000Z"
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss",
-      "status": "rumour",
-      "player": "'Make or break' - Championship transfer window preview",
-      "titleJa": "移籍情報：'Make or break' - Championship transfer window preview",
-      "from": "",
-      "to": "",
-      "summaryJa": "'Make or break' - Championship transfer window preview移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "'Make or break' - Championship transfer window preview",
-      "summary": "BBC Sport correspondents covering all 24 clubs in the Championships discuss their hopes and fears leading into the January transfer window.",
-      "parsed": false,
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T12:49:00.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T20:03:49.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/videos/c3x225gggg2ro?at_medium=RSS&at_campaign=rss",
@@ -155,19 +140,19 @@
       "date": "2026-12-29T22:29:08.000Z"
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
+      "id": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss",
       "status": "rumour",
-      "player": "The potential striker signings that could save a club's season",
-      "titleJa": "移籍情報：The potential striker signings that could save a club's season",
+      "player": "'Make or break' - Championship transfer window preview",
+      "titleJa": "移籍情報：'Make or break' - Championship transfer window preview",
       "from": "",
       "to": "",
-      "summaryJa": "The potential striker signings that could save a club's season移る可能性について、関心・噂段階の報道です。",
-      "originalTitle": "The potential striker signings that could save a club's season",
-      "summary": "BBC Sport looks at some of the strikers who could be available this January.",
+      "summaryJa": "'Make or break' - Championship transfer window preview移る可能性について、関心・噂段階の報道です。",
+      "originalTitle": "'Make or break' - Championship transfer window preview",
+      "summary": "BBC Sport correspondents covering all 24 clubs in the Championships discuss their hopes and fears leading into the January transfer window.",
       "parsed": false,
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-29T08:21:46.000Z"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T12:49:00.000Z"
     },
     {
       "id": "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo?at_medium=RSS&at_campaign=rss",
