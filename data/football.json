@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:53:36.439Z",
+  "updatedAt": "2027-01-02T06:31:42.107Z",
   "season": "2026",
   "dataSource": "football-data.org",
   "dataMode": "current-free-plan",
@@ -42518,7 +42518,7 @@
     {
       "id": 560724,
       "date": "2027-01-01T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "elapsed": null,
       "competition": "Premier League",
       "competitionJa": "プレミアリーグ",
@@ -42540,19 +42540,19 @@
         "logo": "https://crests.football-data.org/62.png"
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 1
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 0
         }
       },
       "events": []
@@ -57846,48 +57846,6 @@
       "events": []
     },
     {
-      "id": 559541,
-      "date": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Ligue 1",
-      "competitionJa": "リーグ・アン",
-      "leagueId": 61,
-      "leagueCode": "FL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 1045,
-        "name": "Paris FC",
-        "shortName": "Paris FC",
-        "logo": "https://crests.football-data.org/1045.png"
-      },
-      "away": {
-        "id": 531,
-        "name": "ES Troyes AC",
-        "shortName": "ES Troyes AC",
-        "logo": "https://crests.football-data.org/531.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
       "id": 559542,
       "date": "2027-02-13T00:00:00Z",
       "status": "SCHEDULED",
@@ -57910,132 +57868,6 @@
         "name": "Paris Saint-Germain FC",
         "shortName": "パリ・サンジェルマン",
         "logo": "https://crests.football-data.org/524.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 559543,
-      "date": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Ligue 1",
-      "competitionJa": "リーグ・アン",
-      "leagueId": 61,
-      "leagueCode": "FL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 525,
-        "name": "FC Lorient",
-        "shortName": "ロリアン",
-        "logo": "https://crests.football-data.org/525.png"
-      },
-      "away": {
-        "id": 533,
-        "name": "Le Havre AC",
-        "shortName": "ル・アーヴル",
-        "logo": "https://crests.football-data.org/533.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 559544,
-      "date": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Ligue 1",
-      "competitionJa": "リーグ・アン",
-      "leagueId": 61,
-      "leagueCode": "FL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 519,
-        "name": "AJ Auxerre",
-        "shortName": "オセール",
-        "logo": "https://crests.football-data.org/519.png"
-      },
-      "away": {
-        "id": 576,
-        "name": "RC Strasbourg Alsace",
-        "shortName": "ストラスブール",
-        "logo": "https://crests.football-data.org/576.png"
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "events": []
-    },
-    {
-      "id": 559545,
-      "date": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "elapsed": null,
-      "competition": "Ligue 1",
-      "competitionJa": "リーグ・アン",
-      "leagueId": 61,
-      "leagueCode": "FL1",
-      "stage": "REGULAR_SEASON",
-      "round": "第20節",
-      "venue": "",
-      "home": {
-        "id": 511,
-        "name": "Toulouse FC",
-        "shortName": "トゥールーズ",
-        "logo": "https://crests.football-data.org/511.png"
-      },
-      "away": {
-        "id": 548,
-        "name": "AS Monaco FC",
-        "shortName": "モナコ",
-        "logo": "https://crests.football-data.org/548.png"
       },
       "goals": {
         "home": null,
@@ -58414,6 +58246,132 @@
         "name": "Hamburger SV",
         "shortName": "ハンブルガーSV",
         "logo": "https://crests.football-data.org/7.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 559541,
+      "date": "2027-02-13T19:45:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Ligue 1",
+      "competitionJa": "リーグ・アン",
+      "leagueId": 61,
+      "leagueCode": "FL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 1045,
+        "name": "Paris FC",
+        "shortName": "Paris FC",
+        "logo": "https://crests.football-data.org/1045.png"
+      },
+      "away": {
+        "id": 531,
+        "name": "ES Troyes AC",
+        "shortName": "ES Troyes AC",
+        "logo": "https://crests.football-data.org/531.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 559543,
+      "date": "2027-02-13T19:45:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Ligue 1",
+      "competitionJa": "リーグ・アン",
+      "leagueId": 61,
+      "leagueCode": "FL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 525,
+        "name": "FC Lorient",
+        "shortName": "ロリアン",
+        "logo": "https://crests.football-data.org/525.png"
+      },
+      "away": {
+        "id": 533,
+        "name": "Le Havre AC",
+        "shortName": "ル・アーヴル",
+        "logo": "https://crests.football-data.org/533.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 559544,
+      "date": "2027-02-13T19:45:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Ligue 1",
+      "competitionJa": "リーグ・アン",
+      "leagueId": 61,
+      "leagueCode": "FL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 519,
+        "name": "AJ Auxerre",
+        "shortName": "オセール",
+        "logo": "https://crests.football-data.org/519.png"
+      },
+      "away": {
+        "id": 576,
+        "name": "RC Strasbourg Alsace",
+        "shortName": "ストラスブール",
+        "logo": "https://crests.football-data.org/576.png"
       },
       "goals": {
         "home": null,
@@ -59254,6 +59212,48 @@
         "name": "AC Milan",
         "shortName": "ACミラン",
         "logo": "https://crests.football-data.org/98.png"
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": []
+    },
+    {
+      "id": 559545,
+      "date": "2027-02-14T14:00:00Z",
+      "status": "TIMED",
+      "elapsed": null,
+      "competition": "Ligue 1",
+      "competitionJa": "リーグ・アン",
+      "leagueId": 61,
+      "leagueCode": "FL1",
+      "stage": "REGULAR_SEASON",
+      "round": "第20節",
+      "venue": "",
+      "home": {
+        "id": 511,
+        "name": "Toulouse FC",
+        "shortName": "トゥールーズ",
+        "logo": "https://crests.football-data.org/511.png"
+      },
+      "away": {
+        "id": 548,
+        "name": "AS Monaco FC",
+        "shortName": "モナコ",
+        "logo": "https://crests.football-data.org/548.png"
       },
       "goals": {
         "home": null,
@@ -88454,7 +88454,7 @@
             "id": 535,
             "name": "Le Mans FC",
             "shortName": "Le Mans FC",
-            "logo": "https://crests.football-data.org/535.png"
+            "logo": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
           },
           "played": 14,
           "win": 3,
